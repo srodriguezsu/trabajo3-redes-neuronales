@@ -1,0 +1,12 @@
+{
+ "knn": {
+  "vecinos": 10
+ },
+ "als": {
+  "factores": 16,
+  "regularizacion": 0.1,
+  "alpha": 40.0,
+  "iteraciones": 15,
+  "semilla": 42
+ }
+}

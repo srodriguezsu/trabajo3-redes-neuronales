@@ -1,0 +1,15 @@
+{
+ "dim": 4,
+ "capas_torre": [],
+ "dropout": 0.0,
+ "perdida": "bpr",
+ "negativos": 8,
+ "muestreo": "popularidad",
+ "dropout_id": 0.3,
+ "optimizador": "adam",
+ "lr": 0.01,
+ "weight_decay": 1e-05,
+ "lote": 256,
+ "epocas": 80,
+ "paciencia": 10
+}

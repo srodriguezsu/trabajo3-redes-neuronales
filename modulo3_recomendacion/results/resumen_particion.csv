@@ -1,0 +1,9 @@
+,valor
+usuarios en entrenamiento,858
+usuarios evaluados en validación,326
+usuarios evaluados en prueba,606
+usuarios sin interacciones (arranque en frío),141
+destinos con interacciones de entrenamiento,662
+destinos de prueba nunca vistos en entrenamiento,33.8%
+usuarios de prueba con ≤ 1 interacción de entrenamiento (pocas),475
+usuarios de prueba con > 1 (muchas),131

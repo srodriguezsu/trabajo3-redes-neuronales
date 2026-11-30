@@ -206,6 +206,13 @@ def metricas_ranking(top: np.ndarray, relevantes: list[np.ndarray], Ks) -> pd.Da
     return pd.concat(filas, ignore_index=True)
 
 
+def azar_esperado(K: int, n_candidatos: int) -> dict:
+    """Valor esperado de las métricas para un ranking aleatorio con un solo relevante entre
+    n_candidatos: P(posición = k) = 1/n_candidatos para cada k."""
+    return {"recall": K / n_candidatos, "precision": 1 / n_candidatos,
+            "ndcg": float(np.sum(1 / np.log2(np.arange(2, K + 2))) / n_candidatos)}
+
+
 def cobertura(top: np.ndarray, n_items: int, K: int) -> float:
     """Proporción del catálogo que aparece en algún top-K."""
     return len(np.unique(top[:, :K])) / n_items
@@ -298,8 +305,8 @@ class Popularidad:
     """Conteo de interacciones de entrenamiento por destino (no personalizado)."""
     nombre = "Popularidad"
 
-    def __init__(self, ctx: Contexto):
-        self.s = ctx.pop + _desempate(ctx.destinos)
+    def __init__(self, ctx: Contexto | None = None, s: np.ndarray | None = None):
+        self.s = s if s is not None else ctx.pop + _desempate(ctx.destinos)
         self.parametros = 0  # no tiene parámetros entrenables; guarda n_items conteos
 
     def puntuar(self, usuarios):
@@ -328,14 +335,15 @@ class ItemKNN:
     columnas de la matriz de entrenamiento, conservando los `vecinos` más similares de cada destino."""
     nombre = "kNN ítems"
 
-    def __init__(self, ctx: Contexto, vecinos: int = 50):
+    def __init__(self, ctx: Contexto, vecinos: int = 50, S: np.ndarray | None = None):
         X = ctx.X.toarray()
-        norma = np.sqrt(X.sum(0))
-        S = (X.T @ X) / np.maximum(np.outer(norma, norma), 1e-12)
-        np.fill_diagonal(S, 0.0)
-        if vecinos < S.shape[0]:
-            corte = -np.partition(-S, vecinos - 1, axis=0)[vecinos - 1]
-            S = np.where(S >= np.maximum(corte, 1e-12)[None, :], S, 0.0)
+        if S is None:   # si se pasa S (guardada), no se recalcula
+            norma = np.sqrt(X.sum(0))
+            S = (X.T @ X) / np.maximum(np.outer(norma, norma), 1e-12)
+            np.fill_diagonal(S, 0.0)
+            if vecinos < S.shape[0]:
+                corte = -np.partition(-S, vecinos - 1, axis=0)[vecinos - 1]
+                S = np.where(S >= np.maximum(corte, 1e-12)[None, :], S, 0.0)
         self.X, self.S = X, S
         self.d = 1e-6 * (ctx.pop + _desempate(ctx.destinos))  # empates (sin vecinos) → popularidad
         self.parametros = 0  # memoria: similitudes no nulas, no parámetros entrenables
@@ -351,14 +359,18 @@ class ALS:
     c_ui = 1 + α·r_ui. Mínimos cuadrados alternados con solución cerrada por fila."""
     nombre = "ALS (factorización)"
 
-    def __init__(self, ctx: Contexto, factores=16, regularizacion=0.1, alpha=10.0, iteraciones=15, semilla=0):
-        rng = np.random.default_rng(semilla)
-        R, Rt = ctx.X.tocsr(), ctx.X.T.tocsr()
-        self.U = rng.normal(0, 0.01, (ctx.n_u, factores))
-        self.V = rng.normal(0, 0.01, (ctx.n_i, factores))
-        for _ in range(iteraciones):
-            self.U = self._paso(R, self.V, regularizacion, alpha)
-            self.V = self._paso(Rt, self.U, regularizacion, alpha)
+    def __init__(self, ctx: Contexto | None = None, factores=16, regularizacion=0.1, alpha=10.0, iteraciones=15,
+                 semilla=0, U: np.ndarray | None = None, V: np.ndarray | None = None):
+        if U is not None:   # factores guardados: no se reentrena
+            self.U, self.V = U, V
+        else:
+            rng = np.random.default_rng(semilla)
+            R, Rt = ctx.X.tocsr(), ctx.X.T.tocsr()
+            self.U = rng.normal(0, 0.01, (ctx.n_u, factores))
+            self.V = rng.normal(0, 0.01, (ctx.n_i, factores))
+            for _ in range(iteraciones):
+                self.U = self._paso(R, self.V, regularizacion, alpha)
+                self.V = self._paso(Rt, self.U, regularizacion, alpha)
         self.parametros = int(self.U.size + self.V.size)
 
     @staticmethod
@@ -530,6 +542,18 @@ def cargar_neuronal(ruta: Path, usuarios: pd.DataFrame, destinos: pd.DataFrame) 
     rec = RecomendadorNeuronal(red.eval(), usuarios, destinos, d["conocido_u"], d["conocido_i"], d["hp"])
     rec.info = {k: v for k, v in d.items() if k != "estado"}
     return rec
+
+
+def cargar_modelos(ctx: Contexto) -> dict:
+    """Modelos guardados por los notebooks 03 y 04, listos para puntuar (no se reentrena nada).
+    kNN necesita además el historial de entrenamiento de cada usuario, que sale del contexto."""
+    from scipy.sparse import load_npz
+
+    als = np.load(MODELOS / "als.npz")
+    return {"Popularidad": Popularidad(s=np.load(MODELOS / "popularidad.npy")),
+            "kNN ítems": ItemKNN(ctx, S=load_npz(MODELOS / "knn.npz").toarray()),
+            "ALS": ALS(U=als["U"], V=als["V"]),
+            "Dos torres": cargar_neuronal(MODELOS / "dos_torres.pt", ctx.usuarios, ctx.destinos)}
 
 
 def entrenar_neuronal(ctx: Contexto, hp: dict, semilla: int = 42, K: int = 10, registro=None):

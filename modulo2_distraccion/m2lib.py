@@ -264,22 +264,23 @@ def red_desde_cero(n_clases: int, filtros=(32, 64, 128, 256), dropout=0.3):
                          nn.Dropout(dropout), nn.Linear(entrada, n_clases))
 
 
-def red_preentrenada(nombre: str, n_clases: int, dropout=0.2, descongelar="todo"):
-    """Red de torchvision con pesos de ImageNet y una cabeza nueva de n_clases."""
+def red_preentrenada(nombre: str, n_clases: int, dropout=0.2, descongelar="todo", pesos=True):
+    """Red de torchvision con pesos de ImageNet y una cabeza nueva de n_clases.
+    pesos=False crea la misma arquitectura sin descargar ImageNet (para cargar un modelo guardado)."""
     import torch.nn as nn
     from torchvision import models as M
 
     if nombre == "resnet18":
-        red = M.resnet18(weights=M.ResNet18_Weights.IMAGENET1K_V1)
+        red = M.resnet18(weights=M.ResNet18_Weights.IMAGENET1K_V1 if pesos else None)
         red.fc = nn.Sequential(nn.Dropout(dropout), nn.Linear(red.fc.in_features, n_clases))
         cabeza, ultimo = red.fc, red.layer4
     elif nombre == "mobilenet_v3_small":
-        red = M.mobilenet_v3_small(weights=M.MobileNet_V3_Small_Weights.IMAGENET1K_V1)
+        red = M.mobilenet_v3_small(weights=M.MobileNet_V3_Small_Weights.IMAGENET1K_V1 if pesos else None)
         red.classifier[2] = nn.Dropout(dropout)
         red.classifier[3] = nn.Linear(red.classifier[3].in_features, n_clases)
         cabeza, ultimo = red.classifier, red.features[-3:]
     elif nombre == "efficientnet_b0":
-        red = M.efficientnet_b0(weights=M.EfficientNet_B0_Weights.IMAGENET1K_V1)
+        red = M.efficientnet_b0(weights=M.EfficientNet_B0_Weights.IMAGENET1K_V1 if pesos else None)
         red.classifier = nn.Sequential(nn.Dropout(dropout), nn.Linear(red.classifier[1].in_features, n_clases))
         cabeza, ultimo = red.classifier, red.features[-2:]
     else:
@@ -466,11 +467,11 @@ def optimizador(params, nombre: str, lr: float, weight_decay: float):
     raise ValueError(nombre)
 
 
-def construir(tipo: str, hp: dict, n_clases: int):
+def construir(tipo: str, hp: dict, n_clases: int, pesos=True):
     """tipo: 'cnn' (desde cero) o el nombre de una red preentrenada."""
     if tipo == "cnn":
         return red_desde_cero(n_clases, hp.get("filtros", (32, 64, 128, 256)), hp["dropout"])
-    return red_preentrenada(tipo, n_clases, hp["dropout"], hp.get("descongelar", "todo"))
+    return red_preentrenada(tipo, n_clases, hp["dropout"], hp.get("descongelar", "todo"), pesos)
 
 
 def entrenar(red, ds_ent, ds_val, hp: dict, epocas: int, paciencia: int, tamano_lote: int,

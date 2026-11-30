@@ -201,7 +201,7 @@ def cargar_modelo(familia: str):
     import torch
 
     d = torch.load(m2lib.MODELOS / f"{familia}.pt", map_location="cpu", weights_only=False)
-    red = m2lib.construir(d["tipo"], d["hp"], len(d["clases"]))
+    red = m2lib.construir(d["tipo"], d["hp"], len(d["clases"]), pesos=False)  # el estado guardado trae todos los pesos
     red.load_state_dict(d["estado"])
     return red.eval(), d
 

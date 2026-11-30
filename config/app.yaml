@@ -1,0 +1,17 @@
+# Aplicación web (app/app.py). Se levanta con:  uv run streamlit run app/app.py
+titulo: "Sistema inteligente de transporte intermunicipal"
+
+# Enlaces que exige el enunciado. Vacío = se muestra "pendiente".
+enlaces:
+  reporte: ""               # TODO: URL de la entrada de blog con el reporte técnico
+  video_promocional: ""     # TODO: URL del video promocional (2–3 min)
+  repositorio: ""           # TODO: URL del repositorio Git
+  videos_individuales: []   # TODO: lista de {nombre: "...", url: "..."}, uno por integrante
+
+demanda:
+  familia_red: secuencial   # secuencial | mlp: red guardada que se usa para el pronóstico futuro
+
+distraccion:
+  # orden de preferencia: el primero que exista en modulo2_distraccion/models/
+  modelos: [transfer, cnn, logistica]
+  ejemplos: 12              # imágenes de prueba ofrecidas como ejemplo

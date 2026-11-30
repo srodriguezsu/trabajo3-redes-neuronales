@@ -1,0 +1,83 @@
+# Módulo 3 - Recomendación de destinos de viaje
+# Datos: Mehra, A. (2024). Travel Recommendation Dataset (India Travel Recommender System Dataset),
+# versión 1 (2024-01-23). Kaggle. https://www.kaggle.com/datasets/amanmehra23/travel-recommendation-dataset
+# Son SINTÉTICOS: la descripción de la fuente dice "This dataset was generated for educational and
+# research purposes" (ver notebook 01 para la evidencia empírica).
+
+datos:
+  url_zip: "https://www.kaggle.com/api/v1/datasets/download/amanmehra23/travel-recommendation-dataset"
+  sha256_zip: "117e3135b2fb8ff1ecb1e3a2d4b57315273f7954520567bbb5663af2912d004d"
+  # Interacción implícita = el usuario visitó (UserHistory) o reseñó (Reviews) el destino.
+  # La calificación no define la interacción (ver notebook 01: no se relaciona con nada).
+
+particion:
+  semilla: 42
+  min_para_prueba: 2        # usuario con >= 2 interacciones: una al azar va a prueba
+  min_para_validacion: 3    # y si tiene >= 3, otra va a validación; el resto, a entrenamiento
+
+evaluacion:
+  K: 10                     # destinos que se muestran (caso de uso: carrusel en la app / correo)
+  Ks: [1, 2, 3, 5, 10, 15, 20]
+  max_pocas: 1              # usuario "con pocas interacciones": <= max_pocas en entrenamiento
+
+popularidad: {}             # conteo de interacciones de entrenamiento; empates por el atributo Popularity
+
+knn:                        # filtrado colaborativo basado en ítems (similitud coseno)
+  vecinos: 50
+  espacio_vecinos: [10, 50, 1000]
+
+als:                        # factorización implícita (Hu, Koren y Volinsky, 2008)
+  factores: 16
+  regularizacion: 0.1
+  alpha: 10.0
+  iteraciones: 15
+  espacio:
+    factores: [8, 16, 32]
+    regularizacion: [0.01, 0.1, 1.0]
+    alpha: [1.0, 10.0, 40.0]
+
+neuronal:                   # dos torres: ID + variables de contenido de usuario y destino
+  dim: 16
+  capas_torre: [32]
+  dropout: 0.1
+  perdida: bpr              # bpr | bce
+  negativos: 4              # negativos muestreados por cada positivo
+  muestreo: uniforme        # uniforme | popularidad (p ∝ conteo^0.75)
+  dropout_id: 0.3           # prob. de ocultar el ID durante el entrenamiento (arranque en frío)
+  optimizador: adam
+  lr: 0.003
+  weight_decay: 0.0001
+  lote: 256
+  epocas: 80
+  paciencia: 10
+
+busqueda:                   # búsqueda aleatoria con presupuesto explícito
+  n_config: 20
+  semilla: 42
+  espacio:
+    dim: [4, 8, 16, 32]
+    capas_torre: [[], [32], [64]]
+    dropout: [0.0, 0.1, 0.3]
+    perdida: [bpr, bce]
+    negativos: [1, 4, 8]
+    muestreo: [uniforme, popularidad]
+    dropout_id: [0.0, 0.3, 0.6]
+    lr: [0.001, 0.003, 0.01]
+    weight_decay: [0.0, 1.0e-5, 1.0e-4]
+
+semillas:
+  n: 30
+
+control_positivo:           # datos semisintéticos con señal plantada: ¿el pipeline la detecta?
+  fuerza: 0.8               # prob. de que cada interacción se reasigne a un destino del tipo preferido
+
+negocio:
+  campana:
+    destino: "Kerala Backwaters"   # uno de los 5 lugares (Name)
+    usuarios_objetivo: 100         # tamaño del grupo al que se muestra la promoción
+
+demo:
+  activo: false             # modo demostración (< 2 min)
+  n_config: 2
+  semillas: 2
+  epocas: 5

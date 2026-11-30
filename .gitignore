@@ -12,3 +12,5 @@ modulo2_distraccion/data/raw/*
 # notas locales de cada integrante (no se suben)
 privado/
 modulo2_distraccion/results/log_*.txt
+modulo3_recomendacion/data/raw/*
+!modulo3_recomendacion/data/raw/.gitkeep

@@ -14,3 +14,7 @@ privado/
 modulo2_distraccion/results/log_*.txt
 modulo3_recomendacion/data/raw/*
 !modulo3_recomendacion/data/raw/.gitkeep
+
+# salidas del modo demostración del módulo 3 (no reemplazan los resultados completos)
+modulo3_recomendacion/results/*_demo.*
+modulo3_recomendacion/figures/*_demo.*

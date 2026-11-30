@@ -5,8 +5,12 @@
 # research purposes" (ver notebook 01 para la evidencia empírica).
 
 datos:
-  url_zip: "https://www.kaggle.com/api/v1/datasets/download/amanmehra23/travel-recommendation-dataset"
-  sha256_zip: "117e3135b2fb8ff1ecb1e3a2d4b57315273f7954520567bbb5663af2912d004d"
+  kaggle: "amanmehra23/travel-recommendation-dataset/versions/1"   # se descarga con kagglehub, sin credenciales
+  sha256:
+    Expanded_Destinations.csv: "5e311d3df9ebd626df28c90060b4804cfaeaee11012e1ffcfcc27c1817179766"
+    Final_Updated_Expanded_Reviews.csv: "bd9a10fb063592418511fa05350862fc6e8e81d6ab087422992ce64a066aca48"
+    Final_Updated_Expanded_UserHistory.csv: "df8a5b21e0c1f45ca9e48dfe98db83ae291a45ee0f8be800bd4274a81ac7307b"
+    Final_Updated_Expanded_Users.csv: "a3c51b1583ed727fed42278af77bde007aeba2a71fc1fd17c477080e275aaeac"
   # Interacción implícita = el usuario visitó (UserHistory) o reseñó (Reviews) el destino.
   # La calificación no define la interacción (ver notebook 01: no se relaciona con nada).
 

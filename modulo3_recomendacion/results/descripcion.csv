@@ -1,0 +1,13 @@
+,valor
+usuarios (tabla Users),999
+usuarios con al menos una interacción,858
+destinos (tabla Destinations),1000
+destinos con al menos una interacción,866
+lugares distintos (columna Name),5
+visitas (UserHistory),999
+reseñas (Reviews),999
+pares que aparecen en las dos fuentes,0
+interacciones (pares usuario–destino únicos),1998
+escala de calificación,"1 a 5, enteros"
+densidad de la matriz 999 × 1000,0.200%
+densidad entre usuarios y destinos con interacción,0.269%

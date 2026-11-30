@@ -1,0 +1,24 @@
+archivo,variable,tipo,valores distintos,ejemplo
+Expanded_Destinations.csv,DestinationID,int64,1000,1
+Expanded_Destinations.csv,Name,str,5,Taj Mahal
+Expanded_Destinations.csv,State,str,5,Uttar Pradesh
+Expanded_Destinations.csv,Type,str,5,Historical
+Expanded_Destinations.csv,Popularity,float64,1000,8.691906258695031
+Expanded_Destinations.csv,BestTimeToVisit,str,5,Nov-Feb
+Final_Updated_Expanded_Users.csv,UserID,int64,999,1
+Final_Updated_Expanded_Users.csv,Name,str,20,Kavya
+Final_Updated_Expanded_Users.csv,Email,str,20,kavya@example.com
+Final_Updated_Expanded_Users.csv,Preferences,str,3,"Beaches, Historical"
+Final_Updated_Expanded_Users.csv,Gender,str,2,Female
+Final_Updated_Expanded_Users.csv,NumberOfAdults,int64,2,1
+Final_Updated_Expanded_Users.csv,NumberOfChildren,int64,3,0
+Final_Updated_Expanded_UserHistory.csv,HistoryID,int64,999,1
+Final_Updated_Expanded_UserHistory.csv,UserID,int64,642,525
+Final_Updated_Expanded_UserHistory.csv,DestinationID,int64,638,760
+Final_Updated_Expanded_UserHistory.csv,VisitDate,str,3,2024-01-01
+Final_Updated_Expanded_UserHistory.csv,ExperienceRating,int64,5,3
+Final_Updated_Expanded_Reviews.csv,ReviewID,int64,999,1
+Final_Updated_Expanded_Reviews.csv,DestinationID,int64,651,178
+Final_Updated_Expanded_Reviews.csv,UserID,int64,624,327
+Final_Updated_Expanded_Reviews.csv,Rating,int64,5,2
+Final_Updated_Expanded_Reviews.csv,ReviewText,str,3,Incredible monument!

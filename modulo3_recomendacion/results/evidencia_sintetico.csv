@@ -1,0 +1,11 @@
+comprobación,resultado,esperable con datos reales
+Lugares distintos entre los 1000 destinos,5 (cada uno repetido 200–200 veces con otro ID),cientos de lugares distintos
+"Estado, tipo y mejor época dentro de un mismo lugar",constantes,—
+Nombres / correos distintos entre 999 usuarios,20 / 20 (dominio ['example.com']),casi todos distintos
+Fechas de visita distintas,"3: ['2024-01-01', '2024-02-15', '2024-03-20']",fechas repartidas en el tiempo
+Fecha determinada por (HistoryID − 1) mod 3,True,False
+Textos de reseña distintos,"3, cada uno 333–333 veces",texto libre
+"Texto de reseña vs tipo del destino (χ², p)",0.88,p ≈ 0 ('Loved the beaches!' en playas)
+Combinaciones de preferencias,"3, cada una 333 usuarios",muchas combinaciones
+"Calificación (historial) vs uniforme (χ², p)",0.12,sesgo hacia 4–5
+Interacciones cuyo tipo está en las preferencias,42.3% (azar: 40.0%),muy por encima del azar

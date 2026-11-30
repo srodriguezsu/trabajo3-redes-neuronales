@@ -1,0 +1,1999 @@
+usuario,item,usuario_id,destino_id,fuente,calificacion,fecha,texto
+0,466,1,467,historial,3.0,2024-03-20,
+0,940,1,941,historial,5.0,2024-02-15,
+1,384,2,385,historial,5.0,2024-01-01,
+1,436,2,437,historial,2.0,2024-01-01,
+1,706,2,707,resena,5.0,,Incredible monument!
+2,420,3,421,historial,4.0,2024-01-01,
+2,903,3,904,historial,4.0,2024-01-01,
+3,83,4,84,resena,1.0,,A historical wonder
+3,463,4,464,resena,3.0,,A historical wonder
+3,469,4,470,resena,2.0,,Incredible monument!
+3,776,4,777,resena,5.0,,Loved the beaches!
+3,866,4,867,resena,1.0,,A historical wonder
+4,207,5,208,resena,3.0,,Loved the beaches!
+4,424,5,425,historial,3.0,2024-02-15,
+5,962,6,963,resena,5.0,,A historical wonder
+6,669,7,670,historial,1.0,2024-03-20,
+6,952,7,953,historial,5.0,2024-01-01,
+7,49,8,50,historial,5.0,2024-03-20,
+7,203,8,204,historial,5.0,2024-03-20,
+8,889,9,890,historial,4.0,2024-02-15,
+8,958,9,959,historial,2.0,2024-01-01,
+8,995,9,996,historial,5.0,2024-03-20,
+9,129,10,130,resena,1.0,,A historical wonder
+9,546,10,547,resena,3.0,,Loved the beaches!
+10,88,11,89,historial,3.0,2024-02-15,
+11,926,12,927,resena,2.0,,A historical wonder
+12,49,13,50,historial,5.0,2024-02-15,
+12,339,13,340,historial,5.0,2024-01-01,
+12,993,13,994,historial,2.0,2024-01-01,
+13,479,14,480,resena,1.0,,Incredible monument!
+13,623,14,624,resena,5.0,,Incredible monument!
+14,221,15,222,historial,1.0,2024-02-15,
+14,314,15,315,resena,5.0,,Loved the beaches!
+14,480,15,481,historial,4.0,2024-02-15,
+14,700,15,701,historial,2.0,2024-02-15,
+14,973,15,974,resena,5.0,,Incredible monument!
+15,39,16,40,historial,4.0,2024-01-01,
+15,112,16,113,resena,2.0,,Loved the beaches!
+15,175,16,176,historial,1.0,2024-02-15,
+15,969,16,970,historial,2.0,2024-01-01,
+16,609,17,610,historial,4.0,2024-01-01,
+16,763,17,764,historial,3.0,2024-02-15,
+17,581,18,582,historial,1.0,2024-02-15,
+17,882,18,883,historial,1.0,2024-01-01,
+19,267,20,268,resena,2.0,,Loved the beaches!
+19,310,20,311,historial,5.0,2024-01-01,
+19,428,20,429,resena,4.0,,Loved the beaches!
+19,433,20,434,resena,4.0,,Incredible monument!
+19,490,20,491,resena,5.0,,Loved the beaches!
+19,673,20,674,historial,4.0,2024-01-01,
+19,830,20,831,resena,3.0,,A historical wonder
+20,117,21,118,resena,3.0,,Incredible monument!
+20,346,21,347,resena,3.0,,A historical wonder
+20,488,21,489,historial,3.0,2024-03-20,
+22,724,23,725,historial,3.0,2024-01-01,
+22,761,23,762,resena,4.0,,Loved the beaches!
+23,271,24,272,historial,4.0,2024-01-01,
+23,529,24,530,resena,3.0,,Loved the beaches!
+25,317,26,318,resena,5.0,,Loved the beaches!
+25,681,26,682,resena,2.0,,Loved the beaches!
+25,951,26,952,historial,5.0,2024-03-20,
+26,129,27,130,historial,1.0,2024-01-01,
+26,701,27,702,historial,5.0,2024-01-01,
+28,378,29,379,resena,4.0,,A historical wonder
+28,504,29,505,historial,3.0,2024-02-15,
+29,238,30,239,historial,5.0,2024-01-01,
+29,511,30,512,resena,4.0,,A historical wonder
+30,136,31,137,resena,2.0,,A historical wonder
+30,304,31,305,resena,4.0,,A historical wonder
+32,977,33,978,historial,4.0,2024-02-15,
+33,296,34,297,historial,1.0,2024-03-20,
+33,885,34,886,historial,5.0,2024-02-15,
+33,909,34,910,historial,5.0,2024-01-01,
+33,952,34,953,resena,4.0,,Incredible monument!
+34,90,35,91,historial,5.0,2024-02-15,
+34,133,35,134,resena,5.0,,A historical wonder
+34,572,35,573,historial,2.0,2024-02-15,
+34,976,35,977,historial,4.0,2024-01-01,
+35,269,36,270,resena,1.0,,Incredible monument!
+35,491,36,492,resena,5.0,,A historical wonder
+36,908,37,909,historial,3.0,2024-03-20,
+38,332,39,333,resena,5.0,,A historical wonder
+38,506,39,507,resena,5.0,,Incredible monument!
+39,435,40,436,resena,2.0,,Loved the beaches!
+39,653,40,654,historial,5.0,2024-01-01,
+39,919,40,920,resena,4.0,,A historical wonder
+41,188,42,189,historial,2.0,2024-01-01,
+41,467,42,468,historial,2.0,2024-03-20,
+41,499,42,500,historial,4.0,2024-01-01,
+41,652,42,653,historial,1.0,2024-03-20,
+42,159,43,160,resena,4.0,,Loved the beaches!
+42,199,43,200,historial,1.0,2024-03-20,
+43,229,44,230,historial,2.0,2024-03-20,
+43,545,44,546,resena,4.0,,Loved the beaches!
+43,669,44,670,historial,5.0,2024-02-15,
+44,473,45,474,historial,2.0,2024-01-01,
+44,924,45,925,historial,4.0,2024-01-01,
+45,486,46,487,historial,1.0,2024-02-15,
+45,543,46,544,resena,2.0,,Loved the beaches!
+46,337,47,338,resena,5.0,,A historical wonder
+46,422,47,423,resena,3.0,,Loved the beaches!
+46,738,47,739,resena,4.0,,Loved the beaches!
+47,149,48,150,resena,3.0,,A historical wonder
+47,263,48,264,resena,4.0,,Loved the beaches!
+48,511,49,512,resena,3.0,,Loved the beaches!
+48,698,49,699,resena,1.0,,Incredible monument!
+48,723,49,724,resena,4.0,,Loved the beaches!
+48,745,49,746,resena,5.0,,Incredible monument!
+49,20,50,21,historial,2.0,2024-01-01,
+49,113,50,114,historial,3.0,2024-02-15,
+49,223,50,224,historial,2.0,2024-01-01,
+50,950,51,951,historial,5.0,2024-03-20,
+50,966,51,967,resena,1.0,,Incredible monument!
+51,774,52,775,resena,5.0,,Loved the beaches!
+51,888,52,889,resena,3.0,,A historical wonder
+52,500,53,501,resena,5.0,,A historical wonder
+52,937,53,938,historial,5.0,2024-03-20,
+53,209,54,210,resena,1.0,,A historical wonder
+53,677,54,678,historial,2.0,2024-03-20,
+54,270,55,271,historial,4.0,2024-02-15,
+54,731,55,732,resena,2.0,,A historical wonder
+54,807,55,808,historial,3.0,2024-02-15,
+55,91,56,92,historial,5.0,2024-03-20,
+56,925,57,926,resena,2.0,,A historical wonder
+57,800,58,801,resena,5.0,,A historical wonder
+57,830,58,831,resena,5.0,,Incredible monument!
+58,467,59,468,historial,4.0,2024-02-15,
+59,319,60,320,historial,4.0,2024-03-20,
+59,420,60,421,historial,2.0,2024-03-20,
+59,817,60,818,resena,3.0,,Incredible monument!
+60,338,61,339,historial,5.0,2024-01-01,
+60,920,61,921,resena,2.0,,Loved the beaches!
+62,288,63,289,resena,1.0,,A historical wonder
+62,746,63,747,historial,2.0,2024-02-15,
+62,824,63,825,historial,2.0,2024-03-20,
+64,117,65,118,historial,1.0,2024-03-20,
+64,493,65,494,historial,3.0,2024-03-20,
+64,921,65,922,historial,4.0,2024-03-20,
+65,296,66,297,resena,2.0,,Loved the beaches!
+66,652,67,653,historial,4.0,2024-03-20,
+66,834,67,835,historial,4.0,2024-03-20,
+67,513,68,514,resena,3.0,,Loved the beaches!
+68,91,69,92,historial,2.0,2024-03-20,
+68,169,69,170,historial,2.0,2024-02-15,
+68,848,69,849,resena,1.0,,Incredible monument!
+69,40,70,41,historial,3.0,2024-03-20,
+69,206,70,207,resena,3.0,,A historical wonder
+69,295,70,296,resena,5.0,,A historical wonder
+69,296,70,297,resena,3.0,,A historical wonder
+69,516,70,517,resena,4.0,,Loved the beaches!
+70,69,71,70,resena,2.0,,Incredible monument!
+70,522,71,523,resena,1.0,,A historical wonder
+70,839,71,840,historial,4.0,2024-01-01,
+71,713,72,714,historial,3.0,2024-01-01,
+72,51,73,52,resena,1.0,,A historical wonder
+72,314,73,315,historial,1.0,2024-02-15,
+73,800,74,801,historial,1.0,2024-02-15,
+74,16,75,17,resena,1.0,,Incredible monument!
+75,28,76,29,historial,5.0,2024-02-15,
+75,309,76,310,historial,2.0,2024-02-15,
+75,583,76,584,resena,2.0,,Loved the beaches!
+75,585,76,586,resena,5.0,,Incredible monument!
+75,635,76,636,resena,5.0,,Incredible monument!
+76,802,77,803,historial,5.0,2024-03-20,
+77,60,78,61,historial,4.0,2024-02-15,
+77,428,78,429,resena,3.0,,Loved the beaches!
+77,580,78,581,historial,3.0,2024-03-20,
+78,492,79,493,historial,4.0,2024-01-01,
+78,968,79,969,resena,1.0,,Incredible monument!
+79,48,80,49,historial,2.0,2024-01-01,
+79,175,80,176,resena,1.0,,Loved the beaches!
+79,647,80,648,historial,3.0,2024-02-15,
+79,872,80,873,historial,1.0,2024-01-01,
+80,804,81,805,historial,3.0,2024-01-01,
+80,908,81,909,resena,4.0,,A historical wonder
+81,359,82,360,historial,4.0,2024-01-01,
+81,917,82,918,resena,2.0,,A historical wonder
+82,764,83,765,resena,1.0,,Loved the beaches!
+83,176,84,177,resena,2.0,,A historical wonder
+83,292,84,293,resena,2.0,,Loved the beaches!
+83,438,84,439,resena,3.0,,A historical wonder
+85,89,86,90,resena,1.0,,A historical wonder
+86,13,87,14,historial,4.0,2024-01-01,
+86,253,87,254,historial,3.0,2024-03-20,
+87,382,88,383,historial,2.0,2024-02-15,
+87,684,88,685,resena,5.0,,Loved the beaches!
+87,888,88,889,historial,1.0,2024-01-01,
+88,915,89,916,resena,5.0,,Incredible monument!
+90,152,91,153,historial,5.0,2024-03-20,
+90,447,91,448,resena,2.0,,Incredible monument!
+90,953,91,954,historial,3.0,2024-03-20,
+91,100,92,101,historial,3.0,2024-03-20,
+91,407,92,408,resena,3.0,,A historical wonder
+91,476,92,477,historial,1.0,2024-02-15,
+92,832,93,833,historial,1.0,2024-03-20,
+92,846,93,847,historial,4.0,2024-02-15,
+92,919,93,920,historial,2.0,2024-02-15,
+93,279,94,280,historial,1.0,2024-01-01,
+94,66,95,67,historial,2.0,2024-03-20,
+94,128,95,129,resena,4.0,,Loved the beaches!
+94,187,95,188,resena,5.0,,Incredible monument!
+94,597,95,598,resena,2.0,,A historical wonder
+96,661,97,662,resena,4.0,,A historical wonder
+97,397,98,398,historial,1.0,2024-01-01,
+97,616,98,617,historial,5.0,2024-03-20,
+98,36,99,37,historial,4.0,2024-02-15,
+98,102,99,103,resena,4.0,,Incredible monument!
+99,52,100,53,historial,3.0,2024-01-01,
+99,197,100,198,resena,3.0,,Loved the beaches!
+99,217,100,218,resena,2.0,,A historical wonder
+100,115,101,116,resena,2.0,,A historical wonder
+100,475,101,476,resena,3.0,,Loved the beaches!
+100,506,101,507,resena,3.0,,A historical wonder
+100,536,101,537,historial,4.0,2024-02-15,
+100,877,101,878,resena,5.0,,A historical wonder
+100,983,101,984,historial,3.0,2024-01-01,
+101,123,102,124,resena,5.0,,A historical wonder
+101,510,102,511,historial,3.0,2024-03-20,
+101,848,102,849,historial,2.0,2024-02-15,
+102,292,103,293,resena,4.0,,Incredible monument!
+102,304,103,305,resena,2.0,,A historical wonder
+102,827,103,828,historial,2.0,2024-01-01,
+103,462,104,463,resena,2.0,,Incredible monument!
+103,634,104,635,historial,1.0,2024-03-20,
+105,356,106,357,historial,2.0,2024-01-01,
+105,654,106,655,historial,1.0,2024-03-20,
+106,129,107,130,historial,5.0,2024-01-01,
+106,523,107,524,resena,4.0,,Loved the beaches!
+107,736,108,737,historial,2.0,2024-01-01,
+108,290,109,291,resena,5.0,,Loved the beaches!
+108,404,109,405,historial,5.0,2024-03-20,
+108,918,109,919,resena,5.0,,Incredible monument!
+108,976,109,977,resena,3.0,,Incredible monument!
+110,913,111,914,resena,2.0,,Incredible monument!
+110,989,111,990,resena,5.0,,Loved the beaches!
+111,372,112,373,resena,4.0,,A historical wonder
+111,690,112,691,historial,5.0,2024-01-01,
+112,272,113,273,resena,1.0,,Incredible monument!
+112,547,113,548,resena,4.0,,Loved the beaches!
+113,484,114,485,historial,5.0,2024-01-01,
+113,766,114,767,resena,5.0,,Loved the beaches!
+114,49,115,50,historial,3.0,2024-02-15,
+116,153,117,154,historial,2.0,2024-03-20,
+116,365,117,366,historial,1.0,2024-03-20,
+116,550,117,551,resena,2.0,,Loved the beaches!
+116,968,117,969,resena,5.0,,Incredible monument!
+117,326,118,327,resena,1.0,,Incredible monument!
+117,765,118,766,resena,2.0,,A historical wonder
+118,401,119,402,historial,4.0,2024-03-20,
+120,234,121,235,historial,2.0,2024-03-20,
+120,872,121,873,resena,2.0,,Loved the beaches!
+120,944,121,945,historial,5.0,2024-02-15,
+121,347,122,348,historial,1.0,2024-03-20,
+122,48,123,49,historial,2.0,2024-02-15,
+122,117,123,118,resena,3.0,,A historical wonder
+122,147,123,148,historial,3.0,2024-02-15,
+122,621,123,622,historial,4.0,2024-01-01,
+123,871,124,872,resena,2.0,,A historical wonder
+123,880,124,881,historial,3.0,2024-02-15,
+124,831,125,832,resena,5.0,,Incredible monument!
+124,903,125,904,resena,3.0,,Incredible monument!
+125,3,126,4,resena,5.0,,Loved the beaches!
+125,286,126,287,resena,4.0,,A historical wonder
+125,334,126,335,resena,4.0,,Incredible monument!
+125,752,126,753,resena,2.0,,Loved the beaches!
+125,982,126,983,historial,3.0,2024-02-15,
+126,718,127,719,resena,4.0,,A historical wonder
+126,937,127,938,historial,3.0,2024-02-15,
+127,205,128,206,resena,5.0,,Incredible monument!
+127,329,128,330,historial,3.0,2024-02-15,
+127,368,128,369,resena,2.0,,Incredible monument!
+127,604,128,605,resena,1.0,,Incredible monument!
+128,239,129,240,historial,3.0,2024-02-15,
+128,398,129,399,historial,2.0,2024-01-01,
+128,585,129,586,historial,3.0,2024-01-01,
+128,631,129,632,resena,5.0,,A historical wonder
+129,95,130,96,resena,5.0,,Incredible monument!
+130,119,131,120,resena,3.0,,A historical wonder
+131,838,132,839,historial,5.0,2024-03-20,
+131,966,132,967,historial,2.0,2024-02-15,
+132,83,133,84,resena,2.0,,A historical wonder
+132,129,133,130,resena,5.0,,Loved the beaches!
+132,241,133,242,historial,4.0,2024-03-20,
+133,301,134,302,resena,2.0,,A historical wonder
+133,414,134,415,resena,4.0,,Incredible monument!
+134,817,135,818,historial,4.0,2024-03-20,
+134,835,135,836,historial,5.0,2024-03-20,
+134,915,135,916,resena,3.0,,Loved the beaches!
+134,977,135,978,resena,1.0,,A historical wonder
+135,254,136,255,resena,2.0,,Loved the beaches!
+136,304,137,305,historial,5.0,2024-02-15,
+137,237,138,238,resena,1.0,,Loved the beaches!
+139,139,140,140,resena,3.0,,A historical wonder
+139,532,140,533,resena,4.0,,Incredible monument!
+139,698,140,699,resena,2.0,,A historical wonder
+139,883,140,884,resena,1.0,,A historical wonder
+140,706,141,707,historial,2.0,2024-02-15,
+141,380,142,381,resena,2.0,,Incredible monument!
+142,938,143,939,historial,1.0,2024-01-01,
+143,678,144,679,resena,2.0,,A historical wonder
+144,649,145,650,resena,1.0,,Incredible monument!
+145,708,146,709,historial,2.0,2024-02-15,
+145,916,146,917,resena,3.0,,Incredible monument!
+146,420,147,421,resena,5.0,,Incredible monument!
+147,152,148,153,resena,3.0,,A historical wonder
+147,175,148,176,historial,1.0,2024-03-20,
+147,300,148,301,historial,2.0,2024-02-15,
+147,367,148,368,historial,4.0,2024-01-01,
+148,675,149,676,resena,3.0,,Loved the beaches!
+150,534,151,535,resena,2.0,,Incredible monument!
+150,748,151,749,resena,4.0,,A historical wonder
+151,965,152,966,resena,3.0,,A historical wonder
+152,719,153,720,historial,4.0,2024-01-01,
+152,863,153,864,historial,2.0,2024-02-15,
+154,566,155,567,historial,5.0,2024-03-20,
+157,551,158,552,historial,4.0,2024-01-01,
+157,607,158,608,resena,1.0,,A historical wonder
+157,966,158,967,historial,2.0,2024-03-20,
+158,476,159,477,historial,3.0,2024-03-20,
+159,95,160,96,historial,1.0,2024-02-15,
+159,332,160,333,resena,1.0,,Incredible monument!
+160,965,161,966,resena,2.0,,A historical wonder
+161,212,162,213,resena,4.0,,Incredible monument!
+162,57,163,58,historial,4.0,2024-01-01,
+162,168,163,169,resena,1.0,,A historical wonder
+164,272,165,273,resena,2.0,,Incredible monument!
+164,353,165,354,resena,5.0,,A historical wonder
+164,363,165,364,resena,2.0,,Loved the beaches!
+164,397,165,398,resena,5.0,,Incredible monument!
+164,518,165,519,historial,3.0,2024-02-15,
+164,927,165,928,resena,4.0,,Loved the beaches!
+165,258,166,259,historial,5.0,2024-01-01,
+165,697,166,698,historial,1.0,2024-02-15,
+166,392,167,393,resena,5.0,,Loved the beaches!
+167,300,168,301,historial,2.0,2024-01-01,
+167,330,168,331,historial,5.0,2024-03-20,
+167,333,168,334,resena,4.0,,Incredible monument!
+167,931,168,932,historial,2.0,2024-03-20,
+168,195,169,196,historial,5.0,2024-03-20,
+168,301,169,302,resena,3.0,,Incredible monument!
+168,391,169,392,historial,1.0,2024-01-01,
+168,414,169,415,resena,1.0,,Loved the beaches!
+169,178,170,179,resena,1.0,,A historical wonder
+170,386,171,387,resena,4.0,,Loved the beaches!
+171,945,172,946,historial,1.0,2024-01-01,
+173,174,174,175,historial,2.0,2024-01-01,
+173,710,174,711,resena,1.0,,A historical wonder
+173,717,174,718,resena,5.0,,Loved the beaches!
+173,783,174,784,historial,1.0,2024-01-01,
+176,16,177,17,historial,2.0,2024-02-15,
+176,465,177,466,historial,5.0,2024-01-01,
+177,141,178,142,historial,4.0,2024-01-01,
+178,391,179,392,resena,1.0,,Incredible monument!
+178,629,179,630,resena,2.0,,A historical wonder
+179,59,180,60,resena,2.0,,A historical wonder
+179,501,180,502,resena,5.0,,A historical wonder
+179,899,180,900,resena,1.0,,Loved the beaches!
+179,959,180,960,historial,3.0,2024-01-01,
+180,281,181,282,resena,4.0,,A historical wonder
+180,868,181,869,historial,1.0,2024-03-20,
+181,6,182,7,historial,5.0,2024-03-20,
+181,109,182,110,resena,5.0,,Loved the beaches!
+181,938,182,939,resena,3.0,,Loved the beaches!
+182,602,183,603,resena,1.0,,Incredible monument!
+183,60,184,61,resena,4.0,,Loved the beaches!
+183,393,184,394,historial,3.0,2024-03-20,
+183,484,184,485,historial,1.0,2024-03-20,
+183,531,184,532,historial,5.0,2024-02-15,
+183,537,184,538,resena,5.0,,A historical wonder
+183,877,184,878,historial,3.0,2024-01-01,
+184,767,185,768,historial,3.0,2024-01-01,
+185,985,186,986,historial,2.0,2024-02-15,
+186,716,187,717,historial,4.0,2024-03-20,
+186,996,187,997,resena,4.0,,A historical wonder
+187,209,188,210,resena,2.0,,Loved the beaches!
+187,386,188,387,historial,5.0,2024-01-01,
+187,631,188,632,resena,1.0,,Incredible monument!
+187,639,188,640,resena,1.0,,Incredible monument!
+188,769,189,770,resena,5.0,,Loved the beaches!
+188,977,189,978,historial,3.0,2024-02-15,
+189,546,190,547,resena,2.0,,Loved the beaches!
+189,655,190,656,resena,4.0,,A historical wonder
+189,944,190,945,resena,5.0,,A historical wonder
+190,23,191,24,resena,3.0,,A historical wonder
+190,388,191,389,historial,1.0,2024-03-20,
+190,619,191,620,resena,2.0,,Incredible monument!
+190,908,191,909,resena,2.0,,Loved the beaches!
+191,787,192,788,resena,2.0,,Loved the beaches!
+191,815,192,816,resena,4.0,,A historical wonder
+192,743,193,744,resena,1.0,,Loved the beaches!
+193,430,194,431,resena,2.0,,Loved the beaches!
+194,897,195,898,historial,4.0,2024-01-01,
+195,550,196,551,resena,1.0,,A historical wonder
+196,395,197,396,historial,4.0,2024-01-01,
+196,642,197,643,resena,1.0,,A historical wonder
+196,727,197,728,historial,4.0,2024-02-15,
+197,935,198,936,resena,2.0,,A historical wonder
+198,395,199,396,historial,3.0,2024-01-01,
+198,716,199,717,resena,5.0,,Loved the beaches!
+199,665,200,666,resena,4.0,,Incredible monument!
+199,825,200,826,historial,3.0,2024-03-20,
+200,773,201,774,historial,3.0,2024-01-01,
+200,987,201,988,historial,3.0,2024-01-01,
+201,455,202,456,resena,2.0,,A historical wonder
+203,204,204,205,historial,2.0,2024-03-20,
+204,675,205,676,resena,3.0,,A historical wonder
+205,353,206,354,historial,2.0,2024-03-20,
+206,541,207,542,resena,3.0,,Loved the beaches!
+206,586,207,587,historial,3.0,2024-02-15,
+207,807,208,808,historial,3.0,2024-01-01,
+208,268,209,269,resena,3.0,,Loved the beaches!
+208,356,209,357,historial,4.0,2024-03-20,
+208,726,209,727,historial,1.0,2024-02-15,
+209,300,210,301,historial,1.0,2024-03-20,
+210,315,211,316,resena,1.0,,Incredible monument!
+210,713,211,714,historial,3.0,2024-01-01,
+211,41,212,42,historial,1.0,2024-02-15,
+211,68,212,69,resena,5.0,,Incredible monument!
+211,554,212,555,resena,5.0,,Loved the beaches!
+212,229,213,230,historial,2.0,2024-01-01,
+212,904,213,905,historial,4.0,2024-03-20,
+212,991,213,992,resena,1.0,,A historical wonder
+213,416,214,417,historial,3.0,2024-01-01,
+214,241,215,242,historial,5.0,2024-03-20,
+214,455,215,456,resena,4.0,,A historical wonder
+215,111,216,112,historial,1.0,2024-03-20,
+215,140,216,141,resena,2.0,,Incredible monument!
+215,145,216,146,resena,3.0,,Loved the beaches!
+216,173,217,174,historial,4.0,2024-03-20,
+216,187,217,188,historial,2.0,2024-02-15,
+216,321,217,322,resena,5.0,,Incredible monument!
+217,257,218,258,historial,1.0,2024-03-20,
+217,483,218,484,historial,3.0,2024-02-15,
+217,708,218,709,resena,5.0,,A historical wonder
+217,741,218,742,resena,2.0,,Incredible monument!
+219,46,220,47,resena,4.0,,Incredible monument!
+219,272,220,273,historial,5.0,2024-03-20,
+219,605,220,606,historial,3.0,2024-01-01,
+219,974,220,975,resena,3.0,,Loved the beaches!
+220,634,221,635,resena,3.0,,Incredible monument!
+220,998,221,999,resena,4.0,,Incredible monument!
+221,222,222,223,historial,4.0,2024-01-01,
+221,897,222,898,resena,1.0,,A historical wonder
+222,897,223,898,resena,2.0,,A historical wonder
+223,888,224,889,historial,4.0,2024-02-15,
+224,63,225,64,historial,5.0,2024-02-15,
+224,93,225,94,resena,2.0,,A historical wonder
+224,165,225,166,resena,1.0,,A historical wonder
+224,303,225,304,resena,4.0,,A historical wonder
+225,262,226,263,resena,1.0,,A historical wonder
+225,484,226,485,historial,5.0,2024-02-15,
+227,394,228,395,historial,1.0,2024-03-20,
+229,373,230,374,resena,3.0,,A historical wonder
+229,581,230,582,historial,3.0,2024-03-20,
+230,564,231,565,historial,5.0,2024-01-01,
+231,85,232,86,historial,4.0,2024-02-15,
+232,119,233,120,historial,5.0,2024-02-15,
+232,419,233,420,resena,1.0,,Incredible monument!
+232,700,233,701,resena,2.0,,Loved the beaches!
+233,41,234,42,historial,1.0,2024-03-20,
+233,54,234,55,historial,5.0,2024-01-01,
+233,198,234,199,historial,4.0,2024-01-01,
+233,675,234,676,historial,1.0,2024-01-01,
+233,871,234,872,historial,2.0,2024-02-15,
+233,883,234,884,historial,2.0,2024-03-20,
+233,964,234,965,resena,3.0,,Incredible monument!
+234,185,235,186,historial,2.0,2024-02-15,
+234,280,235,281,historial,1.0,2024-03-20,
+236,925,237,926,resena,5.0,,Loved the beaches!
+237,646,238,647,historial,5.0,2024-01-01,
+237,871,238,872,historial,2.0,2024-02-15,
+238,26,239,27,historial,4.0,2024-01-01,
+238,598,239,599,resena,1.0,,Loved the beaches!
+238,689,239,690,historial,5.0,2024-03-20,
+239,418,240,419,resena,4.0,,A historical wonder
+239,699,240,700,historial,1.0,2024-03-20,
+239,721,240,722,resena,5.0,,Loved the beaches!
+239,934,240,935,historial,2.0,2024-01-01,
+241,294,242,295,resena,3.0,,Loved the beaches!
+241,450,242,451,resena,5.0,,A historical wonder
+241,458,242,459,historial,5.0,2024-01-01,
+241,711,242,712,resena,2.0,,Loved the beaches!
+243,275,244,276,resena,5.0,,Incredible monument!
+243,706,244,707,resena,4.0,,A historical wonder
+243,969,244,970,resena,2.0,,Incredible monument!
+244,131,245,132,resena,2.0,,Loved the beaches!
+244,485,245,486,resena,3.0,,Incredible monument!
+245,143,246,144,resena,2.0,,A historical wonder
+246,290,247,291,historial,2.0,2024-01-01,
+246,360,247,361,historial,4.0,2024-03-20,
+249,661,250,662,historial,3.0,2024-02-15,
+249,752,250,753,historial,2.0,2024-03-20,
+250,835,251,836,resena,5.0,,A historical wonder
+251,39,252,40,resena,3.0,,Incredible monument!
+251,121,252,122,resena,4.0,,Incredible monument!
+251,503,252,504,historial,1.0,2024-03-20,
+251,617,252,618,historial,3.0,2024-02-15,
+251,629,252,630,resena,3.0,,Loved the beaches!
+251,996,252,997,historial,3.0,2024-02-15,
+252,704,253,705,resena,4.0,,A historical wonder
+253,300,254,301,historial,2.0,2024-02-15,
+254,117,255,118,resena,1.0,,Incredible monument!
+254,339,255,340,resena,4.0,,Incredible monument!
+255,241,256,242,historial,3.0,2024-01-01,
+255,492,256,493,resena,5.0,,Loved the beaches!
+255,527,256,528,resena,5.0,,Incredible monument!
+257,216,258,217,resena,1.0,,A historical wonder
+257,221,258,222,resena,3.0,,A historical wonder
+257,720,258,721,historial,1.0,2024-02-15,
+258,122,259,123,resena,4.0,,Incredible monument!
+258,335,259,336,historial,4.0,2024-02-15,
+258,794,259,795,resena,2.0,,A historical wonder
+258,878,259,879,historial,5.0,2024-03-20,
+259,6,260,7,historial,1.0,2024-01-01,
+259,166,260,167,historial,5.0,2024-02-15,
+259,207,260,208,historial,2.0,2024-03-20,
+259,961,260,962,resena,1.0,,A historical wonder
+260,119,261,120,historial,1.0,2024-01-01,
+260,219,261,220,resena,2.0,,Loved the beaches!
+260,694,261,695,resena,4.0,,Incredible monument!
+261,201,262,202,historial,2.0,2024-02-15,
+261,385,262,386,resena,4.0,,A historical wonder
+262,277,263,278,historial,2.0,2024-03-20,
+263,111,264,112,resena,1.0,,Loved the beaches!
+264,730,265,731,historial,1.0,2024-01-01,
+264,941,265,942,resena,3.0,,A historical wonder
+265,393,266,394,historial,3.0,2024-03-20,
+267,135,268,136,resena,2.0,,A historical wonder
+267,756,268,757,historial,1.0,2024-02-15,
+268,61,269,62,historial,3.0,2024-01-01,
+270,766,271,767,historial,2.0,2024-02-15,
+271,8,272,9,historial,2.0,2024-02-15,
+271,813,272,814,resena,1.0,,A historical wonder
+272,90,273,91,resena,5.0,,A historical wonder
+272,122,273,123,resena,4.0,,A historical wonder
+272,318,273,319,historial,3.0,2024-02-15,
+273,301,274,302,resena,4.0,,Loved the beaches!
+273,771,274,772,historial,4.0,2024-03-20,
+273,781,274,782,resena,2.0,,Loved the beaches!
+274,402,275,403,resena,3.0,,Incredible monument!
+275,475,276,476,historial,4.0,2024-02-15,
+275,927,276,928,historial,1.0,2024-02-15,
+276,14,277,15,resena,4.0,,Incredible monument!
+276,987,277,988,resena,4.0,,Loved the beaches!
+277,23,278,24,historial,2.0,2024-01-01,
+278,493,279,494,historial,5.0,2024-02-15,
+279,440,280,441,resena,2.0,,Loved the beaches!
+280,222,281,223,resena,4.0,,A historical wonder
+280,227,281,228,historial,5.0,2024-03-20,
+280,399,281,400,resena,5.0,,A historical wonder
+280,487,281,488,resena,4.0,,Loved the beaches!
+281,118,282,119,historial,3.0,2024-02-15,
+282,99,283,100,historial,3.0,2024-02-15,
+282,226,283,227,historial,5.0,2024-03-20,
+282,350,283,351,resena,2.0,,A historical wonder
+282,951,283,952,historial,5.0,2024-03-20,
+283,366,284,367,resena,5.0,,Incredible monument!
+283,910,284,911,resena,3.0,,Incredible monument!
+283,973,284,974,resena,5.0,,Loved the beaches!
+284,166,285,167,historial,2.0,2024-02-15,
+284,591,285,592,resena,1.0,,A historical wonder
+285,463,286,464,resena,2.0,,A historical wonder
+285,696,286,697,historial,2.0,2024-03-20,
+285,967,286,968,historial,1.0,2024-01-01,
+286,252,287,253,historial,4.0,2024-01-01,
+286,653,287,654,resena,4.0,,Incredible monument!
+286,997,287,998,resena,4.0,,Loved the beaches!
+287,157,288,158,historial,3.0,2024-03-20,
+287,912,288,913,resena,5.0,,Loved the beaches!
+287,957,288,958,historial,3.0,2024-02-15,
+288,246,289,247,resena,1.0,,Loved the beaches!
+288,681,289,682,resena,5.0,,A historical wonder
+289,132,290,133,historial,3.0,2024-02-15,
+289,168,290,169,historial,2.0,2024-01-01,
+289,618,290,619,historial,2.0,2024-02-15,
+289,681,290,682,historial,1.0,2024-01-01,
+290,674,291,675,historial,1.0,2024-01-01,
+290,713,291,714,resena,4.0,,Loved the beaches!
+290,731,291,732,historial,3.0,2024-02-15,
+291,510,292,511,resena,5.0,,A historical wonder
+291,774,292,775,historial,2.0,2024-03-20,
+292,203,293,204,historial,3.0,2024-02-15,
+292,338,293,339,historial,4.0,2024-01-01,
+293,219,294,220,historial,3.0,2024-02-15,
+294,546,295,547,resena,2.0,,Loved the beaches!
+294,901,295,902,resena,2.0,,Loved the beaches!
+294,915,295,916,historial,1.0,2024-01-01,
+295,347,296,348,historial,5.0,2024-03-20,
+296,169,297,170,resena,4.0,,Loved the beaches!
+296,658,297,659,historial,2.0,2024-02-15,
+296,820,297,821,resena,2.0,,Loved the beaches!
+297,133,298,134,historial,1.0,2024-02-15,
+297,796,298,797,historial,4.0,2024-03-20,
+297,900,298,901,historial,2.0,2024-02-15,
+298,24,299,25,historial,2.0,2024-01-01,
+298,661,299,662,historial,4.0,2024-02-15,
+298,802,299,803,historial,4.0,2024-03-20,
+299,193,300,194,historial,1.0,2024-03-20,
+300,542,301,543,resena,4.0,,Loved the beaches!
+301,48,302,49,historial,1.0,2024-02-15,
+301,273,302,274,historial,2.0,2024-03-20,
+302,127,303,128,historial,2.0,2024-01-01,
+302,418,303,419,resena,2.0,,A historical wonder
+302,617,303,618,resena,1.0,,Loved the beaches!
+302,848,303,849,historial,1.0,2024-01-01,
+304,456,305,457,resena,5.0,,Incredible monument!
+304,805,305,806,historial,1.0,2024-03-20,
+305,101,306,102,historial,3.0,2024-01-01,
+305,222,306,223,historial,3.0,2024-03-20,
+305,793,306,794,resena,5.0,,Incredible monument!
+306,8,307,9,resena,4.0,,Incredible monument!
+306,768,307,769,resena,5.0,,A historical wonder
+306,942,307,943,resena,4.0,,Incredible monument!
+307,184,308,185,historial,3.0,2024-02-15,
+307,825,308,826,historial,3.0,2024-02-15,
+309,343,310,344,resena,1.0,,Loved the beaches!
+309,947,310,948,historial,1.0,2024-03-20,
+310,509,311,510,resena,1.0,,A historical wonder
+310,964,311,965,historial,5.0,2024-03-20,
+313,387,314,388,resena,2.0,,A historical wonder
+313,450,314,451,resena,3.0,,Loved the beaches!
+313,773,314,774,resena,3.0,,A historical wonder
+314,222,315,223,resena,1.0,,Incredible monument!
+314,361,315,362,resena,1.0,,Incredible monument!
+314,462,315,463,historial,1.0,2024-02-15,
+314,495,315,496,historial,2.0,2024-03-20,
+315,21,316,22,historial,5.0,2024-03-20,
+315,692,316,693,resena,2.0,,Loved the beaches!
+315,974,316,975,historial,3.0,2024-01-01,
+317,43,318,44,resena,2.0,,Loved the beaches!
+317,190,318,191,historial,2.0,2024-03-20,
+317,371,318,372,historial,3.0,2024-01-01,
+318,783,319,784,historial,4.0,2024-02-15,
+318,997,319,998,historial,4.0,2024-01-01,
+319,167,320,168,historial,1.0,2024-02-15,
+319,219,320,220,historial,4.0,2024-03-20,
+319,383,320,384,resena,3.0,,Incredible monument!
+320,228,321,229,historial,5.0,2024-02-15,
+320,597,321,598,resena,5.0,,Loved the beaches!
+320,664,321,665,resena,5.0,,A historical wonder
+320,804,321,805,historial,4.0,2024-02-15,
+321,7,322,8,resena,3.0,,Loved the beaches!
+321,55,322,56,resena,3.0,,Loved the beaches!
+321,423,322,424,historial,3.0,2024-03-20,
+321,585,322,586,resena,1.0,,Loved the beaches!
+321,617,322,618,historial,5.0,2024-02-15,
+322,500,323,501,resena,1.0,,Loved the beaches!
+322,921,323,922,historial,2.0,2024-03-20,
+323,37,324,38,historial,5.0,2024-02-15,
+323,94,324,95,resena,5.0,,Loved the beaches!
+323,390,324,391,resena,3.0,,A historical wonder
+324,483,325,484,resena,1.0,,Loved the beaches!
+324,524,325,525,historial,4.0,2024-01-01,
+324,755,325,756,historial,4.0,2024-03-20,
+325,491,326,492,resena,3.0,,Incredible monument!
+325,879,326,880,historial,1.0,2024-02-15,
+325,985,326,986,historial,2.0,2024-03-20,
+326,105,327,106,resena,2.0,,Incredible monument!
+326,174,327,175,historial,3.0,2024-01-01,
+326,177,327,178,resena,2.0,,Incredible monument!
+327,291,328,292,historial,1.0,2024-01-01,
+327,302,328,303,historial,4.0,2024-03-20,
+327,476,328,477,historial,1.0,2024-02-15,
+327,652,328,653,historial,5.0,2024-01-01,
+327,740,328,741,resena,4.0,,Incredible monument!
+328,323,329,324,resena,3.0,,Incredible monument!
+328,656,329,657,resena,2.0,,Incredible monument!
+329,19,330,20,resena,2.0,,Loved the beaches!
+329,207,330,208,historial,3.0,2024-01-01,
+329,640,330,641,resena,1.0,,Loved the beaches!
+329,697,330,698,resena,2.0,,A historical wonder
+330,702,331,703,resena,5.0,,A historical wonder
+330,722,331,723,historial,2.0,2024-01-01,
+331,514,332,515,resena,4.0,,A historical wonder
+331,582,332,583,historial,1.0,2024-02-15,
+332,684,333,685,historial,5.0,2024-03-20,
+332,885,333,886,resena,5.0,,Loved the beaches!
+333,238,334,239,resena,5.0,,Incredible monument!
+333,837,334,838,resena,2.0,,Incredible monument!
+334,5,335,6,historial,2.0,2024-02-15,
+334,519,335,520,historial,4.0,2024-02-15,
+334,784,335,785,historial,4.0,2024-03-20,
+335,346,336,347,historial,2.0,2024-02-15,
+335,517,336,518,resena,4.0,,A historical wonder
+335,985,336,986,historial,1.0,2024-02-15,
+337,425,338,426,resena,2.0,,A historical wonder
+337,435,338,436,historial,5.0,2024-01-01,
+337,536,338,537,resena,1.0,,Loved the beaches!
+339,54,340,55,resena,5.0,,Loved the beaches!
+339,589,340,590,resena,4.0,,A historical wonder
+339,644,340,645,historial,2.0,2024-02-15,
+339,906,340,907,resena,3.0,,A historical wonder
+340,498,341,499,historial,1.0,2024-03-20,
+340,612,341,613,historial,4.0,2024-01-01,
+341,104,342,105,historial,3.0,2024-01-01,
+342,79,343,80,historial,3.0,2024-02-15,
+342,257,343,258,historial,1.0,2024-03-20,
+342,423,343,424,historial,5.0,2024-03-20,
+342,477,343,478,historial,3.0,2024-03-20,
+343,564,344,565,historial,4.0,2024-03-20,
+343,858,344,859,historial,2.0,2024-03-20,
+343,864,344,865,resena,5.0,,Loved the beaches!
+344,83,345,84,historial,4.0,2024-03-20,
+345,112,346,113,historial,2.0,2024-01-01,
+345,127,346,128,historial,4.0,2024-01-01,
+345,230,346,231,resena,5.0,,Loved the beaches!
+346,621,347,622,resena,3.0,,A historical wonder
+347,1,348,2,historial,4.0,2024-02-15,
+347,413,348,414,historial,1.0,2024-01-01,
+348,52,349,53,historial,1.0,2024-02-15,
+349,299,350,300,resena,1.0,,Incredible monument!
+350,210,351,211,resena,1.0,,Loved the beaches!
+350,635,351,636,historial,1.0,2024-03-20,
+350,865,351,866,historial,1.0,2024-03-20,
+351,148,352,149,historial,5.0,2024-03-20,
+351,260,352,261,historial,2.0,2024-01-01,
+351,642,352,643,historial,1.0,2024-02-15,
+351,676,352,677,resena,3.0,,Loved the beaches!
+352,893,353,894,historial,5.0,2024-01-01,
+352,988,353,989,resena,2.0,,Loved the beaches!
+353,400,354,401,resena,3.0,,Loved the beaches!
+355,159,356,160,resena,1.0,,A historical wonder
+355,435,356,436,historial,2.0,2024-01-01,
+355,992,356,993,historial,2.0,2024-01-01,
+357,47,358,48,historial,1.0,2024-01-01,
+358,352,359,353,historial,4.0,2024-03-20,
+358,506,359,507,resena,3.0,,A historical wonder
+358,677,359,678,historial,2.0,2024-02-15,
+358,809,359,810,resena,3.0,,A historical wonder
+358,863,359,864,historial,4.0,2024-01-01,
+359,322,360,323,resena,5.0,,A historical wonder
+359,554,360,555,historial,2.0,2024-03-20,
+362,151,363,152,historial,2.0,2024-01-01,
+362,485,363,486,resena,5.0,,A historical wonder
+362,775,363,776,resena,1.0,,Loved the beaches!
+363,107,364,108,resena,5.0,,Loved the beaches!
+363,261,364,262,historial,4.0,2024-02-15,
+363,435,364,436,resena,5.0,,Incredible monument!
+363,749,364,750,resena,5.0,,Incredible monument!
+363,783,364,784,resena,4.0,,A historical wonder
+364,515,365,516,resena,4.0,,A historical wonder
+364,871,365,872,historial,3.0,2024-02-15,
+364,999,365,1000,resena,5.0,,Loved the beaches!
+365,415,366,416,historial,1.0,2024-02-15,
+365,623,366,624,historial,2.0,2024-03-20,
+366,125,367,126,historial,4.0,2024-01-01,
+366,407,367,408,historial,3.0,2024-03-20,
+366,607,367,608,resena,3.0,,Loved the beaches!
+366,659,367,660,historial,5.0,2024-03-20,
+366,911,367,912,historial,4.0,2024-02-15,
+367,262,368,263,historial,3.0,2024-03-20,
+367,289,368,290,historial,5.0,2024-01-01,
+367,695,368,696,historial,3.0,2024-01-01,
+368,941,369,942,resena,2.0,,Incredible monument!
+370,845,371,846,resena,5.0,,Loved the beaches!
+371,471,372,472,historial,2.0,2024-01-01,
+372,176,373,177,resena,2.0,,Loved the beaches!
+372,547,373,548,resena,4.0,,Loved the beaches!
+372,864,373,865,historial,1.0,2024-01-01,
+372,866,373,867,historial,5.0,2024-02-15,
+373,632,374,633,historial,2.0,2024-03-20,
+375,407,376,408,historial,2.0,2024-02-15,
+376,173,377,174,resena,1.0,,Loved the beaches!
+376,594,377,595,resena,2.0,,Incredible monument!
+376,834,377,835,historial,2.0,2024-03-20,
+377,397,378,398,historial,2.0,2024-01-01,
+377,478,378,479,resena,2.0,,A historical wonder
+377,880,378,881,historial,3.0,2024-02-15,
+378,785,379,786,historial,2.0,2024-03-20,
+378,799,379,800,historial,3.0,2024-01-01,
+379,661,380,662,historial,3.0,2024-01-01,
+380,431,381,432,historial,5.0,2024-01-01,
+380,878,381,879,resena,3.0,,A historical wonder
+381,235,382,236,historial,3.0,2024-02-15,
+382,748,383,749,resena,4.0,,Incredible monument!
+383,382,384,383,historial,3.0,2024-01-01,
+384,129,385,130,resena,2.0,,A historical wonder
+384,397,385,398,resena,1.0,,Incredible monument!
+384,711,385,712,resena,3.0,,A historical wonder
+385,252,386,253,resena,4.0,,Loved the beaches!
+385,289,386,290,historial,4.0,2024-01-01,
+385,347,386,348,resena,4.0,,A historical wonder
+385,779,386,780,resena,5.0,,A historical wonder
+386,360,387,361,resena,2.0,,A historical wonder
+387,610,388,611,resena,4.0,,Incredible monument!
+387,851,388,852,historial,4.0,2024-03-20,
+388,31,389,32,resena,5.0,,Incredible monument!
+389,58,390,59,historial,4.0,2024-03-20,
+389,380,390,381,historial,5.0,2024-02-15,
+390,540,391,541,historial,3.0,2024-01-01,
+390,761,391,762,resena,4.0,,A historical wonder
+391,490,392,491,historial,4.0,2024-01-01,
+392,373,393,374,historial,5.0,2024-01-01,
+393,184,394,185,historial,3.0,2024-03-20,
+393,200,394,201,historial,1.0,2024-02-15,
+393,885,394,886,historial,1.0,2024-02-15,
+396,84,397,85,historial,3.0,2024-03-20,
+396,647,397,648,resena,4.0,,A historical wonder
+396,863,397,864,resena,4.0,,Incredible monument!
+396,866,397,867,resena,4.0,,A historical wonder
+397,691,398,692,resena,2.0,,Incredible monument!
+397,731,398,732,resena,4.0,,A historical wonder
+397,974,398,975,resena,1.0,,Incredible monument!
+398,404,399,405,resena,3.0,,A historical wonder
+398,586,399,587,resena,2.0,,Incredible monument!
+398,662,399,663,resena,2.0,,Incredible monument!
+398,792,399,793,resena,4.0,,Incredible monument!
+398,952,399,953,historial,2.0,2024-01-01,
+399,133,400,134,historial,1.0,2024-01-01,
+399,486,400,487,historial,1.0,2024-02-15,
+400,434,401,435,historial,1.0,2024-02-15,
+400,958,401,959,historial,5.0,2024-02-15,
+401,11,402,12,resena,2.0,,Loved the beaches!
+401,416,402,417,historial,1.0,2024-01-01,
+401,612,402,613,historial,2.0,2024-01-01,
+402,74,403,75,resena,5.0,,A historical wonder
+402,131,403,132,resena,2.0,,Loved the beaches!
+403,666,404,667,historial,4.0,2024-01-01,
+403,951,404,952,historial,3.0,2024-02-15,
+406,34,407,35,historial,2.0,2024-03-20,
+407,402,408,403,historial,2.0,2024-01-01,
+407,472,408,473,resena,4.0,,A historical wonder
+407,913,408,914,resena,2.0,,Loved the beaches!
+408,543,409,544,historial,3.0,2024-01-01,
+409,45,410,46,resena,4.0,,Loved the beaches!
+409,548,410,549,resena,3.0,,A historical wonder
+410,723,411,724,historial,5.0,2024-01-01,
+410,974,411,975,historial,1.0,2024-02-15,
+412,983,413,984,historial,1.0,2024-03-20,
+413,691,414,692,resena,5.0,,Loved the beaches!
+414,215,415,216,historial,4.0,2024-01-01,
+414,485,415,486,resena,5.0,,Incredible monument!
+415,273,416,274,historial,3.0,2024-03-20,
+417,30,418,31,resena,3.0,,Incredible monument!
+417,372,418,373,historial,4.0,2024-01-01,
+417,586,418,587,resena,1.0,,A historical wonder
+417,608,418,609,resena,2.0,,Loved the beaches!
+417,794,418,795,resena,2.0,,A historical wonder
+418,191,419,192,historial,4.0,2024-03-20,
+418,577,419,578,historial,1.0,2024-02-15,
+418,597,419,598,resena,4.0,,Loved the beaches!
+420,409,421,410,historial,3.0,2024-03-20,
+420,959,421,960,resena,4.0,,Incredible monument!
+421,985,422,986,historial,2.0,2024-03-20,
+422,618,423,619,historial,4.0,2024-03-20,
+422,900,423,901,historial,5.0,2024-03-20,
+422,975,423,976,resena,1.0,,Incredible monument!
+423,74,424,75,historial,1.0,2024-02-15,
+423,210,424,211,historial,5.0,2024-03-20,
+423,892,424,893,historial,2.0,2024-02-15,
+425,680,426,681,resena,2.0,,Loved the beaches!
+425,965,426,966,historial,2.0,2024-03-20,
+426,388,427,389,resena,3.0,,A historical wonder
+426,998,427,999,resena,2.0,,Incredible monument!
+427,120,428,121,resena,1.0,,A historical wonder
+428,423,429,424,resena,2.0,,Incredible monument!
+428,751,429,752,historial,4.0,2024-03-20,
+429,163,430,164,historial,3.0,2024-03-20,
+430,96,431,97,historial,4.0,2024-01-01,
+430,413,431,414,resena,3.0,,Loved the beaches!
+430,620,431,621,historial,4.0,2024-02-15,
+432,155,433,156,resena,1.0,,A historical wonder
+432,436,433,437,resena,1.0,,Incredible monument!
+432,624,433,625,resena,4.0,,A historical wonder
+433,395,434,396,historial,1.0,2024-01-01,
+433,724,434,725,historial,3.0,2024-02-15,
+433,791,434,792,resena,1.0,,Incredible monument!
+434,416,435,417,resena,4.0,,Loved the beaches!
+435,424,436,425,historial,1.0,2024-02-15,
+435,847,436,848,historial,5.0,2024-02-15,
+436,202,437,203,historial,2.0,2024-01-01,
+436,631,437,632,historial,2.0,2024-02-15,
+436,867,437,868,resena,3.0,,A historical wonder
+437,879,438,880,historial,1.0,2024-03-20,
+438,126,439,127,resena,3.0,,Loved the beaches!
+440,64,441,65,historial,2.0,2024-01-01,
+441,432,442,433,historial,3.0,2024-03-20,
+441,826,442,827,historial,2.0,2024-01-01,
+441,982,442,983,historial,1.0,2024-01-01,
+442,66,443,67,historial,2.0,2024-02-15,
+442,390,443,391,resena,5.0,,A historical wonder
+443,326,444,327,historial,2.0,2024-01-01,
+443,703,444,704,resena,1.0,,Incredible monument!
+444,555,445,556,resena,1.0,,Incredible monument!
+444,632,445,633,historial,2.0,2024-01-01,
+445,104,446,105,historial,3.0,2024-03-20,
+445,114,446,115,historial,4.0,2024-01-01,
+445,625,446,626,resena,1.0,,Incredible monument!
+445,945,446,946,resena,2.0,,A historical wonder
+445,968,446,969,resena,4.0,,Loved the beaches!
+446,94,447,95,resena,1.0,,Incredible monument!
+446,106,447,107,resena,3.0,,Loved the beaches!
+446,805,447,806,resena,4.0,,A historical wonder
+447,286,448,287,historial,2.0,2024-01-01,
+447,499,448,500,resena,4.0,,Loved the beaches!
+448,374,449,375,resena,3.0,,Incredible monument!
+448,697,449,698,resena,4.0,,Incredible monument!
+449,418,450,419,historial,5.0,2024-01-01,
+450,509,451,510,resena,3.0,,A historical wonder
+450,785,451,786,resena,2.0,,Loved the beaches!
+450,936,451,937,resena,2.0,,A historical wonder
+451,159,452,160,resena,2.0,,Incredible monument!
+451,260,452,261,resena,3.0,,A historical wonder
+451,513,452,514,resena,1.0,,Incredible monument!
+451,990,452,991,historial,1.0,2024-02-15,
+453,102,454,103,resena,3.0,,Incredible monument!
+453,347,454,348,resena,5.0,,A historical wonder
+453,456,454,457,historial,2.0,2024-01-01,
+453,673,454,674,resena,5.0,,A historical wonder
+453,675,454,676,historial,2.0,2024-03-20,
+453,889,454,890,resena,5.0,,Incredible monument!
+453,934,454,935,resena,1.0,,A historical wonder
+457,117,458,118,resena,4.0,,A historical wonder
+457,376,458,377,historial,2.0,2024-03-20,
+458,379,459,380,resena,1.0,,Loved the beaches!
+458,966,459,967,historial,2.0,2024-01-01,
+459,349,460,350,resena,4.0,,Loved the beaches!
+460,192,461,193,resena,5.0,,A historical wonder
+460,328,461,329,historial,1.0,2024-01-01,
+460,787,461,788,historial,4.0,2024-01-01,
+460,822,461,823,historial,2.0,2024-03-20,
+460,941,461,942,resena,5.0,,Incredible monument!
+461,217,462,218,historial,2.0,2024-02-15,
+461,698,462,699,resena,4.0,,A historical wonder
+462,9,463,10,historial,5.0,2024-02-15,
+462,203,463,204,historial,1.0,2024-02-15,
+462,875,463,876,resena,1.0,,A historical wonder
+463,140,464,141,resena,1.0,,Incredible monument!
+463,239,464,240,resena,1.0,,A historical wonder
+464,444,465,445,resena,1.0,,Incredible monument!
+464,510,465,511,historial,2.0,2024-01-01,
+465,38,466,39,historial,4.0,2024-03-20,
+465,276,466,277,resena,1.0,,Loved the beaches!
+465,729,466,730,historial,5.0,2024-03-20,
+466,113,467,114,historial,2.0,2024-02-15,
+467,10,468,11,resena,4.0,,Incredible monument!
+467,66,468,67,resena,3.0,,Loved the beaches!
+467,79,468,80,resena,1.0,,Loved the beaches!
+467,158,468,159,historial,5.0,2024-02-15,
+468,342,469,343,resena,4.0,,A historical wonder
+468,714,469,715,historial,3.0,2024-01-01,
+469,101,470,102,resena,2.0,,Loved the beaches!
+469,659,470,660,historial,1.0,2024-01-01,
+470,167,471,168,resena,1.0,,Incredible monument!
+470,294,471,295,resena,4.0,,Loved the beaches!
+471,165,472,166,resena,2.0,,Incredible monument!
+471,599,472,600,resena,2.0,,A historical wonder
+472,442,473,443,historial,5.0,2024-02-15,
+472,717,473,718,resena,5.0,,Incredible monument!
+472,814,473,815,resena,4.0,,Loved the beaches!
+473,23,474,24,historial,5.0,2024-01-01,
+473,272,474,273,historial,4.0,2024-03-20,
+473,631,474,632,resena,3.0,,A historical wonder
+473,714,474,715,resena,2.0,,Loved the beaches!
+473,898,474,899,historial,1.0,2024-03-20,
+473,994,474,995,resena,2.0,,A historical wonder
+474,33,475,34,resena,5.0,,Incredible monument!
+474,820,475,821,historial,5.0,2024-02-15,
+474,866,475,867,resena,4.0,,A historical wonder
+474,959,475,960,resena,3.0,,A historical wonder
+475,113,476,114,historial,1.0,2024-02-15,
+475,358,476,359,resena,4.0,,A historical wonder
+475,986,476,987,historial,3.0,2024-03-20,
+476,998,477,999,resena,2.0,,Loved the beaches!
+477,492,478,493,resena,4.0,,Loved the beaches!
+477,538,478,539,historial,2.0,2024-01-01,
+477,883,478,884,resena,4.0,,Incredible monument!
+478,0,479,1,resena,1.0,,A historical wonder
+478,377,479,378,resena,4.0,,Loved the beaches!
+479,151,480,152,resena,2.0,,Loved the beaches!
+479,388,480,389,historial,1.0,2024-02-15,
+479,489,480,490,historial,2.0,2024-01-01,
+479,519,480,520,resena,5.0,,Incredible monument!
+479,804,480,805,resena,4.0,,Loved the beaches!
+480,522,481,523,resena,1.0,,Loved the beaches!
+481,264,482,265,historial,3.0,2024-01-01,
+482,65,483,66,historial,1.0,2024-01-01,
+483,616,484,617,historial,4.0,2024-03-20,
+483,849,484,850,historial,1.0,2024-03-20,
+483,914,484,915,resena,3.0,,A historical wonder
+484,314,485,315,historial,5.0,2024-02-15,
+484,778,485,779,resena,2.0,,Incredible monument!
+487,522,488,523,resena,1.0,,A historical wonder
+487,531,488,532,historial,2.0,2024-03-20,
+488,627,489,628,resena,5.0,,A historical wonder
+488,732,489,733,resena,2.0,,A historical wonder
+489,3,490,4,historial,1.0,2024-02-15,
+489,355,490,356,resena,2.0,,A historical wonder
+491,826,492,827,resena,1.0,,Incredible monument!
+492,566,493,567,resena,4.0,,A historical wonder
+492,646,493,647,resena,4.0,,Incredible monument!
+492,809,493,810,resena,5.0,,A historical wonder
+492,878,493,879,resena,4.0,,A historical wonder
+493,50,494,51,resena,1.0,,A historical wonder
+493,468,494,469,resena,4.0,,A historical wonder
+493,545,494,546,resena,3.0,,Incredible monument!
+493,564,494,565,resena,4.0,,Loved the beaches!
+493,805,494,806,resena,5.0,,A historical wonder
+494,847,495,848,resena,1.0,,A historical wonder
+495,332,496,333,historial,1.0,2024-03-20,
+495,345,496,346,resena,3.0,,A historical wonder
+496,102,497,103,historial,1.0,2024-02-15,
+496,368,497,369,historial,2.0,2024-03-20,
+496,710,497,711,resena,4.0,,Incredible monument!
+497,79,498,80,resena,5.0,,Loved the beaches!
+497,506,498,507,historial,3.0,2024-02-15,
+497,912,498,913,historial,1.0,2024-03-20,
+498,170,499,171,resena,3.0,,A historical wonder
+498,203,499,204,resena,2.0,,Loved the beaches!
+498,829,499,830,historial,3.0,2024-03-20,
+499,481,500,482,historial,5.0,2024-03-20,
+500,199,501,200,historial,1.0,2024-03-20,
+500,398,501,399,resena,5.0,,Incredible monument!
+501,649,502,650,resena,3.0,,Loved the beaches!
+501,977,502,978,historial,1.0,2024-02-15,
+502,138,503,139,historial,4.0,2024-03-20,
+502,854,503,855,resena,2.0,,Incredible monument!
+502,862,503,863,resena,2.0,,Loved the beaches!
+502,925,503,926,historial,5.0,2024-03-20,
+504,374,505,375,resena,1.0,,Incredible monument!
+504,610,505,611,resena,3.0,,Loved the beaches!
+505,763,506,764,resena,4.0,,Loved the beaches!
+505,949,506,950,resena,3.0,,Incredible monument!
+506,6,507,7,historial,2.0,2024-01-01,
+507,526,508,527,resena,2.0,,Incredible monument!
+507,974,508,975,resena,1.0,,A historical wonder
+508,8,509,9,resena,3.0,,A historical wonder
+508,825,509,826,resena,4.0,,Loved the beaches!
+508,848,509,849,historial,1.0,2024-02-15,
+509,716,510,717,resena,5.0,,Incredible monument!
+510,18,511,19,historial,2.0,2024-02-15,
+511,494,512,495,historial,2.0,2024-01-01,
+512,563,513,564,resena,1.0,,Incredible monument!
+512,723,513,724,resena,5.0,,Incredible monument!
+515,813,516,814,historial,1.0,2024-01-01,
+515,904,516,905,resena,4.0,,Incredible monument!
+515,920,516,921,historial,5.0,2024-02-15,
+516,784,517,785,resena,4.0,,A historical wonder
+517,3,518,4,historial,3.0,2024-02-15,
+517,169,518,170,historial,2.0,2024-03-20,
+517,250,518,251,historial,2.0,2024-02-15,
+519,388,520,389,historial,4.0,2024-03-20,
+519,850,520,851,resena,3.0,,Incredible monument!
+520,526,521,527,resena,1.0,,Incredible monument!
+520,852,521,853,resena,1.0,,A historical wonder
+520,948,521,949,resena,5.0,,Loved the beaches!
+521,96,522,97,historial,2.0,2024-02-15,
+521,193,522,194,resena,3.0,,Incredible monument!
+522,730,523,731,resena,5.0,,Incredible monument!
+522,818,523,819,resena,3.0,,A historical wonder
+523,357,524,358,resena,1.0,,Incredible monument!
+523,447,524,448,resena,5.0,,Incredible monument!
+523,475,524,476,historial,5.0,2024-01-01,
+523,575,524,576,resena,5.0,,Loved the beaches!
+524,759,525,760,historial,3.0,2024-01-01,
+525,19,526,20,historial,3.0,2024-01-01,
+525,169,526,170,historial,3.0,2024-01-01,
+526,351,527,352,historial,1.0,2024-03-20,
+526,792,527,793,historial,2.0,2024-03-20,
+527,1,528,2,resena,3.0,,Incredible monument!
+527,618,528,619,historial,2.0,2024-03-20,
+527,823,528,824,historial,1.0,2024-03-20,
+527,871,528,872,historial,4.0,2024-01-01,
+528,856,529,857,resena,4.0,,A historical wonder
+529,89,530,90,historial,4.0,2024-01-01,
+529,430,530,431,historial,4.0,2024-02-15,
+529,676,530,677,historial,4.0,2024-01-01,
+530,366,531,367,historial,4.0,2024-01-01,
+530,982,531,983,resena,3.0,,A historical wonder
+531,531,532,532,resena,1.0,,A historical wonder
+532,236,533,237,resena,3.0,,Incredible monument!
+532,558,533,559,historial,3.0,2024-02-15,
+533,112,534,113,historial,3.0,2024-03-20,
+533,360,534,361,historial,2.0,2024-02-15,
+534,267,535,268,historial,1.0,2024-01-01,
+534,316,535,317,historial,4.0,2024-02-15,
+534,762,535,763,resena,4.0,,A historical wonder
+536,286,537,287,historial,1.0,2024-01-01,
+536,561,537,562,historial,2.0,2024-02-15,
+536,611,537,612,historial,2.0,2024-03-20,
+536,794,537,795,resena,4.0,,Incredible monument!
+536,803,537,804,historial,5.0,2024-01-01,
+537,29,538,30,historial,5.0,2024-03-20,
+537,206,538,207,resena,3.0,,Incredible monument!
+537,233,538,234,resena,1.0,,Incredible monument!
+537,376,538,377,resena,1.0,,Incredible monument!
+537,836,538,837,historial,1.0,2024-02-15,
+538,56,539,57,resena,1.0,,Loved the beaches!
+538,281,539,282,historial,4.0,2024-02-15,
+538,683,539,684,historial,1.0,2024-01-01,
+539,192,540,193,resena,5.0,,Loved the beaches!
+540,260,541,261,resena,1.0,,Loved the beaches!
+541,404,542,405,historial,1.0,2024-03-20,
+543,120,544,121,resena,5.0,,A historical wonder
+543,179,544,180,resena,5.0,,A historical wonder
+543,471,544,472,historial,4.0,2024-02-15,
+543,762,544,763,historial,5.0,2024-03-20,
+545,408,546,409,resena,4.0,,Loved the beaches!
+545,585,546,586,historial,4.0,2024-02-15,
+547,114,548,115,resena,1.0,,A historical wonder
+547,139,548,140,resena,4.0,,Incredible monument!
+547,879,548,880,historial,4.0,2024-03-20,
+549,32,550,33,historial,2.0,2024-01-01,
+549,112,550,113,historial,3.0,2024-02-15,
+550,122,551,123,resena,1.0,,Loved the beaches!
+550,203,551,204,resena,3.0,,Loved the beaches!
+550,943,551,944,historial,1.0,2024-01-01,
+551,63,552,64,resena,1.0,,Incredible monument!
+551,832,552,833,resena,3.0,,Loved the beaches!
+551,850,552,851,resena,4.0,,A historical wonder
+553,12,554,13,resena,3.0,,Incredible monument!
+553,32,554,33,resena,2.0,,A historical wonder
+553,415,554,416,resena,5.0,,Loved the beaches!
+553,528,554,529,historial,4.0,2024-03-20,
+553,639,554,640,resena,5.0,,Incredible monument!
+553,932,554,933,historial,1.0,2024-01-01,
+554,971,555,972,historial,4.0,2024-01-01,
+555,243,556,244,resena,4.0,,Loved the beaches!
+555,386,556,387,historial,2.0,2024-02-15,
+555,554,556,555,resena,5.0,,Incredible monument!
+557,1,558,2,resena,2.0,,A historical wonder
+557,836,558,837,resena,5.0,,Incredible monument!
+559,37,560,38,historial,1.0,2024-02-15,
+559,348,560,349,historial,4.0,2024-01-01,
+559,389,560,390,resena,2.0,,Incredible monument!
+559,656,560,657,historial,3.0,2024-02-15,
+559,849,560,850,resena,3.0,,Incredible monument!
+560,487,561,488,resena,3.0,,Incredible monument!
+562,281,563,282,resena,2.0,,Loved the beaches!
+562,402,563,403,historial,3.0,2024-03-20,
+562,960,563,961,resena,3.0,,Incredible monument!
+563,187,564,188,historial,3.0,2024-03-20,
+563,236,564,237,resena,3.0,,Loved the beaches!
+563,347,564,348,historial,2.0,2024-01-01,
+564,105,565,106,historial,5.0,2024-03-20,
+564,194,565,195,resena,4.0,,Loved the beaches!
+564,987,565,988,resena,1.0,,Loved the beaches!
+566,175,567,176,resena,4.0,,A historical wonder
+566,898,567,899,historial,5.0,2024-02-15,
+566,995,567,996,historial,5.0,2024-03-20,
+567,276,568,277,resena,5.0,,Loved the beaches!
+567,804,568,805,historial,5.0,2024-03-20,
+567,959,568,960,resena,4.0,,Loved the beaches!
+568,350,569,351,resena,1.0,,Loved the beaches!
+568,450,569,451,historial,2.0,2024-02-15,
+568,960,569,961,resena,2.0,,Loved the beaches!
+569,407,570,408,resena,4.0,,Incredible monument!
+570,411,571,412,resena,4.0,,Loved the beaches!
+571,412,572,413,historial,5.0,2024-02-15,
+571,516,572,517,resena,3.0,,Loved the beaches!
+571,684,572,685,historial,3.0,2024-01-01,
+571,698,572,699,historial,4.0,2024-02-15,
+572,226,573,227,historial,2.0,2024-01-01,
+573,325,574,326,historial,2.0,2024-02-15,
+573,613,574,614,resena,5.0,,A historical wonder
+574,145,575,146,resena,5.0,,Incredible monument!
+574,310,575,311,historial,2.0,2024-02-15,
+574,956,575,957,historial,5.0,2024-02-15,
+575,577,576,578,historial,5.0,2024-03-20,
+575,730,576,731,resena,3.0,,A historical wonder
+575,960,576,961,resena,5.0,,A historical wonder
+576,819,577,820,resena,4.0,,Loved the beaches!
+577,90,578,91,historial,4.0,2024-03-20,
+577,204,578,205,historial,1.0,2024-02-15,
+577,760,578,761,historial,1.0,2024-01-01,
+578,160,579,161,resena,2.0,,Incredible monument!
+578,210,579,211,historial,4.0,2024-01-01,
+578,377,579,378,resena,5.0,,Incredible monument!
+578,639,579,640,resena,5.0,,Incredible monument!
+578,644,579,645,resena,4.0,,Loved the beaches!
+578,917,579,918,resena,2.0,,Incredible monument!
+579,216,580,217,resena,4.0,,Loved the beaches!
+579,692,580,693,resena,3.0,,A historical wonder
+579,889,580,890,historial,1.0,2024-03-20,
+581,517,582,518,historial,4.0,2024-02-15,
+581,530,582,531,resena,2.0,,Loved the beaches!
+582,524,583,525,resena,4.0,,Loved the beaches!
+583,359,584,360,resena,1.0,,Loved the beaches!
+583,508,584,509,resena,4.0,,Incredible monument!
+583,756,584,757,historial,3.0,2024-03-20,
+584,795,585,796,resena,1.0,,Loved the beaches!
+584,800,585,801,historial,4.0,2024-01-01,
+585,432,586,433,historial,5.0,2024-02-15,
+586,877,587,878,resena,3.0,,Loved the beaches!
+587,26,588,27,resena,2.0,,Loved the beaches!
+587,188,588,189,resena,5.0,,Loved the beaches!
+588,19,589,20,historial,1.0,2024-01-01,
+588,958,589,959,resena,2.0,,Loved the beaches!
+589,13,590,14,resena,3.0,,Loved the beaches!
+589,170,590,171,historial,4.0,2024-02-15,
+589,660,590,661,resena,2.0,,A historical wonder
+590,461,591,462,resena,4.0,,Loved the beaches!
+590,678,591,679,historial,4.0,2024-01-01,
+590,892,591,893,historial,1.0,2024-02-15,
+590,965,591,966,resena,5.0,,Loved the beaches!
+591,215,592,216,historial,3.0,2024-02-15,
+591,645,592,646,historial,5.0,2024-02-15,
+591,982,592,983,historial,3.0,2024-01-01,
+592,774,593,775,historial,1.0,2024-03-20,
+593,276,594,277,historial,1.0,2024-01-01,
+593,284,594,285,historial,1.0,2024-01-01,
+593,339,594,340,historial,3.0,2024-02-15,
+593,385,594,386,resena,3.0,,Incredible monument!
+594,272,595,273,resena,5.0,,Incredible monument!
+595,517,596,518,resena,5.0,,Loved the beaches!
+595,925,596,926,historial,5.0,2024-02-15,
+596,385,597,386,historial,5.0,2024-01-01,
+596,870,597,871,historial,2.0,2024-03-20,
+597,885,598,886,historial,3.0,2024-01-01,
+598,4,599,5,historial,5.0,2024-01-01,
+599,371,600,372,historial,5.0,2024-02-15,
+600,764,601,765,resena,2.0,,Loved the beaches!
+601,571,602,572,historial,5.0,2024-02-15,
+601,811,602,812,resena,5.0,,A historical wonder
+602,63,603,64,resena,1.0,,Loved the beaches!
+602,342,603,343,resena,3.0,,Incredible monument!
+603,325,604,326,resena,5.0,,A historical wonder
+605,302,606,303,historial,3.0,2024-03-20,
+605,512,606,513,historial,4.0,2024-01-01,
+605,871,606,872,historial,2.0,2024-01-01,
+606,551,607,552,historial,5.0,2024-02-15,
+606,572,607,573,historial,2.0,2024-02-15,
+606,747,607,748,resena,1.0,,Incredible monument!
+607,409,608,410,resena,1.0,,Loved the beaches!
+607,693,608,694,historial,1.0,2024-01-01,
+607,751,608,752,resena,1.0,,Loved the beaches!
+608,81,609,82,historial,2.0,2024-02-15,
+608,457,609,458,historial,1.0,2024-01-01,
+609,86,610,87,historial,5.0,2024-03-20,
+610,427,611,428,resena,4.0,,Loved the beaches!
+611,959,612,960,resena,1.0,,Loved the beaches!
+611,961,612,962,historial,5.0,2024-02-15,
+612,145,613,146,historial,3.0,2024-03-20,
+612,510,613,511,resena,5.0,,Loved the beaches!
+613,500,614,501,historial,2.0,2024-01-01,
+613,589,614,590,historial,5.0,2024-02-15,
+614,751,615,752,resena,4.0,,Loved the beaches!
+615,190,616,191,resena,1.0,,Incredible monument!
+615,375,616,376,resena,1.0,,Loved the beaches!
+615,754,616,755,resena,2.0,,Incredible monument!
+617,902,618,903,historial,3.0,2024-01-01,
+618,710,619,711,historial,1.0,2024-01-01,
+619,139,620,140,resena,1.0,,Incredible monument!
+619,248,620,249,resena,4.0,,Incredible monument!
+619,623,620,624,historial,4.0,2024-03-20,
+619,658,620,659,resena,5.0,,A historical wonder
+620,565,621,566,historial,5.0,2024-02-15,
+620,718,621,719,historial,5.0,2024-02-15,
+621,536,622,537,resena,4.0,,Loved the beaches!
+622,277,623,278,resena,3.0,,Incredible monument!
+622,469,623,470,historial,1.0,2024-02-15,
+623,317,624,318,resena,5.0,,Loved the beaches!
+623,843,624,844,resena,1.0,,A historical wonder
+625,187,626,188,resena,3.0,,Incredible monument!
+625,299,626,300,resena,1.0,,Loved the beaches!
+625,951,626,952,historial,4.0,2024-03-20,
+626,408,627,409,resena,4.0,,A historical wonder
+626,498,627,499,historial,2.0,2024-01-01,
+626,638,627,639,resena,5.0,,A historical wonder
+627,34,628,35,historial,5.0,2024-01-01,
+627,49,628,50,resena,1.0,,Incredible monument!
+627,225,628,226,resena,1.0,,Loved the beaches!
+627,447,628,448,resena,2.0,,Incredible monument!
+627,477,628,478,resena,5.0,,Loved the beaches!
+627,630,628,631,historial,5.0,2024-02-15,
+628,109,629,110,historial,5.0,2024-03-20,
+628,373,629,374,resena,1.0,,Loved the beaches!
+630,393,631,394,historial,2.0,2024-03-20,
+630,568,631,569,historial,1.0,2024-02-15,
+631,134,632,135,historial,1.0,2024-01-01,
+633,358,634,359,historial,3.0,2024-03-20,
+634,802,635,803,historial,4.0,2024-03-20,
+634,898,635,899,resena,1.0,,A historical wonder
+634,939,635,940,resena,1.0,,Loved the beaches!
+635,114,636,115,historial,3.0,2024-02-15,
+635,138,636,139,historial,5.0,2024-02-15,
+635,149,636,150,resena,3.0,,Incredible monument!
+636,23,637,24,historial,1.0,2024-03-20,
+636,381,637,382,resena,1.0,,Loved the beaches!
+636,636,637,637,historial,5.0,2024-01-01,
+638,544,639,545,historial,5.0,2024-03-20,
+638,628,639,629,resena,1.0,,Loved the beaches!
+638,775,639,776,resena,3.0,,Loved the beaches!
+638,885,639,886,resena,3.0,,Loved the beaches!
+639,250,640,251,resena,2.0,,Incredible monument!
+639,498,640,499,resena,1.0,,Loved the beaches!
+640,597,641,598,resena,4.0,,A historical wonder
+641,419,642,420,resena,5.0,,Incredible monument!
+641,433,642,434,historial,4.0,2024-02-15,
+643,12,644,13,resena,1.0,,Incredible monument!
+643,544,644,545,historial,5.0,2024-02-15,
+644,210,645,211,resena,2.0,,Incredible monument!
+644,818,645,819,resena,5.0,,Incredible monument!
+645,81,646,82,resena,5.0,,Incredible monument!
+645,254,646,255,resena,4.0,,Incredible monument!
+645,407,646,408,resena,5.0,,Loved the beaches!
+646,325,647,326,resena,3.0,,Incredible monument!
+646,365,647,366,historial,3.0,2024-01-01,
+646,530,647,531,historial,4.0,2024-03-20,
+646,747,647,748,historial,1.0,2024-03-20,
+648,870,649,871,historial,2.0,2024-01-01,
+649,701,650,702,resena,5.0,,Incredible monument!
+650,180,651,181,historial,1.0,2024-01-01,
+650,724,651,725,historial,2.0,2024-02-15,
+651,346,652,347,resena,1.0,,Incredible monument!
+652,177,653,178,resena,5.0,,Loved the beaches!
+652,216,653,217,historial,4.0,2024-01-01,
+652,333,653,334,resena,1.0,,Loved the beaches!
+652,412,653,413,historial,4.0,2024-01-01,
+652,422,653,423,historial,5.0,2024-03-20,
+652,755,653,756,historial,4.0,2024-03-20,
+653,717,654,718,historial,2.0,2024-02-15,
+654,455,655,456,resena,3.0,,A historical wonder
+654,794,655,795,historial,5.0,2024-03-20,
+654,840,655,841,resena,1.0,,Loved the beaches!
+656,772,657,773,historial,5.0,2024-03-20,
+658,826,659,827,resena,4.0,,Loved the beaches!
+658,968,659,969,historial,3.0,2024-03-20,
+659,340,660,341,resena,2.0,,A historical wonder
+659,904,660,905,resena,1.0,,Loved the beaches!
+660,624,661,625,resena,3.0,,A historical wonder
+661,62,662,63,resena,1.0,,A historical wonder
+661,911,662,912,historial,3.0,2024-01-01,
+661,958,662,959,historial,1.0,2024-01-01,
+662,190,663,191,resena,4.0,,Incredible monument!
+662,482,663,483,historial,3.0,2024-02-15,
+663,338,664,339,resena,5.0,,A historical wonder
+663,802,664,803,resena,5.0,,A historical wonder
+663,864,664,865,resena,1.0,,Loved the beaches!
+664,872,665,873,resena,3.0,,Incredible monument!
+665,308,666,309,resena,2.0,,Incredible monument!
+665,973,666,974,resena,1.0,,Loved the beaches!
+666,578,667,579,resena,3.0,,Incredible monument!
+667,258,668,259,resena,1.0,,Incredible monument!
+667,321,668,322,historial,4.0,2024-03-20,
+667,554,668,555,resena,3.0,,A historical wonder
+667,930,668,931,resena,1.0,,Incredible monument!
+668,180,669,181,historial,4.0,2024-01-01,
+670,93,671,94,historial,2.0,2024-03-20,
+670,224,671,225,resena,3.0,,A historical wonder
+670,390,671,391,resena,3.0,,Loved the beaches!
+671,20,672,21,historial,3.0,2024-01-01,
+671,235,672,236,resena,5.0,,A historical wonder
+671,249,672,250,historial,1.0,2024-02-15,
+671,292,672,293,resena,3.0,,Incredible monument!
+672,287,673,288,historial,1.0,2024-02-15,
+672,676,673,677,resena,2.0,,Incredible monument!
+673,294,674,295,historial,1.0,2024-01-01,
+673,659,674,660,resena,4.0,,A historical wonder
+673,663,674,664,resena,1.0,,Incredible monument!
+675,116,676,117,historial,2.0,2024-03-20,
+675,823,676,824,historial,5.0,2024-01-01,
+676,108,677,109,resena,3.0,,Loved the beaches!
+676,194,677,195,historial,4.0,2024-02-15,
+676,238,677,239,historial,2.0,2024-01-01,
+676,953,677,954,historial,2.0,2024-03-20,
+677,289,678,290,resena,3.0,,Loved the beaches!
+677,418,678,419,resena,4.0,,Incredible monument!
+677,705,678,706,historial,3.0,2024-03-20,
+678,446,679,447,historial,5.0,2024-02-15,
+678,506,679,507,historial,4.0,2024-01-01,
+678,739,679,740,resena,4.0,,A historical wonder
+678,851,679,852,historial,1.0,2024-03-20,
+679,134,680,135,historial,1.0,2024-02-15,
+679,627,680,628,historial,4.0,2024-03-20,
+680,377,681,378,historial,2.0,2024-03-20,
+681,334,682,335,historial,2.0,2024-02-15,
+681,345,682,346,resena,3.0,,Loved the beaches!
+681,502,682,503,resena,5.0,,A historical wonder
+683,22,684,23,resena,4.0,,A historical wonder
+683,141,684,142,historial,2.0,2024-02-15,
+683,280,684,281,historial,2.0,2024-01-01,
+683,771,684,772,historial,2.0,2024-03-20,
+683,805,684,806,resena,5.0,,Incredible monument!
+684,954,685,955,historial,1.0,2024-01-01,
+685,92,686,93,resena,2.0,,A historical wonder
+685,179,686,180,historial,5.0,2024-02-15,
+685,543,686,544,historial,1.0,2024-01-01,
+687,21,688,22,historial,3.0,2024-03-20,
+687,447,688,448,historial,4.0,2024-01-01,
+687,817,688,818,historial,2.0,2024-03-20,
+687,965,688,966,historial,5.0,2024-03-20,
+688,949,689,950,historial,3.0,2024-02-15,
+689,387,690,388,historial,2.0,2024-02-15,
+691,424,692,425,resena,1.0,,Loved the beaches!
+692,2,693,3,historial,2.0,2024-02-15,
+692,363,693,364,resena,4.0,,A historical wonder
+692,487,693,488,historial,1.0,2024-01-01,
+693,470,694,471,resena,4.0,,Incredible monument!
+693,649,694,650,historial,2.0,2024-02-15,
+694,633,695,634,resena,4.0,,Loved the beaches!
+694,764,695,765,resena,1.0,,A historical wonder
+695,306,696,307,historial,3.0,2024-03-20,
+695,474,696,475,resena,1.0,,Incredible monument!
+696,919,697,920,resena,3.0,,Loved the beaches!
+696,954,697,955,resena,4.0,,Incredible monument!
+698,6,699,7,historial,2.0,2024-01-01,
+698,395,699,396,resena,2.0,,Loved the beaches!
+699,534,700,535,historial,4.0,2024-03-20,
+699,670,700,671,resena,4.0,,A historical wonder
+699,914,700,915,resena,4.0,,Incredible monument!
+700,326,701,327,historial,5.0,2024-01-01,
+700,984,701,985,historial,2.0,2024-01-01,
+701,313,702,314,resena,4.0,,A historical wonder
+702,46,703,47,resena,2.0,,Incredible monument!
+702,81,703,82,historial,2.0,2024-02-15,
+702,760,703,761,resena,2.0,,Loved the beaches!
+703,641,704,642,historial,1.0,2024-02-15,
+704,458,705,459,resena,5.0,,A historical wonder
+704,480,705,481,resena,4.0,,Loved the beaches!
+705,305,706,306,historial,2.0,2024-02-15,
+705,370,706,371,resena,5.0,,Loved the beaches!
+705,483,706,484,historial,1.0,2024-01-01,
+705,775,706,776,historial,2.0,2024-01-01,
+706,403,707,404,historial,2.0,2024-02-15,
+707,93,708,94,resena,3.0,,Loved the beaches!
+707,105,708,106,resena,3.0,,Incredible monument!
+707,126,708,127,historial,4.0,2024-01-01,
+707,394,708,395,historial,2.0,2024-02-15,
+707,701,708,702,resena,4.0,,A historical wonder
+708,163,709,164,resena,4.0,,A historical wonder
+708,983,709,984,historial,3.0,2024-02-15,
+709,799,710,800,resena,1.0,,Loved the beaches!
+710,179,711,180,resena,4.0,,Incredible monument!
+710,704,711,705,historial,5.0,2024-03-20,
+710,830,711,831,historial,2.0,2024-01-01,
+710,978,711,979,historial,3.0,2024-01-01,
+711,382,712,383,resena,3.0,,A historical wonder
+711,475,712,476,historial,3.0,2024-03-20,
+712,250,713,251,historial,2.0,2024-03-20,
+714,785,715,786,historial,2.0,2024-01-01,
+715,441,716,442,resena,3.0,,A historical wonder
+716,968,717,969,historial,1.0,2024-01-01,
+717,404,718,405,resena,5.0,,Loved the beaches!
+717,554,718,555,historial,1.0,2024-01-01,
+717,722,718,723,historial,4.0,2024-03-20,
+718,353,719,354,resena,1.0,,Loved the beaches!
+719,360,720,361,resena,4.0,,Incredible monument!
+720,136,721,137,resena,2.0,,A historical wonder
+720,355,721,356,historial,4.0,2024-03-20,
+721,306,722,307,historial,1.0,2024-01-01,
+721,415,722,416,historial,2.0,2024-01-01,
+722,669,723,670,historial,2.0,2024-03-20,
+722,747,723,748,historial,3.0,2024-03-20,
+723,160,724,161,historial,5.0,2024-03-20,
+723,694,724,695,resena,5.0,,A historical wonder
+724,28,725,29,historial,1.0,2024-03-20,
+724,294,725,295,resena,4.0,,A historical wonder
+724,479,725,480,historial,5.0,2024-01-01,
+724,844,725,845,resena,4.0,,Incredible monument!
+726,453,727,454,resena,5.0,,Incredible monument!
+726,731,727,732,historial,2.0,2024-03-20,
+728,490,729,491,resena,1.0,,Loved the beaches!
+728,864,729,865,resena,4.0,,Incredible monument!
+728,873,729,874,historial,3.0,2024-03-20,
+729,159,730,160,resena,5.0,,A historical wonder
+729,596,730,597,resena,4.0,,Incredible monument!
+731,686,732,687,resena,1.0,,A historical wonder
+732,603,733,604,resena,5.0,,Loved the beaches!
+732,637,733,638,historial,3.0,2024-03-20,
+732,675,733,676,historial,5.0,2024-01-01,
+732,874,733,875,resena,4.0,,Incredible monument!
+733,408,734,409,historial,5.0,2024-03-20,
+733,444,734,445,historial,4.0,2024-03-20,
+734,6,735,7,historial,3.0,2024-01-01,
+734,234,735,235,resena,1.0,,A historical wonder
+734,976,735,977,resena,3.0,,Incredible monument!
+735,386,736,387,resena,5.0,,A historical wonder
+735,805,736,806,resena,5.0,,A historical wonder
+735,969,736,970,historial,2.0,2024-02-15,
+736,368,737,369,historial,1.0,2024-01-01,
+737,437,738,438,resena,2.0,,Loved the beaches!
+737,729,738,730,resena,4.0,,Loved the beaches!
+738,553,739,554,historial,3.0,2024-03-20,
+739,180,740,181,resena,1.0,,A historical wonder
+739,691,740,692,historial,3.0,2024-02-15,
+739,944,740,945,resena,4.0,,Loved the beaches!
+740,748,741,749,resena,2.0,,Incredible monument!
+740,802,741,803,resena,4.0,,Incredible monument!
+741,280,742,281,historial,5.0,2024-02-15,
+742,59,743,60,resena,3.0,,Loved the beaches!
+742,323,743,324,historial,1.0,2024-03-20,
+742,613,743,614,historial,4.0,2024-02-15,
+744,113,745,114,historial,2.0,2024-02-15,
+744,170,745,171,historial,4.0,2024-03-20,
+744,240,745,241,resena,4.0,,Incredible monument!
+744,273,745,274,resena,3.0,,Loved the beaches!
+744,385,745,386,historial,3.0,2024-01-01,
+745,806,746,807,historial,5.0,2024-02-15,
+745,858,746,859,resena,2.0,,A historical wonder
+746,144,747,145,historial,5.0,2024-02-15,
+746,659,747,660,historial,4.0,2024-03-20,
+746,676,747,677,historial,1.0,2024-03-20,
+747,440,748,441,historial,2.0,2024-03-20,
+748,214,749,215,resena,3.0,,Loved the beaches!
+749,159,750,160,historial,3.0,2024-02-15,
+749,400,750,401,historial,2.0,2024-03-20,
+749,459,750,460,historial,1.0,2024-02-15,
+751,153,752,154,resena,3.0,,Loved the beaches!
+751,202,752,203,historial,5.0,2024-01-01,
+751,419,752,420,historial,3.0,2024-03-20,
+751,769,752,770,resena,1.0,,Incredible monument!
+751,798,752,799,historial,3.0,2024-03-20,
+751,909,752,910,resena,2.0,,Loved the beaches!
+752,45,753,46,resena,4.0,,Incredible monument!
+752,408,753,409,resena,3.0,,A historical wonder
+753,83,754,84,resena,5.0,,Loved the beaches!
+753,305,754,306,historial,2.0,2024-02-15,
+753,554,754,555,historial,1.0,2024-02-15,
+754,53,755,54,resena,2.0,,Incredible monument!
+754,343,755,344,historial,2.0,2024-02-15,
+754,650,755,651,resena,3.0,,Incredible monument!
+755,765,756,766,historial,1.0,2024-01-01,
+756,35,757,36,historial,5.0,2024-01-01,
+756,125,757,126,historial,2.0,2024-03-20,
+756,527,757,528,historial,4.0,2024-03-20,
+756,866,757,867,resena,1.0,,Incredible monument!
+757,937,758,938,historial,4.0,2024-03-20,
+758,181,759,182,historial,5.0,2024-03-20,
+758,968,759,969,historial,1.0,2024-02-15,
+759,492,760,493,resena,2.0,,Incredible monument!
+761,637,762,638,resena,1.0,,Incredible monument!
+761,738,762,739,historial,1.0,2024-03-20,
+761,963,762,964,historial,5.0,2024-01-01,
+762,326,763,327,resena,4.0,,A historical wonder
+762,571,763,572,resena,2.0,,Incredible monument!
+763,208,764,209,resena,3.0,,Loved the beaches!
+763,734,764,735,historial,3.0,2024-02-15,
+764,168,765,169,historial,2.0,2024-03-20,
+764,310,765,311,resena,4.0,,Loved the beaches!
+764,907,765,908,historial,5.0,2024-01-01,
+765,147,766,148,resena,4.0,,Incredible monument!
+766,591,767,592,historial,5.0,2024-01-01,
+766,876,767,877,historial,4.0,2024-01-01,
+767,823,768,824,historial,3.0,2024-03-20,
+768,235,769,236,historial,1.0,2024-01-01,
+768,610,769,611,historial,3.0,2024-01-01,
+768,634,769,635,resena,2.0,,Incredible monument!
+769,970,770,971,resena,5.0,,Incredible monument!
+772,13,773,14,historial,3.0,2024-01-01,
+772,132,773,133,historial,3.0,2024-02-15,
+773,380,774,381,historial,2.0,2024-01-01,
+776,70,777,71,historial,3.0,2024-02-15,
+776,143,777,144,resena,5.0,,Loved the beaches!
+776,589,777,590,historial,2.0,2024-02-15,
+777,364,778,365,historial,1.0,2024-02-15,
+777,428,778,429,historial,5.0,2024-01-01,
+777,708,778,709,resena,3.0,,A historical wonder
+777,745,778,746,resena,3.0,,Incredible monument!
+777,950,778,951,historial,5.0,2024-02-15,
+778,63,779,64,resena,2.0,,Incredible monument!
+778,798,779,799,historial,1.0,2024-03-20,
+779,491,780,492,resena,2.0,,Loved the beaches!
+779,648,780,649,resena,1.0,,Loved the beaches!
+780,283,781,284,historial,3.0,2024-02-15,
+780,768,781,769,resena,1.0,,Incredible monument!
+780,843,781,844,resena,2.0,,Loved the beaches!
+781,34,782,35,resena,1.0,,Loved the beaches!
+781,770,782,771,resena,1.0,,Loved the beaches!
+781,804,782,805,historial,3.0,2024-03-20,
+782,410,783,411,resena,1.0,,Loved the beaches!
+782,893,783,894,historial,2.0,2024-03-20,
+783,51,784,52,resena,2.0,,A historical wonder
+783,903,784,904,historial,1.0,2024-03-20,
+784,199,785,200,historial,5.0,2024-01-01,
+785,41,786,42,historial,5.0,2024-01-01,
+785,876,786,877,resena,4.0,,Incredible monument!
+785,951,786,952,resena,5.0,,A historical wonder
+787,387,788,388,resena,5.0,,Loved the beaches!
+787,859,788,860,resena,2.0,,A historical wonder
+788,319,789,320,resena,3.0,,A historical wonder
+788,896,789,897,resena,1.0,,Loved the beaches!
+789,379,790,380,historial,3.0,2024-03-20,
+790,641,791,642,resena,2.0,,Incredible monument!
+790,879,791,880,resena,4.0,,Incredible monument!
+791,692,792,693,resena,5.0,,Incredible monument!
+791,897,792,898,historial,1.0,2024-02-15,
+792,421,793,422,historial,2.0,2024-02-15,
+793,667,794,668,resena,3.0,,Incredible monument!
+793,852,794,853,historial,4.0,2024-02-15,
+795,116,796,117,resena,4.0,,Loved the beaches!
+795,475,796,476,resena,4.0,,A historical wonder
+796,545,797,546,historial,4.0,2024-02-15,
+796,628,797,629,resena,4.0,,A historical wonder
+796,947,797,948,historial,2.0,2024-01-01,
+797,122,798,123,resena,2.0,,A historical wonder
+797,278,798,279,resena,2.0,,A historical wonder
+797,393,798,394,historial,3.0,2024-01-01,
+797,651,798,652,resena,2.0,,Loved the beaches!
+797,969,798,970,resena,1.0,,Incredible monument!
+797,974,798,975,historial,5.0,2024-01-01,
+798,54,799,55,historial,3.0,2024-02-15,
+798,102,799,103,resena,4.0,,Incredible monument!
+798,389,799,390,historial,4.0,2024-03-20,
+798,403,799,404,historial,4.0,2024-03-20,
+798,496,799,497,resena,3.0,,Incredible monument!
+798,567,799,568,historial,1.0,2024-02-15,
+799,256,800,257,resena,4.0,,Incredible monument!
+799,268,800,269,historial,1.0,2024-03-20,
+799,362,800,363,historial,3.0,2024-02-15,
+800,208,801,209,historial,5.0,2024-02-15,
+800,823,801,824,resena,4.0,,Incredible monument!
+802,160,803,161,historial,1.0,2024-03-20,
+802,176,803,177,historial,5.0,2024-01-01,
+802,648,803,649,resena,5.0,,Incredible monument!
+802,769,803,770,resena,5.0,,A historical wonder
+802,949,803,950,historial,5.0,2024-02-15,
+803,112,804,113,resena,2.0,,Incredible monument!
+804,92,805,93,resena,1.0,,Incredible monument!
+804,427,805,428,historial,3.0,2024-01-01,
+804,622,805,623,resena,4.0,,A historical wonder
+804,796,805,797,resena,5.0,,Loved the beaches!
+805,528,806,529,historial,1.0,2024-02-15,
+806,202,807,203,resena,2.0,,Incredible monument!
+806,737,807,738,resena,4.0,,A historical wonder
+807,742,808,743,resena,1.0,,Incredible monument!
+808,395,809,396,historial,1.0,2024-01-01,
+808,482,809,483,historial,5.0,2024-02-15,
+810,293,811,294,historial,5.0,2024-02-15,
+811,152,812,153,historial,3.0,2024-03-20,
+812,304,813,305,resena,2.0,,A historical wonder
+812,440,813,441,historial,2.0,2024-02-15,
+812,877,813,878,resena,4.0,,A historical wonder
+813,136,814,137,historial,1.0,2024-03-20,
+813,180,814,181,historial,4.0,2024-01-01,
+813,181,814,182,resena,2.0,,Incredible monument!
+813,687,814,688,resena,3.0,,Loved the beaches!
+813,798,814,799,resena,5.0,,A historical wonder
+813,852,814,853,historial,5.0,2024-03-20,
+814,470,815,471,historial,2.0,2024-02-15,
+815,51,816,52,resena,4.0,,Incredible monument!
+815,162,816,163,resena,2.0,,Loved the beaches!
+815,801,816,802,resena,2.0,,A historical wonder
+816,564,817,565,resena,1.0,,Loved the beaches!
+818,428,819,429,historial,1.0,2024-03-20,
+818,695,819,696,resena,5.0,,Loved the beaches!
+819,756,820,757,resena,5.0,,Loved the beaches!
+820,75,821,76,resena,3.0,,Loved the beaches!
+820,409,821,410,historial,5.0,2024-03-20,
+820,468,821,469,historial,3.0,2024-01-01,
+820,756,821,757,resena,2.0,,Loved the beaches!
+821,586,822,587,resena,3.0,,Loved the beaches!
+822,108,823,109,historial,3.0,2024-03-20,
+822,938,823,939,historial,3.0,2024-01-01,
+823,635,824,636,historial,4.0,2024-02-15,
+824,359,825,360,resena,3.0,,Loved the beaches!
+824,652,825,653,resena,1.0,,Incredible monument!
+824,671,825,672,resena,4.0,,Incredible monument!
+825,412,826,413,historial,4.0,2024-03-20,
+825,513,826,514,resena,3.0,,Incredible monument!
+826,220,827,221,historial,3.0,2024-03-20,
+826,389,827,390,resena,3.0,,Incredible monument!
+827,371,828,372,resena,1.0,,A historical wonder
+827,433,828,434,historial,2.0,2024-01-01,
+827,546,828,547,resena,2.0,,Loved the beaches!
+828,910,829,911,historial,1.0,2024-03-20,
+829,767,830,768,historial,2.0,2024-02-15,
+830,77,831,78,historial,1.0,2024-01-01,
+830,446,831,447,resena,5.0,,Incredible monument!
+831,121,832,122,historial,1.0,2024-03-20,
+831,645,832,646,resena,1.0,,A historical wonder
+832,432,833,433,historial,1.0,2024-03-20,
+833,244,834,245,historial,2.0,2024-02-15,
+833,360,834,361,historial,5.0,2024-01-01,
+833,441,834,442,resena,4.0,,Loved the beaches!
+833,574,834,575,historial,2.0,2024-03-20,
+833,609,834,610,resena,3.0,,Loved the beaches!
+833,865,834,866,historial,4.0,2024-02-15,
+834,260,835,261,historial,2.0,2024-01-01,
+834,522,835,523,historial,5.0,2024-03-20,
+835,824,836,825,resena,2.0,,A historical wonder
+836,108,837,109,historial,3.0,2024-03-20,
+836,286,837,287,historial,3.0,2024-02-15,
+837,293,838,294,resena,3.0,,Incredible monument!
+837,334,838,335,historial,1.0,2024-03-20,
+837,829,838,830,resena,1.0,,A historical wonder
+838,278,839,279,resena,2.0,,Loved the beaches!
+838,551,839,552,resena,4.0,,Loved the beaches!
+838,923,839,924,resena,2.0,,Loved the beaches!
+839,102,840,103,historial,5.0,2024-02-15,
+839,347,840,348,resena,1.0,,Incredible monument!
+839,784,840,785,resena,2.0,,Loved the beaches!
+840,173,841,174,resena,5.0,,Incredible monument!
+841,89,842,90,resena,4.0,,Loved the beaches!
+841,194,842,195,resena,1.0,,Incredible monument!
+842,885,843,886,historial,1.0,2024-03-20,
+842,928,843,929,resena,2.0,,A historical wonder
+843,345,844,346,historial,3.0,2024-01-01,
+844,555,845,556,resena,1.0,,A historical wonder
+844,758,845,759,resena,3.0,,A historical wonder
+845,388,846,389,historial,2.0,2024-02-15,
+845,608,846,609,resena,4.0,,Incredible monument!
+845,973,846,974,historial,2.0,2024-03-20,
+846,59,847,60,resena,2.0,,Loved the beaches!
+846,394,847,395,resena,3.0,,Loved the beaches!
+846,682,847,683,resena,2.0,,Loved the beaches!
+846,930,847,931,historial,4.0,2024-02-15,
+847,9,848,10,resena,3.0,,Loved the beaches!
+847,656,848,657,resena,4.0,,Loved the beaches!
+848,675,849,676,historial,2.0,2024-03-20,
+848,870,849,871,historial,5.0,2024-03-20,
+849,130,850,131,historial,1.0,2024-03-20,
+849,700,850,701,resena,3.0,,Incredible monument!
+849,760,850,761,historial,4.0,2024-01-01,
+850,265,851,266,historial,4.0,2024-03-20,
+850,364,851,365,resena,1.0,,Incredible monument!
+850,383,851,384,historial,4.0,2024-03-20,
+850,955,851,956,historial,3.0,2024-03-20,
+850,982,851,983,resena,2.0,,Loved the beaches!
+851,78,852,79,historial,4.0,2024-03-20,
+851,255,852,256,resena,4.0,,Incredible monument!
+851,316,852,317,resena,1.0,,A historical wonder
+851,873,852,874,historial,5.0,2024-02-15,
+853,314,854,315,resena,4.0,,A historical wonder
+854,19,855,20,historial,1.0,2024-02-15,
+854,370,855,371,historial,5.0,2024-02-15,
+854,467,855,468,resena,3.0,,Loved the beaches!
+854,953,855,954,resena,1.0,,Loved the beaches!
+856,79,857,80,resena,5.0,,Loved the beaches!
+856,414,857,415,resena,1.0,,Incredible monument!
+857,249,858,250,historial,3.0,2024-03-20,
+857,468,858,469,resena,4.0,,Loved the beaches!
+857,822,858,823,resena,5.0,,Incredible monument!
+858,565,859,566,historial,5.0,2024-02-15,
+858,644,859,645,resena,3.0,,A historical wonder
+858,879,859,880,historial,3.0,2024-01-01,
+858,954,859,955,historial,1.0,2024-01-01,
+859,98,860,99,resena,1.0,,A historical wonder
+859,628,860,629,resena,2.0,,Loved the beaches!
+861,52,862,53,resena,1.0,,Incredible monument!
+861,102,862,103,historial,2.0,2024-03-20,
+861,316,862,317,resena,5.0,,Loved the beaches!
+861,524,862,525,historial,3.0,2024-03-20,
+861,742,862,743,resena,4.0,,Loved the beaches!
+861,935,862,936,resena,3.0,,Loved the beaches!
+862,134,863,135,historial,4.0,2024-01-01,
+862,319,863,320,resena,5.0,,Incredible monument!
+862,890,863,891,resena,1.0,,Incredible monument!
+863,409,864,410,historial,2.0,2024-02-15,
+863,681,864,682,resena,3.0,,A historical wonder
+864,749,865,750,historial,2.0,2024-01-01,
+865,588,866,589,historial,2.0,2024-02-15,
+866,774,867,775,resena,1.0,,A historical wonder
+867,258,868,259,historial,5.0,2024-02-15,
+867,660,868,661,historial,5.0,2024-02-15,
+867,688,868,689,historial,4.0,2024-03-20,
+867,943,868,944,historial,1.0,2024-03-20,
+868,216,869,217,historial,2.0,2024-01-01,
+868,781,869,782,resena,2.0,,A historical wonder
+868,900,869,901,historial,4.0,2024-02-15,
+869,423,870,424,historial,2.0,2024-02-15,
+870,150,871,151,resena,1.0,,A historical wonder
+870,173,871,174,resena,1.0,,Incredible monument!
+870,969,871,970,historial,5.0,2024-03-20,
+871,23,872,24,resena,3.0,,A historical wonder
+871,534,872,535,resena,2.0,,Loved the beaches!
+871,633,872,634,resena,5.0,,Incredible monument!
+871,781,872,782,historial,1.0,2024-02-15,
+872,134,873,135,historial,2.0,2024-02-15,
+872,246,873,247,resena,3.0,,A historical wonder
+872,386,873,387,resena,4.0,,Incredible monument!
+873,116,874,117,historial,2.0,2024-02-15,
+873,314,874,315,historial,3.0,2024-01-01,
+873,612,874,613,resena,2.0,,Incredible monument!
+874,329,875,330,historial,2.0,2024-02-15,
+874,955,875,956,resena,4.0,,Loved the beaches!
+875,7,876,8,historial,5.0,2024-01-01,
+875,726,876,727,historial,4.0,2024-01-01,
+876,81,877,82,resena,4.0,,A historical wonder
+876,108,877,109,resena,3.0,,Loved the beaches!
+877,238,878,239,historial,1.0,2024-02-15,
+877,414,878,415,resena,4.0,,Incredible monument!
+877,420,878,421,historial,3.0,2024-03-20,
+877,660,878,661,historial,4.0,2024-01-01,
+877,731,878,732,historial,1.0,2024-01-01,
+877,871,878,872,historial,4.0,2024-02-15,
+877,995,878,996,resena,5.0,,Incredible monument!
+880,550,881,551,resena,2.0,,Incredible monument!
+881,478,882,479,resena,5.0,,Incredible monument!
+881,813,882,814,historial,1.0,2024-03-20,
+882,640,883,641,historial,5.0,2024-02-15,
+883,242,884,243,resena,4.0,,A historical wonder
+884,134,885,135,resena,4.0,,Incredible monument!
+885,208,886,209,resena,1.0,,Loved the beaches!
+886,407,887,408,historial,3.0,2024-03-20,
+887,7,888,8,historial,3.0,2024-03-20,
+887,74,888,75,historial,4.0,2024-02-15,
+887,804,888,805,historial,2.0,2024-03-20,
+888,214,889,215,resena,5.0,,A historical wonder
+889,13,890,14,resena,2.0,,A historical wonder
+889,654,890,655,historial,4.0,2024-01-01,
+889,968,890,969,resena,2.0,,Incredible monument!
+890,429,891,430,historial,5.0,2024-02-15,
+890,795,891,796,historial,3.0,2024-02-15,
+892,145,893,146,historial,3.0,2024-01-01,
+892,795,893,796,resena,3.0,,Loved the beaches!
+893,416,894,417,resena,4.0,,Loved the beaches!
+893,838,894,839,resena,3.0,,Loved the beaches!
+895,188,896,189,historial,4.0,2024-02-15,
+896,283,897,284,historial,2.0,2024-01-01,
+896,785,897,786,historial,2.0,2024-03-20,
+897,20,898,21,historial,3.0,2024-02-15,
+897,131,898,132,resena,5.0,,A historical wonder
+897,695,898,696,resena,4.0,,Incredible monument!
+897,874,898,875,resena,5.0,,A historical wonder
+898,8,899,9,historial,1.0,2024-01-01,
+898,345,899,346,resena,5.0,,A historical wonder
+900,165,901,166,resena,3.0,,A historical wonder
+901,215,902,216,historial,4.0,2024-01-01,
+901,315,902,316,historial,2.0,2024-01-01,
+901,675,902,676,historial,2.0,2024-01-01,
+902,15,903,16,historial,5.0,2024-01-01,
+902,502,903,503,resena,1.0,,Incredible monument!
+903,74,904,75,historial,3.0,2024-01-01,
+903,168,904,169,historial,5.0,2024-02-15,
+903,275,904,276,resena,3.0,,Incredible monument!
+903,435,904,436,historial,5.0,2024-03-20,
+903,575,904,576,historial,1.0,2024-03-20,
+904,726,905,727,historial,2.0,2024-01-01,
+905,329,906,330,historial,4.0,2024-02-15,
+905,812,906,813,historial,3.0,2024-02-15,
+906,416,907,417,historial,3.0,2024-02-15,
+907,385,908,386,resena,3.0,,Incredible monument!
+907,948,908,949,resena,5.0,,Loved the beaches!
+909,378,910,379,resena,5.0,,A historical wonder
+911,785,912,786,historial,3.0,2024-01-01,
+912,148,913,149,historial,1.0,2024-03-20,
+912,725,913,726,historial,3.0,2024-01-01,
+913,92,914,93,resena,5.0,,Incredible monument!
+913,348,914,349,resena,5.0,,A historical wonder
+914,373,915,374,historial,1.0,2024-02-15,
+915,24,916,25,resena,2.0,,Incredible monument!
+915,454,916,455,resena,3.0,,A historical wonder
+915,626,916,627,historial,1.0,2024-03-20,
+915,685,916,686,resena,2.0,,Loved the beaches!
+915,752,916,753,historial,1.0,2024-03-20,
+916,364,917,365,resena,5.0,,A historical wonder
+916,597,917,598,resena,1.0,,Incredible monument!
+916,600,917,601,historial,2.0,2024-02-15,
+917,283,918,284,resena,1.0,,Incredible monument!
+918,89,919,90,resena,1.0,,A historical wonder
+918,412,919,413,historial,2.0,2024-01-01,
+918,699,919,700,resena,1.0,,A historical wonder
+922,217,923,218,historial,1.0,2024-03-20,
+922,509,923,510,historial,2.0,2024-01-01,
+922,891,923,892,historial,3.0,2024-02-15,
+923,291,924,292,historial,1.0,2024-02-15,
+923,599,924,600,resena,3.0,,Loved the beaches!
+924,197,925,198,historial,3.0,2024-02-15,
+924,321,925,322,resena,3.0,,A historical wonder
+924,689,925,690,resena,1.0,,Loved the beaches!
+925,322,926,323,resena,2.0,,Loved the beaches!
+926,208,927,209,resena,4.0,,Incredible monument!
+927,40,928,41,historial,3.0,2024-02-15,
+927,107,928,108,historial,4.0,2024-02-15,
+927,189,928,190,historial,3.0,2024-01-01,
+928,733,929,734,resena,2.0,,A historical wonder
+928,769,929,770,historial,3.0,2024-03-20,
+929,555,930,556,historial,2.0,2024-03-20,
+929,687,930,688,historial,2.0,2024-03-20,
+930,896,931,897,historial,1.0,2024-01-01,
+930,954,931,955,resena,5.0,,Incredible monument!
+931,849,932,850,historial,5.0,2024-03-20,
+933,35,934,36,historial,2.0,2024-02-15,
+933,50,934,51,historial,2.0,2024-02-15,
+933,201,934,202,historial,1.0,2024-01-01,
+933,383,934,384,resena,3.0,,Incredible monument!
+933,499,934,500,resena,5.0,,A historical wonder
+933,790,934,791,historial,1.0,2024-03-20,
+934,50,935,51,resena,4.0,,Incredible monument!
+934,421,935,422,resena,1.0,,A historical wonder
+935,158,936,159,historial,1.0,2024-03-20,
+935,345,936,346,historial,4.0,2024-01-01,
+935,349,936,350,historial,1.0,2024-03-20,
+935,620,936,621,resena,3.0,,A historical wonder
+935,644,936,645,resena,4.0,,Loved the beaches!
+936,342,937,343,resena,4.0,,Loved the beaches!
+936,711,937,712,historial,1.0,2024-03-20,
+936,899,937,900,resena,5.0,,Loved the beaches!
+938,18,939,19,historial,3.0,2024-02-15,
+938,54,939,55,resena,5.0,,Loved the beaches!
+939,279,940,280,resena,2.0,,Loved the beaches!
+939,410,940,411,historial,5.0,2024-01-01,
+940,483,941,484,resena,4.0,,Incredible monument!
+940,935,941,936,historial,4.0,2024-03-20,
+941,288,942,289,historial,3.0,2024-01-01,
+941,839,942,840,resena,1.0,,Incredible monument!
+941,983,942,984,historial,1.0,2024-03-20,
+942,433,943,434,resena,2.0,,Incredible monument!
+942,478,943,479,historial,4.0,2024-01-01,
+942,989,943,990,historial,5.0,2024-01-01,
+943,390,944,391,historial,4.0,2024-02-15,
+943,632,944,633,resena,1.0,,Incredible monument!
+943,701,944,702,historial,3.0,2024-01-01,
+943,731,944,732,historial,3.0,2024-02-15,
+943,748,944,749,historial,4.0,2024-01-01,
+943,916,944,917,resena,1.0,,Incredible monument!
+944,501,945,502,resena,5.0,,A historical wonder
+944,838,945,839,historial,3.0,2024-01-01,
+944,913,945,914,resena,4.0,,Loved the beaches!
+945,27,946,28,resena,2.0,,A historical wonder
+946,4,947,5,resena,1.0,,A historical wonder
+946,616,947,617,resena,3.0,,Loved the beaches!
+946,952,947,953,resena,1.0,,A historical wonder
+947,182,948,183,resena,1.0,,Incredible monument!
+947,525,948,526,resena,4.0,,A historical wonder
+947,999,948,1000,historial,3.0,2024-02-15,
+948,213,949,214,resena,2.0,,Loved the beaches!
+948,508,949,509,historial,4.0,2024-02-15,
+949,82,950,83,resena,3.0,,Incredible monument!
+949,536,950,537,historial,4.0,2024-03-20,
+950,733,951,734,historial,4.0,2024-02-15,
+950,833,951,834,historial,1.0,2024-02-15,
+951,402,952,403,resena,1.0,,A historical wonder
+951,589,952,590,resena,2.0,,Loved the beaches!
+952,13,953,14,resena,4.0,,Incredible monument!
+952,420,953,421,historial,2.0,2024-02-15,
+953,165,954,166,historial,4.0,2024-03-20,
+953,350,954,351,resena,2.0,,A historical wonder
+953,517,954,518,historial,5.0,2024-02-15,
+953,583,954,584,historial,2.0,2024-03-20,
+953,828,954,829,resena,2.0,,A historical wonder
+954,435,955,436,resena,3.0,,Incredible monument!
+955,496,956,497,resena,5.0,,A historical wonder
+955,596,956,597,historial,3.0,2024-03-20,
+956,403,957,404,historial,1.0,2024-02-15,
+958,112,959,113,resena,5.0,,Incredible monument!
+958,357,959,358,resena,3.0,,Incredible monument!
+958,659,959,660,historial,4.0,2024-02-15,
+960,28,961,29,resena,2.0,,Incredible monument!
+960,164,961,165,resena,2.0,,Loved the beaches!
+960,354,961,355,historial,2.0,2024-01-01,
+960,790,961,791,resena,5.0,,A historical wonder
+960,977,961,978,resena,5.0,,Incredible monument!
+961,548,962,549,historial,4.0,2024-03-20,
+961,564,962,565,historial,3.0,2024-02-15,
+963,112,964,113,historial,4.0,2024-02-15,
+963,770,964,771,historial,2.0,2024-03-20,
+965,252,966,253,historial,2.0,2024-02-15,
+967,455,968,456,resena,2.0,,A historical wonder
+967,566,968,567,historial,5.0,2024-03-20,
+967,957,968,958,historial,2.0,2024-01-01,
+968,807,969,808,resena,5.0,,A historical wonder
+969,269,970,270,historial,5.0,2024-01-01,
+969,450,970,451,resena,5.0,,A historical wonder
+969,892,970,893,resena,2.0,,Loved the beaches!
+969,976,970,977,resena,3.0,,A historical wonder
+970,131,971,132,resena,5.0,,Incredible monument!
+970,766,971,767,historial,2.0,2024-03-20,
+971,82,972,83,historial,1.0,2024-02-15,
+972,457,973,458,resena,2.0,,A historical wonder
+972,627,973,628,historial,3.0,2024-03-20,
+972,719,973,720,resena,2.0,,A historical wonder
+974,827,975,828,historial,3.0,2024-01-01,
+975,115,976,116,resena,2.0,,Incredible monument!
+975,335,976,336,resena,5.0,,A historical wonder
+975,610,976,611,historial,5.0,2024-01-01,
+975,682,976,683,historial,3.0,2024-03-20,
+976,394,977,395,historial,3.0,2024-03-20,
+977,75,978,76,historial,4.0,2024-01-01,
+977,238,978,239,historial,4.0,2024-01-01,
+977,546,978,547,historial,2.0,2024-03-20,
+977,799,978,800,historial,1.0,2024-01-01,
+978,67,979,68,historial,2.0,2024-02-15,
+978,779,979,780,resena,4.0,,Incredible monument!
+979,921,980,922,resena,4.0,,Incredible monument!
+980,195,981,196,resena,4.0,,Incredible monument!
+980,973,981,974,resena,4.0,,Loved the beaches!
+981,55,982,56,resena,2.0,,Incredible monument!
+981,543,982,544,historial,1.0,2024-01-01,
+983,440,984,441,resena,1.0,,Incredible monument!
+983,662,984,663,resena,5.0,,Loved the beaches!
+984,392,985,393,historial,4.0,2024-02-15,
+986,344,987,345,resena,4.0,,A historical wonder
+986,753,987,754,historial,5.0,2024-01-01,
+988,137,989,138,resena,4.0,,A historical wonder
+988,388,989,389,historial,4.0,2024-02-15,
+988,778,989,779,historial,4.0,2024-03-20,
+988,816,989,817,resena,4.0,,Incredible monument!
+988,877,989,878,resena,3.0,,A historical wonder
+989,80,990,81,historial,3.0,2024-01-01,
+989,165,990,166,resena,1.0,,Incredible monument!
+990,345,991,346,historial,1.0,2024-01-01,
+991,61,992,62,historial,4.0,2024-01-01,
+991,258,992,259,historial,1.0,2024-01-01,
+991,295,992,296,historial,5.0,2024-03-20,
+991,595,992,596,resena,3.0,,Incredible monument!
+992,351,993,352,resena,3.0,,Loved the beaches!
+992,509,993,510,resena,5.0,,Loved the beaches!
+992,574,993,575,resena,3.0,,Loved the beaches!
+992,730,993,731,resena,4.0,,A historical wonder
+993,686,994,687,resena,4.0,,Incredible monument!
+993,836,994,837,resena,5.0,,Loved the beaches!
+995,372,996,373,resena,5.0,,Incredible monument!
+995,451,996,452,historial,3.0,2024-03-20,
+998,10,999,11,historial,3.0,2024-02-15,
+998,810,999,811,historial,3.0,2024-02-15,
+998,869,999,870,resena,3.0,,Incredible monument!

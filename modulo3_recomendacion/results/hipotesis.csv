@@ -1,0 +1,6 @@
+hipótesis,estadístico,p,¿se confirma? (α = 0.05)
+H1 preferencia → tipo visitado,42.3% vs 40.0% esperado,0.01745417676626851,sí
+H2 Popularity → nº de interacciones,ρ de Spearman = -0.011,0.7207194594883477,no
+H3 niños → tipo visitado,χ² = 6.1,0.18954621669754082,no
+H4 coincidencia → calificación,media 2.94 vs 2.98,0.5083694904173095,no
+H5 Popularity → calificación,ρ de Spearman = 0.033,0.1392732146676171,no

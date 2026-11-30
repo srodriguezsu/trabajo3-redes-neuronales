@@ -506,7 +506,7 @@ class RecomendadorNeuronal:
     def vectores_usuarios(self, usuarios, sin_id: bool = False) -> np.ndarray:
         import torch
 
-        u = torch.as_tensor(np.asarray(usuarios))
+        u = torch.tensor(np.array(usuarios, dtype=np.int64))   # copia: pandas 3 entrega arreglos de solo lectura
         ids = torch.zeros_like(u) if sin_id else self.uid[u]
         self.red.eval()
         with torch.no_grad():

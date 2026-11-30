@@ -77,8 +77,10 @@ control_positivo:           # datos semisintéticos con señal plantada: ¿el pi
 
 negocio:
   campana:
-    destino: "Kerala Backwaters"   # uno de los 5 lugares (Name)
-    usuarios_objetivo: 100         # tamaño del grupo al que se muestra la promoción
+    mes: 12                  # mes de la campaña; solo se consideran lugares en temporada (BestTimeToVisit)
+    destino: null            # null = el lugar con más conversiones esperadas; o un Name, p. ej. "Kerala Backwaters"
+    usuarios_objetivo: 100   # tamaño del grupo al que se muestra la promoción
+  capacidad_holgura: 1.2     # cupo por lugar = holgura × usuarios / n_lugares (re-ranking con cupos)
 
 demo:
   activo: false             # modo demostración (< 2 min)

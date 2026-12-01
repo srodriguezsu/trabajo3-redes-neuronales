@@ -1,0 +1,20 @@
+{
+  "mlp": {
+    "tipo": "mlp",
+    "ventana": 28,
+    "capas": 2,
+    "unidades": 64,
+    "dropout": 0.1,
+    "lr": 0.003,
+    "weight_decay": 0.0001
+  },
+  "secuencial": {
+    "tipo": "gru",
+    "ventana": 28,
+    "capas": 1,
+    "unidades": 128,
+    "dropout": 0.1,
+    "lr": 0.0003,
+    "weight_decay": 0.0
+  }
+}

@@ -103,6 +103,8 @@ def completar_calendario(serie: pd.DataFrame, dias_validos: pd.DatetimeIndex) ->
     out = serie.reindex(idx)
     sin_sistema = ~idx.isin(dias_validos)
     out.loc[~sin_sistema] = out.loc[~sin_sistema].fillna(0)
+    # Día con reporte incompleto: aunque la ruta tenga algún registro suelto, no es su demanda del día.
+    out.loc[sin_sistema] = np.nan
     return out
 
 
@@ -244,13 +246,19 @@ def ingenuo_estacional(hist: pd.Series, h: int, tau: float, m: int = 7) -> tuple
     return pred, np.maximum(q, pred)
 
 
-def ets_semanal(hist: pd.Series, h: int, tau: float):
-    """Holt-Winters aditivo sobre log1p(y) con estacionalidad semanal. Cuantil alto por residuos."""
+def ets_semanal(hist: pd.Series, h: int, tau: float, desde: str | None = None):
+    """Holt-Winters aditivo sobre log1p(y) con estacionalidad semanal. Cuantil alto por residuos.
+    `desde`: solo se ajusta con la historia posterior a esa fecha. Con toda la historia, el modelo
+    pega 2023 con 2025 (2024 sin reporte) y la tendencia amortiguada aprende un salto que no existe."""
     from statsmodels.tsa.holtwinters import ExponentialSmoothing
 
-    z = np.log1p(hist.clip(lower=0))
+    if desde is not None:
+        hist = hist[hist.index >= pd.Timestamp(desde)]
+
+    # Sobre los valores (sin fechas): tras quitar los huecos el índice no es diario y statsmodels no lo acepta.
+    z = np.log1p(hist.clip(lower=0).to_numpy(float))
     fit = ExponentialSmoothing(z, trend="add", damped_trend=True, seasonal="add", seasonal_periods=7).fit()
-    zf = fit.forecast(h).values
+    zf = np.asarray(fit.forecast(h))
     sd = np.std(fit.resid)
     from scipy.stats import norm
     pred = np.expm1(zf + 0.5 * sd**2)  # corrección de sesgo log-normal → media

@@ -122,9 +122,67 @@ Antes de mirar los resultados formulamos seis hipótesis:
 | H5 | Fin de año es el pico anual. |
 | H6 | 2020–2021 muestra la caída por la pandemia y luego una recuperación. |
 
-<div class="pendiente">Pendiente: resultados de H1–H6 con los números de la nueva corrida (notebook 02), Figuras 3–6 (descomposición MSTL, tendencias, día de la semana, perfil anual) y la conclusión de qué hipótesis se confirmaron. Ya se sabe que H6 no se puede evaluar completa: los datos empiezan en diciembre de 2020, después de la caída inicial, así que solo se observa la recuperación entre 2021 y 2023.</div>
+**Tendencia y estacionalidad.** La descomposición en tendencia y estacionalidad semanal y anual se hace con MSTL (Bandara et al., 2021) sobre $$\log(1+y)$$. MSTL no admite huecos, así que se aplica al tramo continuo 2021–2023 (Figuras 3 y 4).
 
-La descomposición en tendencia y estacionalidad semanal y anual se hace con MSTL (Bandara et al., 2021) sobre $$\log(1+y)$$. MSTL no admite huecos, así que se aplica al tramo continuo 2021–2023.
+<figure>
+<img src="{{ '/assets/figuras/m1/fig03_tendencias.png' | relative_url }}" alt="Tendencia por ruta entre 2021 y 2023">
+<figcaption>Figura 3. Componente de tendencia (MSTL, escala log1p) por ruta, 2021–2023. Fuente: elaboración propia.</figcaption>
+</figure>
+
+<figure>
+<img src="{{ '/assets/figuras/m1/fig02_descomposicion.png' | relative_url }}" alt="Descomposición MSTL de la ruta Medellín–Rionegro">
+<figcaption>Figura 4. Descomposición MSTL (log1p) de la ruta 05001 → 05615: serie, tendencia, estacionalidad semanal y anual, y residuo. Fuente: elaboración propia.</figcaption>
+</figure>
+
+**Cómo se miden los efectos.** El efecto del día de la semana es la demanda dividida por su media móvil centrada de 7 días; un valor mayor que 1 indica un día por encima del promedio de su semana (Figura 5, Tabla 3). El efecto de un evento del calendario es la demanda del día dividida por la mediana del mismo día de la semana una y dos semanas antes y después, cuando no hay evento (Tabla 4). Todo se calcula desde 2022, cuando la demanda ya se había recuperado. La ruta 11001 → 25740 queda fuera de la Tabla 4: con tantos días en cero, la referencia vale 0 y el cociente se indefine.
+
+<figure>
+<img src="{{ '/assets/figuras/m1/fig04_dow.png' | relative_url }}" alt="Demanda relativa por día de la semana y ruta">
+<figcaption>Figura 5. Demanda relativa por día de la semana (demanda / media móvil de 7 días), 2022 en adelante. Fuente: elaboración propia.</figcaption>
+</figure>
+
+<p class="tabla-titulo">Tabla 3. Demanda relativa por día de la semana (2022 en adelante).</p>
+
+| Ruta | Lun | Mar | Mié | Jue | Vie | Sáb | Dom |
+|---|---|---|---|---|---|---|---|
+| 05001 → 05615 | 1,01 | 1,00 | 0,98 | 0,97 | **1,05** | 1,11 | 0,88 |
+| 76001 → 47570 | 0,99 | 1,11 | 1,11 | 1,10 | **1,14** | 0,94 | 0,64 |
+| 50001 → 11001 | 1,08 | 0,98 | 0,92 | 0,92 | **1,04** | 0,95 | **1,08** |
+| 66001 → 63001 | 1,01 | 0,91 | 0,86 | 0,88 | **1,08** | 1,20 | **1,06** |
+| 11001 → 25740 | 0,99 | 1,33 | 1,00 | 0,95 | **1,07** | 0,86 | 0,80 |
+| 11001 → 50001 (regreso) | 1,02 | 0,97 | 0,92 | 0,92 | **1,15** | 1,06 | 0,95 |
+| 63001 → 66001 (regreso) | 1,05 | 0,88 | 0,85 | 0,85 | **1,05** | 1,17 | **1,14** |
+
+*Fuente: elaboración propia (notebook 02).*
+
+<p class="tabla-titulo">Tabla 4. Demanda relativa en eventos del calendario (2022 en adelante; 1 = día comparable sin evento).</p>
+
+| Ruta | Festivo | Pre-festivo | Post-festivo | Puente | Semana Santa | Fin de año | Vacaciones mitad de año |
+|---|---|---|---|---|---|---|---|
+| 05001 → 05615 | 0,73 | 1,08 | 0,98 | 0,73 | 0,87 | 0,98 | 1,02 |
+| 76001 → 47570 | 0,58 | 0,99 | 0,95 | 0,57 | 0,99 | 2,77 | 1,01 |
+| 50001 → 11001 | 1,29 | 0,93 | 1,25 | 1,53 | 1,10 | 1,19 | 1,15 |
+| 66001 → 63001 | 1,06 | 1,08 | 1,10 | 1,11 | 1,02 | 1,07 | 1,06 |
+| 11001 → 50001 (regreso) | 1,02 | 1,15 | 1,11 | 1,03 | 1,50 | 1,11 | 1,15 |
+| 63001 → 66001 (regreso) | 1,17 | 1,09 | 1,16 | 1,24 | 1,17 | 1,06 | 1,07 |
+
+*Fuente: elaboración propia (notebook 02).*
+
+<figure>
+<img src="{{ '/assets/figuras/m1/fig05_perfil_anual.png' | relative_url }}" alt="Perfil anual de demanda relativa por ruta">
+<figcaption>Figura 6. Perfil anual de la demanda relativa (demanda / media móvil de 365 días), 2022 en adelante, suavizado a 7 días. Fuente: elaboración propia.</figcaption>
+</figure>
+
+**¿Qué hipótesis se confirmaron?**
+
+- **H1 (viernes y domingos) se confirma a medias.** El viernes está por encima de su semana en las siete series (de 1,04 a 1,15). El domingo solo lo está en los sentidos que vuelven a la ciudad grande o entre ciudades vecinas (Villavicencio → Bogotá 1,08, Pereira ↔ Armenia 1,06–1,14), y cae en Medellín → Rionegro (0,88) y Cali → 47570 (0,64). Martes y miércoles están por debajo de 1 en cinco de las siete series.
+- **H2 (festivos y puentes) depende del tipo de ruta.** En las rutas de viaje (Villavicencio ↔ Bogotá, Pereira ↔ Armenia) los puentes suben la demanda entre 3 % y 53 %, y el día previo al festivo sube en el sentido de salida (Bogotá → Villavicencio 1,15). En las rutas con perfil de desplazamiento diario (Medellín → Rionegro, Cali → 47570) el festivo y el puente **bajan** la demanda (0,57–0,73). Se confirma para las rutas de viaje y se rechaza para las de desplazamiento diario.
+- **H3 (vacaciones de mitad de año) se confirma con un efecto pequeño:** entre +1 % y +15 %, con el mayor efecto en Villavicencio ↔ Bogotá.
+- **H4 (Semana Santa) se confirma solo en las rutas de viaje:** Bogotá → Villavicencio +50 %, Pereira ↔ Armenia +2 % a +17 %. En Medellín → Rionegro baja (0,87).
+- **H5 (fin de año como pico anual) se confirma a medias.** Cali → 47570 casi triplica su demanda (2,77) y Villavicencio → Bogotá sube 19 %, pero Medellín → Rionegro no cambia (0,98). Hay que tener en cuenta que la referencia de la Tabla 4 son las semanas vecinas, que en diciembre también son de temporada, así que el efecto está subestimado; el perfil anual (Figura 6) lo muestra mejor.
+- **H6 (pandemia y recuperación) solo se puede evaluar en parte.** Los datos empiezan en diciembre de 2020, después de la caída inicial. Sí se ve la recuperación: entre enero de 2021 y mediados de 2022 la tendencia de Cali → 47570 crece unas 4 veces y la de Bogotá → Villavicencio unas 3 veces, y desde mediados de 2022 las rutas se estabilizan (Figura 3). La serie de 11001 → 25740 se mueve por su patrón de reporte (despachos con cero pasajeros), no por la demanda.
+
+**Conclusión del análisis descriptivo.** El calendario mueve la demanda, pero **en direcciones opuestas según el tipo de ruta**: los festivos vacían las rutas de desplazamiento diario y llenan las de viaje. Esto justifica entrenar un modelo global con un embedding de ruta, que deja que cada ruta tenga su propia respuesta al calendario, en lugar de imponer un efecto común.
 
 ### 3.5 Variables exógenas
 
@@ -135,7 +193,7 @@ Solo se usa el **calendario**, que se conoce con años de antelación: festivos 
 ### 3.6 Modelos de referencia
 
 - **Ingenuo estacional**: repite la última semana observada, $$\hat y_{t+h} = y_{t+h-7\lceil h/7\rceil}$$. Su P90 es el pronóstico más el cuantil 0,9 de sus errores históricos.
-- **Holt-Winters con tendencia amortiguada** (Gardner y McKenzie, 1985) sobre $$\log(1+y)$$, con estacionalidad semanal aditiva. La media se recupera con la corrección log-normal $$\exp(\hat z + \hat\sigma^2/2) - 1$$, y el P90 sale de la dispersión de los residuos.
+- **Holt-Winters con tendencia amortiguada** (Gardner y McKenzie, 1985) sobre $$\log(1+y)$$, con estacionalidad semanal aditiva. La media se recupera con la corrección log-normal $$\exp(\hat z + \hat\sigma^2/2) - 1$$, y el P90 sale de la dispersión de los residuos. Se ajusta **solo con la historia desde enero de 2025** (`holt_winters_desde`). Con toda la historia, el modelo pegaba 2023 con 2025 por encima del hueco de 2024, la tendencia amortiguada aprendía un salto que no existe y el MASE en prueba era 4,25 en vez de 1,70: una referencia mal ajustada habría hecho ver a la red mucho mejor de lo que es.
 
 Presupuesto: una configuración por familia, sin búsqueda. Ninguno tiene parámetros entrenables por gradiente. Holt-Winters estima por ruta tres constantes de suavizamiento, el amortiguamiento y los estados iniciales.
 
@@ -164,7 +222,44 @@ La puerta de olvido $$f_t$$ permite conservar información de semanas atrás sin
 
 **Particiones temporales.** Entrenamiento hasta el 31-12-2024 (en la práctica 2021–2023, por el hueco de 2024), validación del 01-01-2025 al 30-06-2025 y prueba desde el 01-07-2025. La prueba incluye las vacaciones de mitad de año, los puentes festivos del segundo semestre, el inicio de la temporada de fin de año y la Semana Santa de 2026.
 
-<div class="pendiente">Pendiente con la nueva corrida: tabla y figura de la búsqueda, configuración final de cada familia, diagrama de la arquitectura con dimensiones y número de parámetros, y curvas de aprendizaje con la época de parada temprana.</div>
+**Resultados de la búsqueda.** Las 20 configuraciones tomaron **5,4 minutos** en CPU (Figura 7). La mejor de todas es una GRU, y entre las seis mejores hay cinco recurrentes. La ventana de 28 días aparece en las tres primeras. Las configuraciones con tasa de aprendizaje 3·10⁻³ y dropout 0,3 quedan entre las peores.
+
+<figure>
+<img src="{{ '/assets/figuras/m1/fig06_busqueda.png' | relative_url }}" alt="Pérdida de validación de las 20 configuraciones según tipo, ventana, unidades y tasa de aprendizaje">
+<figcaption>Figura 7. Búsqueda aleatoria: pérdida de validación de las 20 configuraciones agrupadas por tipo de red, ventana, unidades y tasa de aprendizaje. Fuente: elaboración propia.</figcaption>
+</figure>
+
+<p class="tabla-titulo">Tabla 5. Configuración final de cada familia.</p>
+
+| | MLP | Secuencial |
+|---|---|---|
+| Tipo | perceptrón multicapa | GRU |
+| Ventana | 28 días | 28 días |
+| Codificador de la ventana | 2 capas × 64 (ReLU) | 1 capa GRU × 128 |
+| Dropout | 0,1 | 0,1 |
+| Tasa de aprendizaje | 3·10⁻³ | 3·10⁻⁴ |
+| Decaimiento de pesos | 10⁻⁴ | 0 |
+| Parámetros entrenables | **45 072** | **136 528** |
+
+*Fuente: elaboración propia (notebook 04, `models/m1_config_final.json`).*
+
+**Arquitectura.** Las dos redes comparten la entrada y la salida; solo cambia el codificador de la ventana:
+
+```
+ventana de demanda escalada (28) ─► codificador ─────────┐
+                                     MLP: 28→64→64 (ReLU)  │
+                                     GRU: 28 pasos → 128   │
+calendario futuro (30 × 16) ──────► aplanado (480) ───────┼─► concatenar ─► densa (ReLU, dropout 0,1) ─► 60 salidas
+ruta (5) ─────────────────────────► embedding (4) ────────┘     MLP: 548→64    GRU: 612→128              30 log-tasas
+                                                                                                         + 30 cuantiles P90
+```
+
+**Curvas de aprendizaje.** La Figura 8 muestra la pérdida por época de la GRU final (semilla 42), con la época que eligió la parada temprana. En promedio, las 30 semillas paran en la época 25 (GRU) y 27 (MLP). La pérdida de validación queda por debajo de la de entrenamiento porque la de Poisson omite el término constante $$\log y!$$ y el nivel escalado de la demanda es distinto en los dos periodos: el valor absoluto no se compara entre periodos, solo su evolución.
+
+<figure>
+<img src="{{ '/assets/figuras/m1/fig07_curva_secuencial.png' | relative_url }}" alt="Curva de aprendizaje de la GRU final">
+<figcaption>Figura 8. Pérdida de entrenamiento y validación por época de la GRU final (semilla 42). La línea punteada marca la época que conserva la parada temprana. La curva del MLP está en <code>figures/fig07_curva_mlp.png</code>. Fuente: elaboración propia.</figcaption>
+</figure>
 
 ### 3.8 Función de pérdida
 
@@ -217,7 +312,62 @@ $$
 
 El denominador del MASE (Hyndman y Koehler, 2006) es el error del ingenuo semanal **dentro del entrenamiento**. Un MASE menor que 1 significa que el modelo, en prueba, se equivoca menos de lo que se equivocaba el ingenuo un paso adelante en entrenamiento. Las diferencias $$y_t - y_{t-7}$$ que cruzan un hueco se omiten. La **cobertura** del P90 es $$\frac1n\sum \mathbb 1[y_t \le \hat q_t]$$, y debería acercarse a 0,90. La **pérdida cuantílica** es el promedio de $$\rho_{0{,}9}(y_t - \hat q_t)$$. Todo se reporta por ruta, agregado y por bloques de horizonte (días 1–7, 8–14 y 15–30).
 
-<div class="pendiente">Pendiente con la nueva corrida: tabla de métricas por ruta y agregadas (MAE, RMSE, MASE, cobertura, pérdida cuantílica) para las referencias y las dos redes; media, desviación, mejor y peor de las 30 semillas; diagrama de cajas del MASE; error según el horizonte; pronóstico frente a demanda real con la banda P90; tiempos de cómputo y número de parámetros.</div>
+**Resultados.** Se evaluaron 65 pares (ruta, origen): 5 rutas y 13 orígenes, de los 17 del periodo de prueba, que no tienen la historia dentro del hueco de diciembre. Para las redes, el pronóstico de la tabla es el promedio de las 30 semillas.
+
+<p class="tabla-titulo">Tabla 6. Error en prueba (promedio sobre las 5 rutas).</p>
+
+| Modelo | MAE | RMSE | MASE | Cobertura P90 | Pérdida cuantílica | Parámetros | Cómputo |
+|---|---|---|---|---|---|---|---|
+| Ingenuo estacional | 734 | 979 | 1,923 | 0,879 | 175,5 | 0 | < 1 s |
+| **Holt-Winters** | **638** | **830** | **1,704** | 0,974 | 210,9 | ~12 por ruta | 7 s |
+| MLP | 703 | 899 | 1,828 | 0,888 | **161,6** | 45 072 | 2,4 min (30 semillas) |
+| GRU | 664 | 856 | 1,729 | 0,885 | 173,1 | 136 528 | 15,9 min (30 semillas) |
+
+*Fuente: elaboración propia (notebooks 03 y 04). El cómputo de las redes no incluye la búsqueda (5,4 min para las 20 configuraciones). CPU de 16 hilos, sin GPU.*
+
+<p class="tabla-titulo">Tabla 7. Variabilidad entre las 30 semillas (cada semilla evaluada por separado).</p>
+
+| Red | MASE media (desv.) | MASE mejor / peor | MAE media (desv.) | Cobertura P90 media | Pérdida cuantílica media |
+|---|---|---|---|---|---|
+| MLP | 1,918 (0,067) | 1,796 / 2,049 | 732 (21) | 0,874 | 173,8 |
+| GRU | 1,796 (0,061) | 1,726 / 1,967 | 685 (21) | 0,879 | 178,3 |
+
+*Fuente: elaboración propia (notebook 04, `metricas_semillas_nn.csv`).*
+
+<figure>
+<img src="{{ '/assets/figuras/m1/fig08_boxplot_semillas.png' | relative_url }}" alt="Diagrama de cajas del MASE de las 30 semillas de cada red con las referencias como líneas">
+<figcaption>Figura 9. MASE en prueba de las 30 semillas de cada red; las líneas punteadas son las referencias. Fuente: elaboración propia.</figcaption>
+</figure>
+
+<figure>
+<img src="{{ '/assets/figuras/m1/fig09_error_horizonte.png' | relative_url }}" alt="MAE según el horizonte de 1 a 30 días para cada modelo">
+<figcaption>Figura 10. MAE según el horizonte (días 1 a 30) para cada modelo. Fuente: elaboración propia.</figcaption>
+</figure>
+
+<p class="tabla-titulo">Tabla 8. MAE por bloque de horizonte.</p>
+
+| Modelo | Días 1–7 | Días 8–14 | Días 15–30 |
+|---|---|---|---|
+| Ingenuo estacional | 696 | 705 | 766 |
+| Holt-Winters | 597 | 579 | 686 |
+| MLP | 648 | 672 | 744 |
+| GRU | 611 | 609 | 715 |
+
+*Fuente: elaboración propia.*
+
+<figure>
+<img src="{{ '/assets/figuras/m1/fig10_pronostico_vs_real.png' | relative_url }}" alt="Pronóstico frente a demanda real por ruta con banda P90, desde el último origen antes de diciembre de 2025">
+<figcaption>Figura 11. Pronóstico de cada modelo frente a la demanda real, por ruta, desde el último origen antes de la temporada de fin de año (27-11-2025), con la banda P90 de la GRU. La demanda real se corta el 30 de noviembre: en diciembre casi ninguna terminal reportó. Fuente: elaboración propia.</figcaption>
+</figure>
+
+**Lectura.**
+
+- **Holt-Winters es el mejor pronóstico puntual** en MAE, RMSE y MASE, y en los tres bloques de horizonte. La GRU queda a 4 % en MAE; la diferencia de MASE (1,704 contra 1,729) es menor que la desviación de la GRU entre semillas (0,061).
+- **Las dos redes le ganan al ingenuo estacional**, y la GRU al MLP: la semilla promedio de la GRU (MASE 1,796) es mejor que la del MLP (1,918), y el MLP solo alcanza en su mejor semilla (1,796) el promedio de la GRU.
+- **Promediar semillas ayuda**: la GRU promedio de 30 semillas (MASE 1,729) es mejor que la semilla típica (1,796).
+- **El cuantil alto lo estima mejor la red.** El P90 de Holt-Winters cubre el 97 % de los días: está demasiado ancho y por eso su pérdida cuantílica es la peor (211). Las redes y el ingenuo quedan cerca del 90 % nominal, y el MLP tiene la menor pérdida cuantílica (162).
+- **Ningún modelo tiene MASE menor que 1**: en prueba todos se equivocan más que el ingenuo semanal un paso adelante en entrenamiento. El horizonte de 30 días es más difícil, y la ruta 11001 → 25740, con su reporte errático, pesa mucho (su MASE está entre 4,5 y 5,2 en las referencias).
+
 
 ### 3.10 Preguntas de negocio
 
@@ -243,9 +393,50 @@ con $$J_{max}$$ la jornada máxima diaria, $$d_{sem}$$ los días laborables por 
 
 <div class="pendiente">Pendiente: citar desde la fuente oficial la norma colombiana vigente sobre la jornada de los conductores de servicio público y verificar el valor de J<sub>max</sub> (hoy 8 h, sin verificar). Citar también la capacidad por clase de vehículo y justificar el tiempo de ciclo por ruta (hoy 8 h por defecto).</div>
 
-<div class="pendiente">Pendiente con la nueva corrida: flota y conductores por día para los 30 días (figura), sensibilidad a ±10 % de demanda y al parámetro operativo más influyente, valor del pronóstico (pasajeros sin atender y vehículos-día sobrantes con el pronóstico puntual y con el P90, para la mejor red y la mejor referencia, según el costo relativo) y temporada alta frente a semana normal, con la recomendación de flota propia, arrendada o por convenio.</div>
+**1. Flota para los próximos 30 días.** Con el P90 de la GRU desde el último origen disponible (26-02-2026 a 27-03-2026), buses de 40 sillas y ciclo de 8 h (2 vueltas por día), las cinco rutas necesitan en promedio **296 vehículos y 1 094 conductores por día** (pico: 320 y 1 182) (Figura 12). La ruta 11001 → 25740 es la que más vehículos pide (101 en promedio), seguida de Cali → 47570 (61) y Medellín → Rionegro (52).
 
-**Temporada alta.** Fin de año se planea con el pronóstico del último origen antes del hueco de diciembre de 2025. No hay demanda real para verificar ese pronóstico.
+<figure>
+<img src="{{ '/assets/figuras/m1/fig11_flota_conductores.png' | relative_url }}" alt="Vehículos y conductores requeridos por día durante 30 días">
+<figcaption>Figura 12. Vehículos y conductores requeridos por día (suma de las cinco rutas), dimensionando con el P90 de la GRU. Fuente: elaboración propia.</figcaption>
+</figure>
+
+**Sensibilidad.** Si la demanda real resulta un 10 % mayor o menor, la flota pico cambia casi lo mismo: +9,8 % o −9,8 %. La ocupación objetivo y la capacidad del vehículo actúan al revés y casi igual: +10 % en cualquiera de las dos reduce la flota en 8,9 %. El parámetro más influyente es **el número de vueltas por vehículo**: como se redondea hacia abajo, $$\lfloor 18/8 \rfloor = 2$$, un tiempo de ciclo 15 % mayor (9,2 h) o unas horas de operación 15 % menores (15,3 h) bajan a **una sola vuelta** y **duplican la flota** (+99 %, Figura 13). Por eso el tiempo de ciclo de cada ruta es el dato operativo que más vale medir bien.
+
+<figure>
+<img src="{{ '/assets/figuras/m1/fig12_sensibilidad.png' | relative_url }}" alt="Cambio relativo de la flota pico frente a variaciones de demanda, ocupación, capacidad, horas de operación y tiempo de ciclo">
+<figcaption>Figura 13. Sensibilidad de la flota pico a variaciones de ±20 % en la demanda y en los parámetros operativos. Fuente: elaboración propia.</figcaption>
+</figure>
+
+**3. ¿Pronóstico puntual o cuantil alto?** En el periodo de prueba:
+
+<p class="tabla-titulo">Tabla 9. Pasajeros sin atender y vehículos-día sobrantes en el periodo de prueba (65 pares ruta-origen).</p>
+
+| Modelo | Dimensiona con | Pasajeros sin atender | Vehículos-día sobrantes |
+|---|---|---|---|
+| Ingenuo estacional | puntual | 269 400 | 10 972 |
+| Ingenuo estacional | P90 | 52 014 | 26 387 |
+| Holt-Winters | puntual | 168 322 | 9 826 |
+| Holt-Winters | P90 | 3 459 | 52 129 |
+| MLP | puntual | 356 447 | 7 410 |
+| MLP | P90 | 41 593 | 24 644 |
+| GRU | puntual | 296 965 | 7 526 |
+| GRU | P90 | 75 752 | 23 081 |
+
+*Fuente: elaboración propia (notebook 05).*
+
+Con $$c$$ = costo de un pasajero no atendido / costo de un vehículo-día sobrante, el costo total es $$c \cdot \text{sin atender} + \text{sobrantes}$$, y la mejor opción cambia con $$c$$:
+
+- $$c < 0{,}12$$: **Holt-Winters puntual**. Sobran pocos vehículos y quedarse corto cuesta poco.
+- $$0{,}12 < c < 0{,}72$$: **MLP con P90**. Con el costo relativo de `config/modulo1.yaml` ($$c = 1/5 = 0{,}2$$), esta es la opción más barata.
+- $$c > 0{,}72$$: **Holt-Winters con P90**. Casi no deja a nadie en la terminal, a cambio del doble de vehículos sobrantes.
+
+Recomendamos **dimensionar con el P90**: cuando un pasajero perdido cuesta al menos una octava parte de un vehículo-día, el cuantil alto es más barato con cualquier modelo. Además, la demanda observada está censurada por la oferta, así que el pronóstico puntual subestima justo en los picos.
+
+**¿Justifica la red su complejidad?** Para el pronóstico puntual, **no**: Holt-Winters es igual o mejor, con unas 12 constantes por ruta, 7 segundos de cómputo y componentes interpretables (nivel, tendencia, estacionalidad). La red aporta en el **cuantil**: su banda P90 está calibrada (cobertura 0,89) y, en el rango de costos más plausible, el MLP con P90 es la opción más barata. Pero esa ventaja frente al ingenuo con P90 es pequeña (32 963 frente a 36 790 en costo total con $$c = 0{,}2$$, un 10 %), y la próxima mejora más barata probablemente sea calibrar mejor el P90 de Holt-Winters, no una red más grande.
+
+**4. Temporada alta.** Del 15 al 26 de diciembre de 2025, con el P90 de la GRU, el día pico necesita **353 vehículos y 1 301 conductores**, frente a 303 y 1 117 en una semana normal (8–14 de septiembre de 2025): **+50 vehículos (+17 %) y +184 conductores**. Fin de año se planea con el pronóstico del último origen antes del hueco de diciembre, y no hay demanda real para verificarlo.
+
+**Recomendación.** Un aumento de ~17 % durante dos o tres semanas al año no justifica comprar flota propia, que quedaría ociosa el resto del año. Recomendamos cubrir la base (~300 vehículos) con flota propia y el pico con **arrendamiento o convenios con otras empresas**, pactados con el mes de anticipación que da el pronóstico. Los convenios son especialmente atractivos en las rutas de viaje (Villavicencio ↔ Bogotá, Pereira ↔ Armenia), que suben en temporada justo cuando las rutas de desplazamiento diario (Medellín → Rionegro) bajan (Tabla 4): parte de la flota se puede mover entre rutas.
 
 ### 3.11 Limitaciones
 
@@ -256,13 +447,16 @@ con $$J_{max}$$ la jornada máxima diaria, $$d_{sem}$$ los días laborables por 
 
 ### 3.12 Discusión
 
-<div class="pendiente">Pendiente con la nueva corrida: qué aportó la red frente a las referencias (métricas, variabilidad entre semillas, costo de cómputo, interpretabilidad y consecuencias para la operación) y lista de aprendizajes.</div>
+**¿Qué aportó la red?** Para el pronóstico puntual, nada que un Holt-Winters bien ajustado no dé: la GRU empata con él (MASE 1,729 contra 1,704, una diferencia menor que su propia variabilidad entre semillas), con 136 528 parámetros frente a unos 12 por ruta, 16 minutos de cómputo frente a 7 segundos y sin componentes interpretables. Sí aporta un **cuantil alto calibrado sin supuestos de distribución** (cobertura 0,885–0,888 frente a 0,974 de Holt-Winters). Para el negocio, eso significa algo menos de costo total cuando quedarse corto cuesta entre una octava parte y tres cuartas partes de un vehículo-día. Un modelo **global** también escala a más rutas sin ajustar un modelo por ruta. Con los datos actuales, recomendamos Holt-Winters para el pronóstico puntual y la red solo si la empresa dimensiona con el P90 y valora esa calibración.
 
-Aprendizajes hasta ahora:
+Aprendizajes:
 
 1. **Un cero puede ser un dato faltante.** La pregunta "¿hubo reporte?" debe hacerse sobre la fuente que genera el dato, en este caso cada terminal, y no sobre el sistema completo.
 2. **Los detectores de atípicos locales no ven fallas largas.** Si el hueco dura meses, la referencia local también se vuelve cero.
 3. **Revisar la fuente antes de modelar.** La descripción del conjunto ya advertía que eran reportes de terminales; contar registros por terminal y por mes tomó minutos y cambió la construcción de las series.
+4. **Una referencia mal ajustada fabrica ventajas.** Holt-Winters sobre la serie con el hueco pegado daba MASE 4,25; ajustado sobre el tramo continuo, 1,70, y le gana a la red. La comparación justa exige cuidar la referencia tanto como la red.
+5. **Lo discreto domina la operación.** El redondeo de las vueltas por vehículo pesa más en la flota que cualquier mejora del pronóstico: medir bien el tiempo de ciclo vale más que bajar el MAE un 5 %.
+6. **Evaluar en los mismos casos.** Las redes no pueden pronosticar desde un origen con la historia en un hueco; si las referencias sí se evalúan ahí, la comparación ya no es la misma prueba.
 
 ## 4. Módulo 2: clasificación de conducción distractiva
 

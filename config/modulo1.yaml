@@ -15,6 +15,10 @@ datos:
   min_fraccion_reporte: 0.3
   max_hueco_imputable: 14     # días seguidos; huecos más largos quedan en NaN
 
+referencias:
+  # Holt-Winters se ajusta solo con el tramo continuo posterior al hueco de 2024 (ver m1lib.ets_semanal)
+  holt_winters_desde: "2025-01-01"
+
 pronostico:
   horizonte: 30        # días
   cuantil_alto: 0.9

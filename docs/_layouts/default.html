@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'es' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'ams' } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+  <style>
+    :root { --texto: #1f2328; --suave: #59636e; --borde: #d1d9e0; --fondo: #ffffff; --acento: #0b5cad; --codigo: #f6f8fa; --aviso: #fff8e1; }
+    @media (prefers-color-scheme: dark) {
+      :root { --texto: #e6edf3; --suave: #9198a1; --borde: #3d444d; --fondo: #0d1117; --acento: #6cb6ff; --codigo: #161b22; --aviso: #2b2410; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--fondo); color: var(--texto);
+           font: 17px/1.65 Georgia, "Iowan Old Style", "Times New Roman", serif; }
+    main { max-width: 820px; margin: 0 auto; padding: 2rem 16px 5rem; }
+    h1, h2, h3, h4 { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.25; }
+    h1 { font-size: 2rem; margin-bottom: .25rem; }
+    h2 { margin-top: 3rem; padding-bottom: .3rem; border-bottom: 1px solid var(--borde); }
+    h3 { margin-top: 2rem; }
+    a { color: var(--acento); }
+    .sub { color: var(--suave); font-family: system-ui, sans-serif; font-size: .95rem; margin-top: 0; }
+    img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+    figure { margin: 2rem 0; }
+    figcaption { font-family: system-ui, sans-serif; font-size: .88rem; color: var(--suave); margin-top: .5rem; }
+    table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; font-family: system-ui, sans-serif; font-size: .88rem; margin: 1rem 0; }
+    th, td { border: 1px solid var(--borde); padding: .35rem .6rem; text-align: left; vertical-align: top; }
+    th { background: var(--codigo); }
+    code { background: var(--codigo); padding: .1rem .3rem; border-radius: 4px; font-size: .88em; }
+    pre { background: var(--codigo); padding: 1rem; overflow-x: auto; border-radius: 6px; }
+    pre code { padding: 0; }
+    blockquote { margin: 1rem 0; padding: .6rem 1rem; border-left: 4px solid var(--acento); background: var(--codigo); }
+    .pendiente { background: var(--aviso); border-left: 4px solid #d4a72c; padding: .6rem 1rem; font-family: system-ui, sans-serif; font-size: .9rem; }
+    .tabla-titulo { font-family: system-ui, sans-serif; font-size: .88rem; color: var(--suave); margin-bottom: -.5rem; }
+    mjx-container { overflow-x: auto; overflow-y: hidden; }
+  </style>
+</head>
+<body>
+<main>
+{{ content }}
+</main>
+</body>
+</html>

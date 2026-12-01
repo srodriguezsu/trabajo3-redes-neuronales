@@ -1,0 +1,12 @@
+title: "Sistema inteligente de transporte intermunicipal"
+description: "Trabajo 3 · Redes neuronales y algoritmos bioinspirados · UNAL Medellín · 2026-02"
+lang: es
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+  input: GFM
+  auto_ids: true
+  toc_levels: 2..3
+exclude:
+  - enunciado_trabajo3.pdf
+  - copiar_figuras.sh

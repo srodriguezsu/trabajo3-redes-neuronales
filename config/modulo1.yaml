@@ -10,6 +10,10 @@ datos:
   fecha_fin: "2026-10-31"     # el crudo trae fechas imposibles (año 6202)
   inicio_validacion: "2025-01-01"
   inicio_prueba: "2025-07-01" # incluye vacaciones de mitad de año, puentes y fin de año 2025
+  # Un día cuenta como "con reporte" si el sistema recibió al menos esta fracción de la mediana
+  # diaria de registros. Debajo → NaN (falta de datos), no 0. Ver notebook 01, sección 6.
+  min_fraccion_reporte: 0.3
+  max_hueco_imputable: 14     # días seguidos; huecos más largos quedan en NaN
 
 pronostico:
   horizonte: 30        # días

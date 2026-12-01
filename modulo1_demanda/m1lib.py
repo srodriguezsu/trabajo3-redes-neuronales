@@ -79,10 +79,21 @@ def diario_por_ruta(dataset_id: str, pares: list[tuple[str, str]], fechas: str) 
     return df.drop(columns="fecha_despacho")
 
 
-def dias_con_reporte(dataset_id: str, fechas: str) -> pd.DatetimeIndex:
-    """Días en que el sistema recibió algún reporte (para distinguir 'cero real' de 'sin datos')."""
+def reporte_diario(dataset_id: str, fechas: str) -> pd.DataFrame:
+    """Número de registros que recibió el sistema cada día (todas las terminales)."""
     df = soql(dataset_id, {"$select": "fecha_despacho, count(*) as n", "$where": fechas, "$group": "fecha_despacho"})
-    return pd.DatetimeIndex(pd.to_datetime(df["fecha_despacho"]).dt.normalize()).sort_values()
+    df["fecha"] = pd.to_datetime(df["fecha_despacho"]).dt.normalize()
+    df["n"] = pd.to_numeric(df["n"])
+    return df.groupby("fecha", as_index=False).n.sum().sort_values("fecha")
+
+
+def dias_con_reporte(reporte: pd.DataFrame, min_fraccion: float) -> pd.DatetimeIndex:
+    """Días en que el sistema recibió un reporte COMPLETO: al menos `min_fraccion` de la mediana diaria
+    de registros. No basta con "algún reporte": entre feb y oct de 2024 y en dic de 2025 solo reportaron
+    2–5 terminales (casi todo Pamplona) y el resto del país quedó en blanco. Esos días son falta de
+    datos (NaN), no demanda cero."""
+    umbral = min_fraccion * reporte["n"].median()
+    return pd.DatetimeIndex(reporte.loc[reporte["n"] >= umbral, "fecha"]).sort_values()
 
 
 def completar_calendario(serie: pd.DataFrame, dias_validos: pd.DatetimeIndex) -> pd.DataFrame:
@@ -104,16 +115,23 @@ def marcar_atipicos(y: pd.Series, ventana: int = 28, k: float = 5.0) -> pd.Serie
     return (resid.abs() > k * mad.replace(0, np.nan)).fillna(False)
 
 
-def imputar_estacional(y: pd.Series) -> pd.Series:
-    """Imputa NaN con el valor de la semana anterior (y, si falta, la siguiente)."""
+def imputar_estacional(y: pd.Series, max_hueco: int = 14) -> pd.Series:
+    """Imputa huecos CORTOS (<= max_hueco días seguidos) con el valor de la semana anterior (y, si falta,
+    la siguiente). Los huecos largos (p. ej. 2024 sin reporte) se dejan en NaN: inventar meses de demanda
+    sería peor que no usarlos; las ventanas que los tocan se descartan (ver `ventanas`)."""
     y = y.copy()
+    falta = y.isna()
+    run = (falta != falta.shift()).cumsum()
+    largo = falta & (falta.groupby(run).transform("size") > max_hueco)
     for _ in range(4):
         faltan = y.isna()
         if not faltan.any():
             break
         y[faltan] = y.shift(7)[faltan]
         y[y.isna()] = y.shift(-7)[y.isna()]
-    return y.interpolate(limit_direction="both")
+    y = y.interpolate(limit_area="inside")
+    y[largo] = np.nan
+    return y
 
 
 # ---------------------------------------------------------------------------
@@ -158,7 +176,8 @@ def rmse(y, p):
 
 
 def escala_mase(y_train: np.ndarray, m: int = 7) -> float:
-    """Denominador del MASE: MAE in-sample del ingenuo estacional de periodo m."""
+    """Denominador del MASE: MAE in-sample del ingenuo estacional de periodo m.
+    Pasar la serie CON sus NaN (no .dropna()): así no se restan días separados por un hueco."""
     y_train = np.asarray(y_train, float)
     return float(np.nanmean(np.abs(y_train[m:] - y_train[:-m])))
 
@@ -319,9 +338,11 @@ def perdida_poisson_cuantil(log_tasa, q_alto, y_esc, tau: float, peso_q: float =
     Todo en escala de la ruta (y / escala) para que rutas grandes no dominen el gradiente."""
     import torch
 
-    nll = (torch.exp(log_tasa) - y_esc * log_tasa).mean()
-    u = y_esc - q_alto
-    pin = torch.maximum(tau * u, (tau - 1) * u).mean()
+    m = ~torch.isnan(y_esc)          # días sin reporte en el horizonte: no aportan a la pérdida
+    y0 = torch.nan_to_num(y_esc)
+    nll = ((torch.exp(log_tasa) - y0 * log_tasa) * m).sum() / m.sum()
+    u = y0 - q_alto
+    pin = (torch.maximum(tau * u, (tau - 1) * u) * m).sum() / m.sum()
     return nll + peso_q * pin
 
 

@@ -24,22 +24,24 @@ entrenamiento:
   paciencia: 5
   num_workers: 0
 
-cnn:                    # red convolucional desde cero
-  filtros: [32, 64, 128, 256]
-  dropout: 0.3
-  optimizador: adamw
-  lr: 0.001
-  weight_decay: 0.0001
-  aumento: medio        # ninguno | suave | medio | fuerte
+# Secciones cnn y transfer: mejor configuración de cada familia en la búsqueda del notebook 04
+# (menor pérdida de validación; results/busqueda_cnn.csv y results/busqueda_transfer.csv)
+cnn:                    # red convolucional desde cero (configuración 13 de la búsqueda)
+  filtros: [32, 64, 128, 256, 256]
+  dropout: 0.0
+  optimizador: sgd
+  lr: 0.003
+  weight_decay: 0.0
+  aumento: fuerte       # ninguno | suave | medio | fuerte
 
-transfer:               # red preentrenada con ajuste fino
+transfer:               # red preentrenada con ajuste fino (configuración 14 de la búsqueda)
   arquitectura: resnet18     # resnet18 | mobilenet_v3_small | efficientnet_b0
   descongelar: todo          # cabeza | ultimo_bloque | todo
-  dropout: 0.2
-  optimizador: adamw
-  lr: 0.0003
+  dropout: 0.0
+  optimizador: sgd
+  lr: 0.001
   weight_decay: 0.0001
-  aumento: medio
+  aumento: fuerte
 
 logistica:              # referencia: regresión logística sobre características congeladas
   extractor: resnet18

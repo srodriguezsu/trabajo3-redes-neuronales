@@ -3,9 +3,9 @@ titulo: "Sistema inteligente de transporte intermunicipal"
 
 # Enlaces que exige el enunciado. Vacío = se muestra "pendiente".
 enlaces:
-  reporte: ""               # TODO: URL de la entrada de blog con el reporte técnico
+  reporte: "https://srodriguezsu.github.io/trabajo3-redes-neuronales/"
   video_promocional: ""     # TODO: URL del video promocional (2–3 min)
-  repositorio: ""           # TODO: URL del repositorio Git
+  repositorio: "https://github.com/srodriguezsu/trabajo3-redes-neuronales"
   videos_individuales: []   # TODO: lista de {nombre: "...", url: "..."}, uno por integrante
 
 demanda:

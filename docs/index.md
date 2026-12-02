@@ -558,7 +558,7 @@ Los dos errores tienen costos distintos. Una alerta que no se dispara deja pasar
 
 Se usa el *Multi-Class Driver Behavior Image Dataset* (Afridi et al., 2024), descrito en Afridi et al. (2025). Según el artículo, las imágenes se tomaron con celulares en carros particulares y buses en Dhaka (Bangladesh) en octubre de 2024, y se etiquetaron en cinco clases: conducción segura, giro, escribir en el teléfono, hablar por teléfono y otras actividades (beber, dormir, hablar con pasajeros de atrás).
 
-<div class="pendiente">Pendiente: describir con el artículo de Afridi et al. (2025) el aumento de datos que los autores aplicaron antes de publicar (qué transformaciones y cuántas imágenes son aumentadas). Los notebooks no lo documentan.</div>
+**Aumento de datos según el artículo.** Afridi et al. (2025) dicen dos cosas que no encajan. En la sección 3.3 afirman que el aumento se aplicó *en línea* durante su entrenamiento (rotación de hasta 15°, volteo horizontal, ajuste de brillo y recorte aleatorio), lo que no deja imágenes aumentadas en el conjunto. Más adelante dicen que las imágenes "extendidas" (rotadas, volteadas, ampliadas, con otro brillo o recortadas) "se guardaron en la misma carpeta que su clase original", sin decir cuántas son. El artículo tampoco aclara si los 7 286 archivos publicados incluyen esas versiones. Por eso no confiamos en la descripción y buscamos las copias en los datos: no hay duplicados exactos, pero sí muchas imágenes casi iguales, y la partición agrupa cualquier par de ese tipo (sección 4.4), sea un cuadro vecino de un video o una versión aumentada de la misma foto. El artículo además da 178 conductores, 400 × 600 píxeles y dos celulares, cifras que no corresponden a las imágenes publicadas.
 
 El archivo publicado trae **7 286 imágenes**; 10 están corruptas (llenas de ceros) y se descartan, así que quedan **7 276** (Tabla 10).
 
@@ -1626,13 +1626,18 @@ Algunos prompts usados al cerrar el trabajo, copiados literalmente:
 2. Para los festivos: *"mira la ley aca, segun lo que s son 18 festivos de esa ley y otro que se agrego para un total de 19"*. **Impacto:** se comprobó festivo por festivo contra la Ley 51 de 1983 y se identificó la Ley 2578 de 2026.
 3. Para el despliegue: *"ayudame a desplegarla en streamlit que es lo que piden"*. **Impacto:** se separaron las dependencias de la aplicación (`app/requirements.txt`) de las de los notebooks, y el despliegue pasó de instalar Jupyter y todo lo demás a instalar solo lo necesario.
 
+Prompts principales del módulo 2 (Claude Code), copiados literalmente:
+
+4. *"ya entrpe a classroom baja de ahi lo que falte, sii usa gpu"*. **Impacto:** el agente bajó el conjunto, verificó su sha256, construyó la tubería de datos y la partición, y escribió `m2lib.py`, `m2exp.py` y los notebooks. Al revisar las resoluciones y los nombres de archivo encontró que el 91 % de las imágenes son de State Farm, y pasar el aumento de datos a la GPU bajó cada época de 55 a 10 segundos. También dejó dos errores propios que se cazaron al contrastar con los datos (hallazgos M2-1 y M2-2).
+5. *"ayudame con la seccion del modulo 2 y las secciones grupales"*. **Impacto:** borradores de texto a partir de los resultados guardados en `results/`, revisados contra las tablas antes de publicarlos.
+
 <div class="pendiente">Pendiente: agregar los prompts principales de cada integrante durante el desarrollo de los módulos (construcción de series, arquitecturas, partición del módulo 2, notebooks del módulo 3), copiados literalmente.</div>
 
 **Discusión del impacto.** La IA aceleró mucho el código repetitivo (bucles de entrenamiento, búsqueda de hiperparámetros, 30 semillas, figuras) y la redacción. También introdujo errores que solo vimos al revisar con cuidado: la regla de "día con reporte" que convertía en ceros un año de datos faltantes (Hallazgo M1-1), el supuesto de que todas las rutas tenían regreso (M1-2) y normas mal atribuidas (M1-3). El patrón común es que la IA produce algo **plausible y bien escrito** que falla en un detalle del mundo real que no podía conocer o no verificó. Lo que más pesó en la calidad final no fue el código generado, sino los controles: contar registros por fuente, revisar si los datos eran reales, usar un control positivo, comparar en los mismos casos y leer la norma original.
 
 ## 9. Cacería de la alucinación
 
-<div class="pendiente">Por ahora contiene solo los hallazgos del módulo 1. El enunciado exige al menos cinco, con uno por módulo como mínimo y al menos tres categorías distintas. Un hallazgo cuenta solo si viene de una respuesta de una IA con su prompt literal; si no se recupera el prompt, el caso se queda como inconsistencia de datos (sección 3.2) y no como hallazgo.</div>
+<div class="pendiente">Contiene los hallazgos de los módulos 1 y 2. Falta al menos uno del módulo 3, y los prompts literales de los hallazgos del módulo 1.</div>
 
 ### Hallazgo M1-1: "si el sistema reportó algo ese día, la ruta tuvo cero pasajeros"
 
@@ -1669,6 +1674,34 @@ Algunos prompts usados al cerrar el trabajo, copiados literalmente:
 - **Cómo lo verificamos:** leímos el texto compilado de la Resolución 315 de 2013. Sus nueve artículos tratan de la revisión técnico-mecánica, el mantenimiento, el protocolo de alistamiento, las reparaciones en vía, el segundo conductor, las terminales y el transporte escolar. No contiene ninguna de esas cifras. Sobre conductores solo exige un segundo conductor en recorridos de más de 8 horas (art. 6). En cambio, la reducción a 42 h semanales por la Ley 2101 de 2021 sí se confirmó en el texto oficial.
 - **Corrección:** el informe cita solo lo verificado en el texto oficial (Ley 2101 y art. 6 de la Resolución 315). Las cifras de 10 h, 60 h y pausas no se usan.
 - **Lección:** una respuesta que mezcla una norma real (Ley 2101) con cifras plausibles atribuidas a otra norma real es difícil de detectar. Cada número normativo se debe buscar en el texto oficial de la norma que se cita, no solo comprobar que la norma existe.
+
+### Hallazgo M2-1: un umbral de "imágenes casi iguales" que une a personas distintas
+
+- **Categoría:** código (fuga de información y partición defectuosa) y conceptos.
+- **Prompt utilizado:** *"ya entrpe a classroom baja de ahi lo que falte, sii usa gpu"* (Claude Code, 24-11-2026). A partir de él, el agente escribió la configuración de la partición.
+- **Respuesta relevante de la IA:** la primera versión de `config/modulo2.yaml` decía:
+
+  ```yaml
+  particion:
+    # grupos de imágenes casi iguales (misma escena): nunca se separan entre particiones
+    umbral_similitud: 0.92     # coseno entre características de la red preentrenada
+  ```
+
+  El valor 0,92 no salió de ninguna medición.
+- **Cómo lo sospechamos:** al agrupar con ese umbral (componentes conexas), **6 499 de las 7 276 imágenes** quedaron en un solo grupo, y así no se puede partir en tres conjuntos. El cuantil 5 % del coseno con la vecina más parecida era 0,945: casi toda imagen tenía una "gemela" por encima de 0,92.
+- **Evidencia:** con los conductores de State Farm como verdad conocida (Figura 17), la vecina más parecida **del mismo conductor** tiene coseno mediano 0,980, y la **de otro conductor** llega hasta 0,952. Un umbral de 0,92 declara "casi iguales" a personas distintas en el mismo carro, y las cadenas de esos pares unen el conjunto entero.
+- **Corrección:** el umbral se fijó en **0,96**, por encima del máximo entre conductores distintos, y los grupos parten de los conductores de State Farm (sección 4.4). La verificación da 0 pares casi iguales entre particiones (Tabla 13).
+- **Lección:** un umbral de similitud se calibra con pares cuya respuesta se conoce (mismo y distinto conductor), no se elige porque "suena alto". Y con agrupamiento por cadenas, un umbral un poco bajo no produce un error pequeño: une todo.
+
+### Hallazgo M2-2: "giro es en realidad alcanzar algo atrás"
+
+- **Categoría:** datos del mundo real (características del conjunto).
+- **Prompt utilizado:** el mismo del hallazgo M2-1.
+- **Respuesta relevante de la IA:** tras cruzar los nombres con State Farm, el agente afirmó: *"la clase "turning" (girar) es en realidad la c7 de State Farm, "estirarse hacia atrás": la etiqueta no corresponde a lo que muestra la foto."*
+- **Cómo lo sospechamos:** la afirmación se basaba en las 1 187 imágenes que sí se cruzaron con State Farm, pero la clase tiene 1 339. Las otras 152 no estaban en la lista de State Farm, así que nada decía qué mostraban.
+- **Evidencia:** la cuadrícula de ejemplos con imágenes de los dos orígenes (Figura 14): las de otro origen muestran al conductor **girando el volante**, con el cuerpo hacia adelante.
+- **Corrección:** el reporte dice que *giro* mezcla dos comportamientos según el origen (sección 4.2 y Tabla 11), y la hipótesis H3 se formuló así.
+- **Lección:** una conclusión sobre una clase completa se verifica en **toda** la clase, no solo en la parte que se pudo cruzar. Mirar una muestra de cada subgrupo habría evitado el error.
 
 ## 10. Conclusiones
 

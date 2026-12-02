@@ -8,7 +8,7 @@ title: Reporte técnico
 <p class="sub">Trabajo 3 · Redes neuronales y algoritmos bioinspirados · Universidad Nacional de Colombia, sede Medellín · 2026-02<br>
 Juan Pablo Pérez · Sebastián Rodríguez · Santiago Vanegas</p>
 
-**Enlaces:** [repositorio](https://github.com/srodriguezsu/trabajo3-redes-neuronales) · aplicación web <span class="pendiente">pendiente</span> · video promocional <span class="pendiente">pendiente</span>
+**Enlaces:** [repositorio](https://github.com/srodriguezsu/trabajo3-redes-neuronales) · [aplicación web](https://trabajo3-redes-neuronales-3qehatvmbcca7ztcd63fg7.streamlit.app/) · video promocional <span class="pendiente">pendiente</span>
 
 <div class="pendiente">Borrador en construcción. Por ahora contiene el <strong>módulo 1</strong> y su parte de la cacería de la alucinación. Las secciones marcadas como pendientes se completan con el resto del equipo.</div>
 
@@ -60,14 +60,14 @@ El crudo tiene 49 millones de filas, así que no se descarga: la agregación por
 | Ruta (código DIVIPOLA) | Origen → destino | Regreso en la fuente |
 |---|---|---|
 | 05001 → 05615 | Medellín → Rionegro | no (0 registros) |
-| 76001 → 47570 | Cali → 47570 <span class="pendiente">nombre por verificar en DIVIPOLA</span> | no (0 registros) |
+| 76001 → 47570 | Cali → Puebloviejo (Magdalena) | no (0 registros) |
 | 50001 → 11001 | Villavicencio → Bogotá | sí |
 | 66001 → 63001 | Pereira → Armenia | sí |
-| 11001 → 25740 | Bogotá → 25740 <span class="pendiente">por verificar</span> | no (0 registros) |
+| 11001 → 25740 | Bogotá → Sibaté (Cundinamarca) | no (0 registros) |
 
-*Fuente: elaboración propia. Los nombres se verificarán contra el archivo oficial DIVIPOLA del DANE.*
+*Fuente: elaboración propia con los nombres oficiales de la Codificación de la División Político-Administrativa (DIVIPOLA) del DANE (2025), guardada en `data/external/divipola_municipios.csv`.*
 
-<div class="pendiente">Pendiente: guardar el archivo oficial DIVIPOLA del DANE en <code>data/external/</code>, citarlo y usarlo para los nombres de los municipios.</div>
+La ruta 76001 → 47570 llama la atención: Puebloviejo está en la costa Caribe, a más de 1 000 km de Cali, pero su perfil semanal se parece al de una ruta de desplazamiento diario (sección 3.4). El código de destino es el que reporta la fuente, y no hay forma de verificar con los datos si es un destino real o un error de digitación de la terminal. Se conserva tal como viene y se señala como posible inconsistencia.
 
 **Inconsistencias entre el diccionario y los datos.**
 
@@ -175,12 +175,12 @@ Antes de mirar los resultados formulamos seis hipótesis:
 
 **¿Qué hipótesis se confirmaron?**
 
-- **H1 (viernes y domingos) se confirma a medias.** El viernes está por encima de su semana en las siete series (de 1,04 a 1,15). El domingo solo lo está en los sentidos que vuelven a la ciudad grande o entre ciudades vecinas (Villavicencio → Bogotá 1,08, Pereira ↔ Armenia 1,06–1,14), y cae en Medellín → Rionegro (0,88) y Cali → 47570 (0,64). Martes y miércoles están por debajo de 1 en cinco de las siete series.
-- **H2 (festivos y puentes) depende del tipo de ruta.** En las rutas de viaje (Villavicencio ↔ Bogotá, Pereira ↔ Armenia) los puentes suben la demanda entre 3 % y 53 %, y el día previo al festivo sube en el sentido de salida (Bogotá → Villavicencio 1,15). En las rutas con perfil de desplazamiento diario (Medellín → Rionegro, Cali → 47570) el festivo y el puente **bajan** la demanda (0,57–0,73). Se confirma para las rutas de viaje y se rechaza para las de desplazamiento diario.
+- **H1 (viernes y domingos) se confirma a medias.** El viernes está por encima de su semana en las siete series (de 1,04 a 1,15). El domingo solo lo está en los sentidos que vuelven a la ciudad grande o entre ciudades vecinas (Villavicencio → Bogotá 1,08, Pereira ↔ Armenia 1,06–1,14), y cae en Medellín → Rionegro (0,88) y Cali → Puebloviejo (0,64). Martes y miércoles están por debajo de 1 en cinco de las siete series.
+- **H2 (festivos y puentes) depende del tipo de ruta.** En las rutas de viaje (Villavicencio ↔ Bogotá, Pereira ↔ Armenia) los puentes suben la demanda entre 3 % y 53 %, y el día previo al festivo sube en el sentido de salida (Bogotá → Villavicencio 1,15). En las rutas con perfil de desplazamiento diario (Medellín → Rionegro, Cali → Puebloviejo) el festivo y el puente **bajan** la demanda (0,57–0,73). Se confirma para las rutas de viaje y se rechaza para las de desplazamiento diario.
 - **H3 (vacaciones de mitad de año) se confirma con un efecto pequeño:** entre +1 % y +15 %, con el mayor efecto en Villavicencio ↔ Bogotá.
 - **H4 (Semana Santa) se confirma solo en las rutas de viaje:** Bogotá → Villavicencio +50 %, Pereira ↔ Armenia +2 % a +17 %. En Medellín → Rionegro baja (0,87).
-- **H5 (fin de año como pico anual) se confirma a medias.** Cali → 47570 casi triplica su demanda (2,77) y Villavicencio → Bogotá sube 19 %, pero Medellín → Rionegro no cambia (0,98). Hay que tener en cuenta que la referencia de la Tabla 4 son las semanas vecinas, que en diciembre también son de temporada, así que el efecto está subestimado; el perfil anual (Figura 6) lo muestra mejor.
-- **H6 (pandemia y recuperación) solo se puede evaluar en parte.** Los datos empiezan en diciembre de 2020, después de la caída inicial. Sí se ve la recuperación: entre enero de 2021 y mediados de 2022 la tendencia de Cali → 47570 crece unas 4 veces y la de Bogotá → Villavicencio unas 3 veces, y desde mediados de 2022 las rutas se estabilizan (Figura 3). La serie de 11001 → 25740 se mueve por su patrón de reporte (despachos con cero pasajeros), no por la demanda.
+- **H5 (fin de año como pico anual) se confirma a medias.** Cali → Puebloviejo casi triplica su demanda (2,77) y Villavicencio → Bogotá sube 19 %, pero Medellín → Rionegro no cambia (0,98). Hay que tener en cuenta que la referencia de la Tabla 4 son las semanas vecinas, que en diciembre también son de temporada, así que el efecto está subestimado; el perfil anual (Figura 6) lo muestra mejor.
+- **H6 (pandemia y recuperación) solo se puede evaluar en parte.** Los datos empiezan en diciembre de 2020, después de la caída inicial. Sí se ve la recuperación: entre enero de 2021 y mediados de 2022 la tendencia de Cali → Puebloviejo crece unas 4 veces y la de Bogotá → Villavicencio unas 3 veces, y desde mediados de 2022 las rutas se estabilizan (Figura 3). La serie de 11001 → 25740 se mueve por su patrón de reporte (despachos con cero pasajeros), no por la demanda.
 
 **Conclusión del análisis descriptivo.** El calendario mueve la demanda, pero **en direcciones opuestas según el tipo de ruta**: los festivos vacían las rutas de desplazamiento diario y llenan las de viaje. Esto justifica entrenar un modelo global con un embedding de ruta, que deja que cada ruta tenga su propia respuesta al calendario, en lugar de imponer un efecto común.
 
@@ -188,7 +188,7 @@ Antes de mirar los resultados formulamos seis hipótesis:
 
 Solo se usa el **calendario**, que se conoce con años de antelación: festivos de Colombia, días previos y posteriores a festivo, puentes, Semana Santa, fin de año, vacaciones escolares de mitad de año y codificación del día de la semana y del día del año. Los festivos se generan con el paquete `holidays` según la Ley 51 de 1983, que traslada festivos al lunes (Congreso de Colombia, 1983), y se guardan en `data/external/festivos_colombia.csv` para no depender de internet.
 
-<div class="pendiente">Pendiente: verificar los festivos generados contra el texto oficial de la Ley 51 de 1983.</div>
+Se verificó el calendario generado contra el texto oficial. El artículo 1 de la Ley 51 de 1983 enumera 18 días de descanso: 13 de fecha fija (1 y 6 de enero, 19 de marzo, 1 de mayo, 29 de junio, 20 de julio, 7 y 15 de agosto, 12 de octubre, 1 y 11 de noviembre, 8 y 25 de diciembre) más Jueves y Viernes Santo, Ascensión, Corpus Christi y Sagrado Corazón. Los mismos artículos fijan cuáles se trasladan al lunes siguiente (Congreso de Colombia, 1983). La Ley 2578 de 2026 agregó un festivo 19, el Día de Nuestra Señora del Rosario de Chiquinquirá (9 de julio), y le aplica el mismo traslado al lunes (Congreso de Colombia, 2026, art. 6). El archivo tiene 18 festivos por año entre 2020 y 2024 y 19 desde 2026: el nuevo festivo cae el lunes 13 de julio de 2026. En 2025 hay 17 porque el Sagrado Corazón y San Pedro y San Pablo coincidieron el lunes 30 de junio. Como la Ley 2578 se sancionó el 1 de junio de 2026, después del final de los datos (marzo de 2026), el nuevo festivo no entra en el entrenamiento ni en la prueba; solo cuenta para el calendario de pronósticos futuros.
 
 ### 3.6 Modelos de referencia
 
@@ -391,9 +391,13 @@ $$
 
 con $$J_{max}$$ la jornada máxima diaria, $$d_{sem}$$ los días laborables por semana (6, por el descanso semanal) y $$a$$ el ausentismo (5 %).
 
-<div class="pendiente">Pendiente: citar desde la fuente oficial la norma colombiana vigente sobre la jornada de los conductores de servicio público y verificar el valor de J<sub>max</sub> (hoy 8 h, sin verificar). Citar también la capacidad por clase de vehículo y justificar el tiempo de ciclo por ruta (hoy 8 h por defecto).</div>
+**Jornada de los conductores.** Se toma $$J_{max} = 8$$ h, la jornada diaria ordinaria del Código Sustantivo del Trabajo, en lugar de modelar la reforma semana a semana. La Ley 2101 de 2021 cambió el límite **semanal** del artículo 161 y lo bajó de forma gradual: 47 h en 2023, 46 h en 2024, 44 h en 2025 y 42 h desde julio de 2026, repartidas en 5 o 6 días. En la jornada flexible permite hasta 9 h diarias siempre que no se pase del promedio semanal (Congreso de Colombia, 2021, arts. 2–3). La simplificación es válida porque, en la fórmula, $$J_{max}$$ solo decide cuántos turnos cubren las $$H_{op} = 18$$ h de operación, y $$\lceil 18/J_{max} \rceil = 3$$ para cualquier $$J_{max}$$ entre 6 y 9 h. El resultado es el mismo con 8 h, con los 7 h diarios que dan 42 h en 6 días o con las 9 h de la jornada flexible. Con tres turnos, cada uno dura 6 h, y seis días de trabajo suman **36 h semanales**, debajo de cualquier etapa de la Ley 2101. Por eso no hizo falta parametrizar la reforma ni volver a ejecutar el módulo.
 
-**1. Flota para los próximos 30 días.** Con el P90 de la GRU desde el último origen disponible (26-02-2026 a 27-03-2026), buses de 40 sillas y ciclo de 8 h (2 vueltas por día), las cinco rutas necesitan en promedio **296 vehículos y 1 094 conductores por día** (pico: 320 y 1 182) (Figura 12). La ruta 11001 → 25740 es la que más vehículos pide (101 en promedio), seguida de Cali → 47570 (61) y Medellín → Rionegro (52).
+La Resolución 315 de 2013 del Ministerio de Transporte exige un segundo conductor en los recorridos de pasajeros de más de 8 horas entre origen y destino (Ministerio de Transporte, 2013, art. 6). Con el ciclo por defecto de 8 h ida y regreso, cada trayecto dura unas 4 h, así que la regla no aplica a Medellín → Rionegro, Pereira → Armenia, Villavicencio → Bogotá ni Bogotá → Sibaté. Sí aplicaría a Cali → Puebloviejo si el destino es real: con más de 1 000 km de recorrido, su tiempo de ciclo de 8 h y su número de conductores están subestimados (sección 3.11). En la aplicación web el tiempo de ciclo y las horas de operación se pueden cambiar para hacer ese ajuste.
+
+<div class="pendiente">Pendiente: citar la capacidad por clase de vehículo.</div>
+
+**1. Flota para los próximos 30 días.** Con el P90 de la GRU desde el último origen disponible (26-02-2026 a 27-03-2026), buses de 40 sillas y ciclo de 8 h (2 vueltas por día), las cinco rutas necesitan en promedio **296 vehículos y 1 094 conductores por día** (pico: 320 y 1 182) (Figura 12). La ruta 11001 → 25740 es la que más vehículos pide (101 en promedio), seguida de Cali → Puebloviejo (61) y Medellín → Rionegro (52).
 
 <figure>
 <img src="{{ '/assets/figuras/m1/fig11_flota_conductores.png' | relative_url }}" alt="Vehículos y conductores requeridos por día durante 30 días">
@@ -443,6 +447,7 @@ Recomendamos **dimensionar con el P90**: cuando un pasajero perdido cuesta al me
 - **Solo pasajeros que abordan en la terminal de origen.** Quienes suben en la vía no aparecen, así que la demanda real de la ruta es mayor que la observada.
 - **El regreso es otra serie, y a veces no existe en la fuente.** Para las rutas con regreso, la flota la decide el sentido más cargado. Para las tres sin regreso se supone simetría, y si el regreso fuera más cargado, la flota quedaría subestimada.
 - **Demanda censurada por la oferta.** Si no hay sillas, el pasajero no aparece en los datos. En días pico la demanda observada es una cota inferior de la real, y un modelo entrenado con ella tiende a subestimar justo cuando más importa. Es otra razón para dimensionar con el P90.
+- **Tiempo de ciclo único.** Todas las rutas usan 8 h de ciclo. Es razonable para las rutas cortas, pero subestima la flota y los conductores de Cali → Puebloviejo, que además necesitaría segundo conductor (Ministerio de Transporte, 2013, art. 6).
 - **Calidad del reporte.** El conjunto depende de que las terminales reporten. Cerca de un año de la historia (2024) es inutilizable, y el periodo de prueba tiene un hueco en la temporada de fin de año. Un sistema en producción debería vigilar la cobertura del reporte antes de reentrenar.
 
 ### 3.12 Discusión
@@ -509,6 +514,15 @@ Aprendizajes:
 - **Corrección:** las rutas sin datos se listan y se descartan, y para ellas la flota supone regreso simétrico (sección 3.10).
 - **Lección:** verificar con una consulta de conteo que cada serie pedida existe antes de construir sobre ella.
 
+### Hallazgo M1-3: normas de jornada de conductores atribuidas a la resolución equivocada
+
+- **Categoría:** datos del mundo real (cita normativa inventada o mal atribuida).
+- **Prompt utilizado:** <span class="pendiente">pendiente: copiar el prompt literal hecho a Gemini sobre la jornada de los conductores en Colombia</span>.
+- **Respuesta relevante de la IA:** Gemini afirmó que, "por seguridad vial y prevención de la fatiga (Resolución 315 de 2013…)", la conducción máxima es de 10 h diarias y 60 h semanales, con pausas de 15 minutos cada 2 horas y sin superar 4 horas continuas al volante.
+- **Cómo lo verificamos:** leímos el texto compilado de la Resolución 315 de 2013. Sus nueve artículos tratan de la revisión técnico-mecánica, el mantenimiento, el protocolo de alistamiento, las reparaciones en vía, el segundo conductor, las terminales y el transporte escolar. No contiene ninguna de esas cifras. Sobre conductores solo exige un segundo conductor en recorridos de más de 8 horas (art. 6). En cambio, la reducción a 42 h semanales por la Ley 2101 de 2021 sí se confirmó en el texto oficial.
+- **Corrección:** el informe cita solo lo verificado en el texto oficial (Ley 2101 y art. 6 de la Resolución 315). Las cifras de 10 h, 60 h y pausas no se usan.
+- **Lección:** una respuesta que mezcla una norma real (Ley 2101) con cifras plausibles atribuidas a otra norma real es difícil de detectar. Cada número normativo se debe buscar en el texto oficial de la norma que se cita, no solo comprobar que la norma existe.
+
 ## 10. Conclusiones
 
 <div class="pendiente">Pendiente.</div>
@@ -519,7 +533,13 @@ Bandara, K., Hyndman, R. J., & Bergmeir, C. (2021). *MSTL: A seasonal-trend deco
 
 Bergstra, J., & Bengio, Y. (2012). Random search for hyper-parameter optimization. *Journal of Machine Learning Research, 13*, 281–305.
 
-Congreso de Colombia. (1983). *Ley 51 de 1983, por la cual se traslada el descanso remunerado de algunos días festivos*. Diario Oficial.
+Congreso de Colombia. (1983). *Ley 51 de 1983, por la cual se traslada el descanso remunerado de algunos días festivos*. Función Pública. https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954
+
+Congreso de Colombia. (2021). *Ley 2101 de 2021, por medio de la cual se reduce la jornada laboral semanal de manera gradual, sin disminuir el salario de los trabajadores y se dictan otras disposiciones*. Diario Oficial No. 51.736. https://cancilleria.gov.co/normograma/compilacion/docs/ley_2101_2021.htm
+
+Congreso de Colombia. (2026). *Ley 2578 de 2026, por medio de la cual se vincula a la Nación en el homenaje al municipio de Chiquinquirá en el departamento de Boyacá, como destacado Centro Turístico Religioso, Histórico y Cultural, y se dictan otras disposiciones*. https://normograma.mincultura.gov.co/mincultura/compilacion/docs/pdf/2026/leyes_pdf/LEY-2578-DE-2026.pdf
+
+Departamento Administrativo Nacional de Estadística. (2025). *DIVIPOLA - Códigos municipios* [Conjunto de datos]. Datos Abiertos Colombia. https://www.datos.gov.co/d/gdxc-w37w
 
 Gardner, E. S., Jr., & McKenzie, E. (1985). Forecasting trends in time series. *Management Science, 31*(10), 1237–1246. https://doi.org/10.1287/mnsc.31.10.1237
 
@@ -528,6 +548,8 @@ Hochreiter, S., & Schmidhuber, J. (1997). Long short-term memory. *Neural Comput
 Hyndman, R. J., & Koehler, A. B. (2006). Another look at measures of forecast accuracy. *International Journal of Forecasting, 22*(4), 679–688. https://doi.org/10.1016/j.ijforecast.2006.03.001
 
 Kingma, D. P., & Ba, J. (2015). Adam: A method for stochastic optimization. En *3rd International Conference on Learning Representations (ICLR)*. https://doi.org/10.48550/arXiv.1412.6980
+
+Ministerio de Transporte. (2013). *Resolución 315 de 2013, por la cual se adoptan unas medidas para garantizar la seguridad en el transporte público terrestre automotor y se dictan otras disposiciones*. Diario Oficial No. 48.697. https://normativa.colpensiones.gov.co/compilacion/docs/resolucion_mintransporte_0315_2013.htm
 
 Koenker, R., & Bassett, G., Jr. (1978). Regression quantiles. *Econometrica, 46*(1), 33–50. https://doi.org/10.2307/1913643
 

@@ -1,0 +1,21 @@
+{
+ "modelo": "cnn",
+ "tipo": "cnn",
+ "hp": {
+  "filtros": [
+   32,
+   64,
+   128,
+   256,
+   256
+  ],
+  "dropout": 0.0,
+  "optimizador": "sgd",
+  "lr": 0.003,
+  "weight_decay": 0.0,
+  "aumento": "fuerte"
+ },
+ "semilla_guardada": 63,
+ "parametros": 2355173,
+ "segundos_total": 1182.4170541763306
+}

@@ -1,0 +1,4 @@
+modelo,parámetros entrenables,configuraciones probadas,minutos de GPU (búsqueda + semillas)
+Regresión logística,2565,4,0.624284032980601
+Red desde cero,2355173,16,29.419708585739137
+Preentrenada + ajuste fino,11179077,16,19.557722838719688

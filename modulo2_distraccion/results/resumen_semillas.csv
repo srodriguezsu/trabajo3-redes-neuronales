@@ -1,0 +1,7 @@
+modelo,métrica,media,desv,mejor,peor
+Red desde cero,exactitud,0.6522,0.1178,0.8031,0.4149
+Red desde cero,f1_macro,0.6103,0.1317,0.7816,0.3339
+Preentrenada + ajuste fino,exactitud,0.8726,0.0207,0.9054,0.8107
+Preentrenada + ajuste fino,f1_macro,0.8639,0.0196,0.8965,0.8097
+Regresión logística,exactitud,0.6262,0.0,0.6262,0.6262
+Regresión logística,f1_macro,0.5995,0.0,0.5995,0.5995

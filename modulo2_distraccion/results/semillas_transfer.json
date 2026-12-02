@@ -1,0 +1,16 @@
+{
+ "modelo": "transfer",
+ "tipo": "resnet18",
+ "hp": {
+  "arquitectura": "resnet18",
+  "descongelar": "todo",
+  "dropout": 0.0,
+  "optimizador": "sgd",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "aumento": "fuerte"
+ },
+ "semilla_guardada": 53,
+ "parametros": 11179077,
+ "segundos_total": 888.1132662296295
+}

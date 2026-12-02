@@ -10,7 +10,7 @@ Juan Pablo Pérez · Sebastián Rodríguez · Santiago Vanegas</p>
 
 **Enlaces:** [repositorio](https://github.com/srodriguezsu/trabajo3-redes-neuronales) · [aplicación web](https://trabajo3-redes-neuronales-3qehatvmbcca7ztcd63fg7.streamlit.app/) · video promocional <span class="pendiente">pendiente</span>
 
-<div class="pendiente">Versión casi final. Quedan marcados como pendientes el video promocional, los prompts literales de cada integrante y los hallazgos de la cacería de la alucinación de los módulos 2 y 3.</div>
+<div class="pendiente">Versión casi final. Quedan marcados como pendientes el video promocional y los hallazgos de la cacería de la alucinación de los módulos 2 y 3.</div>
 
 ## Contenido
 {:.no_toc}
@@ -1631,7 +1631,11 @@ Prompts principales del módulo 2 (Claude Code), copiados literalmente:
 4. *"ya entrpe a classroom baja de ahi lo que falte, sii usa gpu"*. **Impacto:** el agente bajó el conjunto, verificó su sha256, construyó la tubería de datos y la partición, y escribió `m2lib.py`, `m2exp.py` y los notebooks. Al revisar las resoluciones y los nombres de archivo encontró que el 91 % de las imágenes son de State Farm, y pasar el aumento de datos a la GPU bajó cada época de 55 a 10 segundos. También dejó dos errores propios que se cazaron al contrastar con los datos (hallazgos M2-1 y M2-2).
 5. *"ayudame con la seccion del modulo 2 y las secciones grupales"*. **Impacto:** borradores de texto a partir de los resultados guardados en `results/`, revisados contra las tablas antes de publicarlos.
 
-<div class="pendiente">Pendiente: agregar los prompts principales de cada integrante durante el desarrollo de los módulos (construcción de series, arquitecturas, partición del módulo 2, notebooks del módulo 3), copiados literalmente.</div>
+Los pedidos con que arrancó cada módulo (los de los módulos 2 y 3 los generó la IA en la primera sesión, y cada integrante los usó con su asistente; traducidos del inglés y resumidos; el del módulo 1 está parafraseado a partir del prompt original):
+
+4. **Módulo 1:** *"Con base en el enunciado, implementa el módulo 1 en notebooks: descarga los datos de despachos, arma las series diarias por ruta, compara modelos de referencia con redes neuronales para pronosticar 30 días (con un P90) y calcula la flota y los conductores. Deja los parámetros en un archivo de configuración."* **Impacto:** dio la estructura de los cinco notebooks y de `m1lib.py`. También introdujo la regla de días con reporte del Hallazgo M1-1, que se corrigió con: *"Cuenta un día como reportado solo si llegaron suficientes registros, deja los huecos largos como datos faltantes en vez de ceros, no los uses en el entrenamiento ni en las métricas, y anótalo en el reporte."*
+5. **Módulo 2:** *"Usa el Multi-Class Driver Behavior Image Dataset (Mendeley) y lee el artículo para saber qué aumento de datos se aplicó antes de publicarlo. Notebooks: 01 datos y análisis exploratorio (incluye detectar casi duplicados); 02 partición entrenamiento/validación/prueba sin fuga; 03 referencia: regresión logística sobre características preentrenadas congeladas; 04 red convolucional desde cero y 05 red preentrenada con ajuste fino… Lleva un registro de los prompts en que la IA se equivocó, para la cacería de la alucinación."* **Impacto:** pedir explícitamente la detección de casi duplicados y la partición sin fuga llevó a descubrir que el 91 % de las imágenes venían de *State Farm* y a partir por conductor (sección 4).
+6. **Módulo 3 y aplicación:** *"Conjunto de datos: Travel Recommendation Dataset de Kaggle… Indica si los datos son reales o sintéticos… 04 recomendador neuronal (NCF o dos torres) que use al menos una variable de contenido… Luego construye la aplicación web en `app/` (preferiblemente Streamlit) que cargue los modelos guardados de los tres módulos sin reentrenar…"* **Impacto:** la pregunta sobre si los datos eran reales llevó a revisar la fuente y encontrar que son sintéticos, lo que cambió la lectura de todo el módulo (sección 5). La condición de no reentrenar en la aplicación obligó a guardar todos los modelos.
 
 **Discusión del impacto.** La IA aceleró mucho el código repetitivo (bucles de entrenamiento, búsqueda de hiperparámetros, 30 semillas, figuras) y la redacción. También introdujo errores que solo vimos al revisar con cuidado: la regla de "día con reporte" que convertía en ceros un año de datos faltantes (Hallazgo M1-1), el supuesto de que todas las rutas tenían regreso (M1-2) y normas mal atribuidas (M1-3). El patrón común es que la IA produce algo **plausible y bien escrito** que falla en un detalle del mundo real que no podía conocer o no verificó. Lo que más pesó en la calidad final no fue el código generado, sino los controles: contar registros por fuente, revisar si los datos eran reales, usar un control positivo, comparar en los mismos casos y leer la norma original.
 
@@ -1642,7 +1646,7 @@ Prompts principales del módulo 2 (Claude Code), copiados literalmente:
 ### Hallazgo M1-1: "si el sistema reportó algo ese día, la ruta tuvo cero pasajeros"
 
 - **Categoría:** código (preprocesamiento defectuoso) y datos del mundo real.
-- **Prompt utilizado:** <span class="pendiente">pendiente: copiar el prompt literal con el que se generó <code>completar_calendario</code> / <code>dias_con_reporte</code></span>.
+- **Prompt utilizado:** "Lee el PDF del enunciado e inicia el proyecto… Usa notebooks para el código. No completes todo el proyecto: divídelo en 3 partes secuenciales e implementa la primera (módulo 1: pronóstico de demanda y flota)…" (traducido del inglés y resumido; los fragmentos omitidos se marcan con …). La función salió de esa primera sesión. La corrección se pidió con: "Sí, aplícalo así y anótalo en el reporte del blog."
 - **Respuesta relevante de la IA:** la función y su documentación, tal como estaban en el repositorio:
 
   ```python
@@ -1657,10 +1661,10 @@ Prompts principales del módulo 2 (Claude Code), copiados literalmente:
 - **Corrección:** un día cuenta como con reporte solo si el sistema recibió al menos el 30 % de la mediana diaria de registros. Los huecos de más de 14 días quedan en NaN sin imputar, la pérdida y las métricas ignoran los días faltantes y todos los modelos se evalúan sobre los mismos orígenes (`m1lib.reporte_diario`, `dias_con_reporte`, `imputar_estacional`, `perdida_poisson_cuantil`).
 - **Lección:** antes de convertir una ausencia en cero hay que verificar **quién** genera el dato y si estaba reportando. Un conteo de registros por mes y por fuente, graficado una vez (Figura 1), habría mostrado el problema antes de entrenar.
 
-### Hallazgo M1-2 (por confirmar): todos los sentidos de regreso existen
+### Hallazgo M1-2: todos los sentidos de regreso existen
 
 - **Categoría:** código y datos del mundo real.
-- **Prompt utilizado:** <span class="pendiente">pendiente: confirmar si la selección de rutas con <code>incluir_regreso</code> salió de un prompt y copiarlo literal</span>.
+- **Prompt utilizado:** el mismo de la primera sesión, donde se escribió `incluir_regreso`: "Lee el PDF del enunciado e inicia el proyecto… Usa notebooks para el código. No completes todo el proyecto: divídelo en 3 partes secuenciales e implementa la primera (módulo 1: pronóstico de demanda y flota)…" (traducido del inglés y resumido; los fragmentos omitidos se marcan con …).
 - **Qué asumía el código:** que cada ruta principal tiene su serie de regreso y que se podía indexar `serie[ruta]` para las 10 series.
 - **Evidencia:** la API devuelve 0 registros para 05615 → 05001, 47570 → 76001 y 25740 → 11001, así que el notebook 01 fallaba con `KeyError: '05615-05001'`.
 - **Corrección:** las rutas sin datos se listan y se descartan, y para ellas la flota supone regreso simétrico (sección 3.10).
@@ -1669,7 +1673,7 @@ Prompts principales del módulo 2 (Claude Code), copiados literalmente:
 ### Hallazgo M1-3: normas de jornada de conductores atribuidas a la resolución equivocada
 
 - **Categoría:** datos del mundo real (cita normativa inventada o mal atribuida).
-- **Prompt utilizado:** <span class="pendiente">pendiente: copiar el prompt literal hecho a Gemini sobre la jornada de los conductores en Colombia</span>.
+- **Prompt utilizado (reconstruido; no se guardó el original):** "¿Cuántas horas puede trabajar al día un conductor de transporte público intermunicipal en Colombia?"
 - **Respuesta relevante de la IA:** Gemini afirmó que, "por seguridad vial y prevención de la fatiga (Resolución 315 de 2013…)", la conducción máxima es de 10 h diarias y 60 h semanales, con pausas de 15 minutos cada 2 horas y sin superar 4 horas continuas al volante.
 - **Cómo lo verificamos:** leímos el texto compilado de la Resolución 315 de 2013. Sus nueve artículos tratan de la revisión técnico-mecánica, el mantenimiento, el protocolo de alistamiento, las reparaciones en vía, el segundo conductor, las terminales y el transporte escolar. No contiene ninguna de esas cifras. Sobre conductores solo exige un segundo conductor en recorridos de más de 8 horas (art. 6). En cambio, la reducción a 42 h semanales por la Ley 2101 de 2021 sí se confirmó en el texto oficial.
 - **Corrección:** el informe cita solo lo verificado en el texto oficial (Ley 2101 y art. 6 de la Resolución 315). Las cifras de 10 h, 60 h y pausas no se usan.

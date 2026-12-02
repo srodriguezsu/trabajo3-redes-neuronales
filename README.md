@@ -58,6 +58,8 @@ El notebook 01 necesita internet (descarga); 02–06 corren sin internet con lo 
 
 ## Aplicación web
 
+Desplegada en Streamlit Community Cloud: https://trabajo3-redes-neuronales-3qehatvmbcca7ztcd63fg7.streamlit.app/ (dependencias en `app/requirements.txt`, Python 3.12).
+
 ```bash
 uv run streamlit run app/app.py
 ```

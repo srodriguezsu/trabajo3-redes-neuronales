@@ -1,0 +1,19 @@
+# Dependencias mínimas para desplegar la app en Streamlit Community Cloud
+# (la plataforma usa este archivo por estar junto a app/app.py; el de la raíz es para los notebooks).
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit==1.67.0
+torch==2.15.0
+torchvision==0.29.2
+numpy>=2.0
+pandas>=2.2
+pyarrow
+scipy
+scikit-learn==1.9.1
+statsmodels
+joblib
+altair
+matplotlib
+pillow
+pyyaml
+requests
+holidays

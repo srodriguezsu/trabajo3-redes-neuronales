@@ -8,7 +8,7 @@ title: Reporte técnico
 <p class="sub">Trabajo 3 · Redes neuronales y algoritmos bioinspirados · Universidad Nacional de Colombia, sede Medellín · 2026-02<br>
 Juan Pablo Pérez · Sebastián Rodríguez · Santiago Vanegas</p>
 
-**Enlaces:** [repositorio](https://github.com/srodriguezsu/trabajo3-redes-neuronales) · [aplicación web](https://trabajo3-redes-neuronales-3qehatvmbcca7ztcd63fg7.streamlit.app/) · video promocional <span class="pendiente">pendiente</span>
+**Enlaces:** [repositorio](https://github.com/srodriguezsu/trabajo3-redes-neuronales) · [aplicación web](https://trabajo3-redes-neuronales-3qehatvmbcca7ztcd63fg7.streamlit.app/) · video promocional <span class="pendiente">pendiente</span> · videos individuales: [Sebastián Rodríguez Suarez](https://drive.google.com/file/d/1gjmOOPqFWmJ7sdtKdZCm_eQA2fJW43QZ/view?usp=sharing), Juan Pablo Pérez <span class="pendiente">pendiente</span>, Santiago Vanegas <span class="pendiente">pendiente</span>
 
 <div class="pendiente">Versión casi final. Quedan marcados como pendientes el video promocional, el hallazgo del módulo 3 en la cacería de la alucinación y dos detalles del módulo 2.</div>
 

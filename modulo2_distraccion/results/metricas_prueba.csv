@@ -1,0 +1,4 @@
+,exactitud,f1_macro,perdida,precision_safe_driving,sensibilidad_safe_driving,precision_turning,sensibilidad_turning,precision_texting_phone,sensibilidad_texting_phone,precision_talking_phone,sensibilidad_talking_phone,precision_other_activities,sensibilidad_other_activities
+Regresión logística,0.626,0.599,1.007,0.763,0.705,0.579,0.947,0.496,0.544,0.729,0.614,0.556,0.266
+Red desde cero,0.774,0.726,0.719,0.784,0.962,0.619,0.963,0.906,0.802,0.861,0.795,0.783,0.213
+Preentrenada + ajuste fino,0.894,0.883,0.31,0.897,0.939,0.844,0.974,0.939,0.922,0.951,0.929,0.81,0.657

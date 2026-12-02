@@ -1,0 +1,7 @@
+modelo,origen,imagenes,exactitud,f1_macro
+Regresión logística,State Farm,960,0.65,0.609
+Regresión logística,otro origen,86,0.36,0.29
+Red desde cero,State Farm,960,0.815,0.747
+Red desde cero,otro origen,86,0.326,0.292
+Preentrenada + ajuste fino,State Farm,960,0.93,0.919
+Preentrenada + ajuste fino,otro origen,86,0.488,0.426
